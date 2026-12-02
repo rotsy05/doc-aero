@@ -134,7 +134,7 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
 ### D18 — Glossaire FR → EN pour la requête BM25
 - Constat : sur une question en français, BM25 ne trouve presque rien (corpus anglais), et
   e5-small rapproche mal certains termes techniques (« foudre », « pneus », « amerrissage »).
-- Décision : ~190 termes du vocabulaire général de CS-25 (titres de Subparts/sections,
+- Décision : 178 termes du vocabulaire général de CS-25 (titres de Subparts/sections,
   systèmes, phénomènes), ajoutés à la requête BM25 uniquement. Coût nul, déterministe,
   fonctionne aussi en mode dégradé (sans LLM).
 - Alternative écartée : traduire la question avec le LLM (un appel API de plus par

@@ -23,3 +23,6 @@ data/raw/*.pdf
 data/index/
 logs/
 models/
+
+# Local tooling
+.claude/
