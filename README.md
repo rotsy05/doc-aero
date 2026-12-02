@@ -1,12 +1,12 @@
 # DocAero — assistant sourcé sur la réglementation CS-25
 
-[![CI](https://github.com/OWNER/doc-aero/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/doc-aero/actions/workflows/ci.yml)
+[![CI](https://github.com/rotsy05/doc-aero/actions/workflows/ci.yml/badge.svg)](https://github.com/rotsy05/doc-aero/actions/workflows/ci.yml)
 
 **Posez une question en français ou en anglais sur la certification des avions de ligne (EASA CS-25) :
 DocAero retrouve les articles pertinents et rédige une réponse où chaque affirmation cite son article.**
 Pas de source, pas de réponse : si la documentation indexée ne contient pas l'information, l'assistant le dit.
 
-👉 **Démo : https://huggingface.co/spaces/OWNER/doc-aero** — aucune installation, questions d'exemple instantanées.
+👉 **Démo : https://huggingface.co/spaces/rotsy05/doc-aero** — aucune installation, questions d'exemple instantanées.
 
 ![Interface de DocAero](docs/screenshot.png)
 
