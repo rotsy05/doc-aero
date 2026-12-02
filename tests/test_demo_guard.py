@@ -103,3 +103,14 @@ def test_load_and_seed_demo_cache(tmp_path: Path) -> None:
     hit = cache.get(cache_key("q", 6, None))
     assert hit is not None and hit.text.startswith("Réponse")
     assert load_demo_cache(tmp_path / "absent.json") == []
+
+
+def test_apply_secrets_copies_scalars_without_overriding() -> None:
+    from doc_aero.config import apply_secrets
+
+    env = {"LLM_MODEL": "deja-defini"}
+    copied = apply_secrets(
+        {"anthropic_api_key": "sk-ant-test", "LLM_MODEL": "autre", "section": {"a": 1}}, env
+    )
+    assert copied == ["ANTHROPIC_API_KEY"]
+    assert env == {"LLM_MODEL": "deja-defini", "ANTHROPIC_API_KEY": "sk-ant-test"}

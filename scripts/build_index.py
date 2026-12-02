@@ -13,11 +13,19 @@ import time
 from datetime import UTC, datetime
 from pathlib import Path
 
-from doc_aero.config import get_settings
+from doc_aero.config import PROJECT_ROOT, get_settings
 from doc_aero.retrieval.bm25 import BM25Index
 from doc_aero.retrieval.embedder import MODEL_SPECS, OnnxEmbedder
 from doc_aero.retrieval.hybrid import index_paths, load_chunks
 from doc_aero.retrieval.vector_store import VectorStore
+
+
+def _relative(path: Path) -> str:
+    """Chemin relatif au projet : l'index est versionné, pas de chemin local publié."""
+    try:
+        return str(path.resolve().relative_to(PROJECT_ROOT))
+    except ValueError:
+        return path.name
 
 
 def main() -> None:
@@ -58,7 +66,7 @@ def main() -> None:
         "embedding_model": args.embedding_model,
         "dimension": int(matrix.shape[1]),
         "chunks": len(chunks),
-        "chunks_file": str(args.chunks),
+        "chunks_file": _relative(args.chunks),
         "embedding_seconds": round(elapsed, 1),
         "built_at": datetime.now(UTC).isoformat(timespec="seconds"),
     }

@@ -8,9 +8,11 @@ from pathlib import Path
 import numpy as np
 
 from doc_aero.models import Chunk
+from doc_aero.sqlite_compat import ensure_recent_sqlite
 
 
 def _client(path: Path):  # noqa: ANN202 - type chromadb non exporté proprement
+    ensure_recent_sqlite()  # doit précéder l'import de chromadb
     import chromadb
     from chromadb.config import Settings as ChromaSettings
 

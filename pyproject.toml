@@ -13,6 +13,7 @@ dependencies = [
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.3",
     "pymupdf>=1.26,<1.27",
+    "pysqlite3-binary>=0.5.4.post2 ; sys_platform == 'linux'",
     "pyyaml>=6.0.4",
     "rank-bm25>=0.2.2",
     "streamlit>=1.68.0",
@@ -49,9 +50,11 @@ filterwarnings = ["ignore:builtin type .* has no __module__ attribute:Deprecatio
 
 [tool.uv]
 # Machine de dev macOS Intel : certaines versions récentes n'ont plus de wheel x86_64
-# (voir reports/decisions.md). Ces bornes restent compatibles avec Linux (HF Spaces).
+# (voir reports/decisions.md). Ces bornes restent compatibles avec Linux (Streamlit Community Cloud).
 constraint-dependencies = ["bcrypt<5.1", "onnxruntime<1.24"]
 
 [tool.ruff.lint.per-file-ignores]
 # lignes de tableaux Markdown dans les scripts de rapport
 "scripts/*" = ["E501"]
+# imports après l'ajout de src/ au sys.path (filet de sécurité pour l'hébergeur)
+"app/streamlit_app.py" = ["E402"]

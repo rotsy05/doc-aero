@@ -6,7 +6,7 @@
 DocAero retrouve les articles pertinents et rédige une réponse où chaque affirmation cite son article.**
 Pas de source, pas de réponse : si la documentation indexée ne contient pas l'information, l'assistant le dit.
 
-👉 **Démo : https://huggingface.co/spaces/rotsy05/doc-aero** — aucune installation, questions d'exemple instantanées.
+👉 **Démo : https://doc-aero.streamlit.app** — aucune installation, questions d'exemple instantanées.
 
 ![Interface de DocAero](docs/screenshot.png)
 
@@ -105,7 +105,7 @@ pipeline ne les masque pas, il les rend visibles.
 | **Glossaire FR → EN pour BM25** | gratuit, déterministe, fonctionne même sans LLM ; +0,16 de Hit@6 confirmé sur le held-out | traduire la question par LLM : un appel API de plus par question |
 | **ONNX Runtime** pour les embeddings | pas de PyTorch (~800 Mo), démarrage rapide, faible empreinte sur un hébergement gratuit | `sentence-transformers` (plus de wheel PyTorch récente pour macOS Intel) |
 | **Modèle Haiku** | rapide et peu coûteux ; la qualité vient des extraits fournis, pas de la mémoire du modèle | un modèle plus gros : plus cher sans gain mesuré sur une tâche de reformulation sourcée |
-| **Streamlit + HF Spaces (Docker)** | démo publique gratuite, index et modèle intégrés à l'image : rien n'est recalculé au démarrage | API + front séparés : plus de code pour une démo |
+| **Streamlit Community Cloud** | démo publique gratuite déployée depuis le dépôt GitHub ; index Chroma versionné (4 Mo) : rien de coûteux n'est recalculé au démarrage | Hugging Face Spaces : le SDK Docker y est devenu payant et le SDK Streamlit natif n'existe plus ; API + front séparés : plus de code pour une démo |
 
 Toutes les décisions (et les écarts à la spécification initiale) sont tracées dans
 [`reports/decisions.md`](reports/decisions.md).
@@ -115,8 +115,8 @@ Toutes les décisions (et les écarts à la spécification initiale) sont tracé
 Deux candidats multilingues étaient prévus : `intfloat/multilingual-e5-small` (118 M paramètres,
 470 Mo) et `BAAI/bge-m3` (568 M paramètres, 2,3 Go). **Seul e5-small est évalué et déployé** : la
 comparaison avec bge-m3 a été reportée, car son index demandait environ 3 h d'embeddings sur le CPU de
-développement (Intel i5 de 2017). e5-small reste adapté à l'offre gratuite de Hugging Face Spaces
-(2 vCPU) : ~0,1 s de recherche par question, image légère. Le code gère déjà bge-m3 ; la commande pour
+développement (Intel i5 de 2017). e5-small reste adapté à l'offre gratuite de Streamlit Community Cloud
+(~2,7 Go de RAM) : ~0,1 s de recherche par question, ~1 Go de mémoire au pic (mesuré). Le code gère déjà bge-m3 ; la commande pour
 reprendre la comparaison est dans [`reports/eval_results.md`](reports/eval_results.md).
 
 ## Démo publique : coûts maîtrisés

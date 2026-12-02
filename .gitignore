@@ -20,7 +20,11 @@ build/
 
 # Data (not versioned: large or regenerable)
 data/raw/*.pdf
-data/index/
+# Index : seul l'index Chroma du modèle déployé est versionné (~4 Mo), pour que
+# l'hébergeur n'ait rien à recalculer. BM25 est reconstruit au démarrage (< 1 s).
+data/index/*
+!data/index/multilingual-e5-small/
+.streamlit/secrets.toml
 logs/
 models/
 

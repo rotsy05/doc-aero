@@ -1,0 +1,8 @@
+{
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "dimension": 384,
+  "chunks": 1361,
+  "chunks_file": "data/processed/cs25_chunks.jsonl",
+  "embedding_seconds": 1177.6,
+  "built_at": "2026-12-02T18:31:32+00:00"
+}

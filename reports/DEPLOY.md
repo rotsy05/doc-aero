@@ -7,8 +7,11 @@ réglages de compte) n'a **pas** été fait. Voici, dans l'ordre, ce qu'il reste
 
 - PDF dans `data/raw/cs25_amdt27.pdf` (SHA-256 vérifié par `scripts/download_corpus.py`)
 - chunks : `data/processed/cs25_chunks.jsonl` (versionné)
-- index e5-small : `data/index/multilingual-e5-small/` + `data/index/bm25.pkl` (non versionnés,
-  ~7 Mo) — à reconstruire si les chunks changent : `uv run python scripts/build_index.py`
+- index Chroma e5-small : `data/index/multilingual-e5-small/` (**versionné**, ~4 Mo) — à
+  reconstruire et recommiter si les chunks changent : `uv run python scripts/build_index.py`.
+  L'index BM25 n'est pas versionné : il est reconstruit en mémoire au démarrage (< 1 s).
+- `requirements.txt` est exporté de `uv.lock` ; après tout `uv add`, le régénérer :
+  `uv export --frozen --no-dev --no-hashes --format requirements-txt -o requirements.txt`
 
 ## 1. Clé API Anthropic dédiée à la démo (Console Anthropic)
 
@@ -62,45 +65,44 @@ mode transparence activé, puis enregistrer une capture (ou un GIF court) dans
    git remote add origin git@github.com:<vous>/doc-aero.git
    git push -u origin main
    ```
-3. Remplacer `OWNER` dans le `README.md` (badge CI et lien de la démo).
+3. (Fait) `OWNER` remplacé par `rotsy05` dans le `README.md` (badge CI).
 4. Vérifier que le workflow **CI** (`.github/workflows/ci.yml` : ruff + pytest) passe au vert.
 
-## 6. Hugging Face Space (SDK Docker)
+## 6. Streamlit Community Cloud
 
-Limites de l'offre gratuite « CPU basic » à vérifier au moment du déploiement (au moment de
-l'écriture : 2 vCPU, 16 Go de RAM, mise en veille après inactivité). Avec e5-small, le
-modèle pèse 470 Mo et la recherche hybride prend ~0,1 s par question sur le Mac de dev ;
-bge-m3 pèse 2,3 Go (latences comparées dans `reports/eval_results.md`).
+Hugging Face Spaces a été abandonné : le SDK Docker y est devenu payant et le SDK Streamlit
+natif n'existe plus. Streamlit Community Cloud déploie directement depuis le dépôt GitHub,
+gratuitement (~2,7 Go de RAM ; l'app en utilise ~1 Go au pic, mesuré en local).
 
-> Le `Dockerfile` n'a pas été testé localement : Docker est installé mais son démon n'était
-> pas lancé, et je ne l'ai pas démarré (hors périmètre). Premier test : le build du Space,
-> ou `docker build -t docaero . && docker run -p 7860:7860 -e ANTHROPIC_API_KEY=... docaero`.
-
-1. Créer un Space : https://huggingface.co/new-space → SDK **Docker**, matériel **CPU basic**.
-2. Dans *Settings → Variables and secrets* :
-   - secret `ANTHROPIC_API_KEY` = la clé du Workspace de démo ;
-   - variables facultatives : `LLM_MODEL` (défaut : le modèle Haiku de `src/doc_aero/config.py`),
-     `DEMO_MAX_QUESTIONS_PER_SESSION` (10), `DEMO_MAX_QUESTIONS_PER_HOUR` (100).
-3. Pousser le code **et les index** vers le Space (les index ne sont pas dans le dépôt GitHub) :
-   ```bash
-   git clone https://huggingface.co/spaces/<vous>/doc-aero ../hf-space
-   # uniquement les fichiers versionnés (jamais .env, .venv, models/…) + les index
-   git ls-files | rsync -a --files-from=- ./ ../hf-space/
-   rsync -a data/index ../hf-space/data/
-   [ -f data/demo_cache.json ] && cp data/demo_cache.json ../hf-space/data/
-   cp deploy/hf_space/README.md ../hf-space/README.md   # en-tête YAML requis par HF
-   cd ../hf-space
-   git lfs install && git lfs track "data/index/**" "*.pdf"   # HF refuse les binaires hors LFS
-   git add .gitattributes && git add -f data/index && git add .
-   git status   # vérifier qu'aucun .env n'apparaît
-   git commit -m "Deploy DocAero" && git push
-   ```
-4. Le Dockerfile télécharge le modèle d'embeddings pendant la construction de l'image :
-   rien n'est recalculé au démarrage.
-5. Tester la démo publique : une question d'exemple (instantanée), une question libre,
-   onze questions d'affilée (la 11e doit être refusée proprement), une clé invalide dans
-   « Votre clé API » (message d'erreur, pas de stack trace).
-6. Mettre l'URL du Space en haut du `README.md` et dans la page « À propos ».
+1. Pousser `main` sur GitHub (l'index Chroma est versionné, rien d'autre à envoyer).
+2. Sur https://share.streamlit.io, se connecter avec le compte GitHub `rotsy05`, puis
+   **Create app → Deploy a public app from GitHub** :
+   - Repository : `rotsy05/doc-aero`, Branch : `main`
+   - Main file path : `app/streamlit_app.py`
+   - App URL : `doc-aero` (→ https://doc-aero.streamlit.app ; si ce nom est pris, en choisir
+     un autre et mettre à jour le lien en haut du `README.md`)
+3. **Advanced settings** :
+   - Python version : **3.11**
+   - Secrets (format TOML) :
+     ```toml
+     ANTHROPIC_API_KEY = "sk-ant-..."
+     # facultatif :
+     # DEMO_MAX_QUESTIONS_PER_SESSION = 10
+     # DEMO_MAX_QUESTIONS_PER_HOUR = 100
+     ```
+     Les secrets ne sont jamais dans le dépôt (`.streamlit/secrets.toml` est ignoré par git).
+     L'app les lit via `st.secrets` et les variables d'environnement.
+4. **Deploy**. Premier démarrage : installation des dépendances (`requirements.txt` ou
+   `uv.lock`, mêmes versions), puis téléchargement du modèle e5-small (~470 Mo) dans
+   `models/`, gardé en mémoire ensuite (`st.cache_resource`). Compter 2 à 5 minutes.
+   - Si les logs signalent « unsupported version of sqlite3 », le contournement
+     `pysqlite3-binary` (Linux) est déjà en place : vérifier qu'il figure bien dans
+     `requirements.txt`.
+5. Tester la démo publique : une question d'exemple (instantanée, servie par le cache),
+   une question libre, onze questions d'affilée (la 11e doit être refusée proprement),
+   une clé invalide dans « Votre clé API » (message d'erreur, pas de stack trace).
+6. Après une période d'inactivité, l'app se met en veille : la réveiller avant une démo
+   (le réveil reprend l'étape 4, quelques minutes).
 
 ## 7. (Optionnel) Reprendre la comparaison avec bge-m3
 
@@ -108,6 +110,7 @@ Reportée à votre demande (~3 h d'embeddings sur ce CPU). Pour la reprendre pui
 est meilleur, le déployer à la place d'e5-small :
 - construire son index : `uv run python scripts/build_index.py --embedding-model BAAI/bge-m3`
   (plusieurs heures sur un CPU portable) ;
-- définir la variable `EMBEDDING_MODEL=BAAI/bge-m3` dans le Space **et** passer
-  `--build-arg EMBEDDING_MODEL=BAAI/bge-m3` (sur HF : variable du même nom, lue au build) ;
-- vérifier la RAM et la latence sur le Space avant de figer ce choix.
+- versionner son index (`data/index/bge-m3/`, à autoriser dans `.gitignore`) et ajouter
+  `EMBEDDING_MODEL = "BAAI/bge-m3"` aux secrets de l'app ;
+- attention à la RAM : bge-m3 pèse 2,3 Go, ce qui dépasse probablement la limite de
+  Streamlit Community Cloud (~2,7 Go au total).

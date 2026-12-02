@@ -5,13 +5,20 @@ Lancer : `uv run streamlit run app/streamlit_app.py`
 
 from __future__ import annotations
 
+import contextlib
 import html
 import json
 import logging
+import sys
+from pathlib import Path
 
 import streamlit as st
 
-from doc_aero.config import PROJECT_ROOT, get_settings
+# Filet de sécurité si le paquet n'est pas installé (ex. hébergeur qui n'installe que
+# les dépendances) : le code source est dans src/.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from doc_aero.config import PROJECT_ROOT, apply_secrets, get_settings
 from doc_aero.demo_guard import (
     EXAMPLE_QUESTIONS,
     GlobalRateLimiter,
@@ -28,6 +35,16 @@ from doc_aero.pipeline import Pipeline
 from doc_aero.ui_helpers import highlight, link_citations
 
 log = logging.getLogger("doc_aero.app")
+
+
+def _load_streamlit_secrets() -> None:
+    """Secrets de Streamlit Community Cloud (ou .streamlit/secrets.toml) → environnement."""
+    # Sans fichier de secrets, st.secrets lève une exception : on garde l'environnement.
+    with contextlib.suppress(Exception):
+        apply_secrets(st.secrets)
+
+
+_load_streamlit_secrets()
 settings = get_settings()
 
 st.set_page_config(page_title="DocAero — CS-25", page_icon="✈️", layout="wide")

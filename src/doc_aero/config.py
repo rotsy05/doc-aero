@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import os
+from collections.abc import Mapping, MutableMapping
 from functools import lru_cache
 from pathlib import Path
 
@@ -52,3 +54,18 @@ class Settings(BaseSettings):
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
     return Settings()
+
+
+def apply_secrets(secrets: Mapping, environ: MutableMapping[str, str] | None = None) -> list[str]:
+    """Copie les secrets de premier niveau (ex. `st.secrets`) dans l'environnement.
+
+    Une variable déjà définie dans l'environnement est prioritaire. Renvoie les noms
+    copiés (jamais les valeurs). À appeler avant le premier `get_settings()`.
+    """
+    env = os.environ if environ is None else environ
+    copied = []
+    for key, value in secrets.items():
+        if isinstance(value, str | int | float | bool) and key.upper() not in env:
+            env[key.upper()] = str(value)
+            copied.append(key.upper())
+    return copied

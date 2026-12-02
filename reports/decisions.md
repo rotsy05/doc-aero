@@ -84,7 +84,7 @@ Chaque entrée : ce qui a été décidé, pourquoi, et l'alternative écartée.
   identique à la référence (moyenne pour e5, CLS pour bge-m3), normalisation L2, préfixes
   `query:` / `passage:` pour e5. L'interface `Embedder` est inchangée.
 - `onnxruntime` borné à `<1.24` et `bcrypt` (dépendance de ChromaDB) à `<5.1` :
-  dernières versions avec wheel macOS x86_64 ; bornes compatibles Linux (HF Spaces).
+  dernières versions avec wheel macOS x86_64 ; bornes compatibles Linux (hébergeur de la démo).
 - Modèles téléchargés dans `models/` (dans le projet, non versionné) et non dans le cache
   global de l'utilisateur.
 
@@ -179,3 +179,24 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
   (2,3 Go, non versionnés) : la comparaison peut être reprise sans rien modifier.
 - Le disque dispose désormais d'environ 35 Go libres : la contrainte de place notée au
   début de la session n'est plus bloquante.
+
+## Déploiement
+
+### D24 — Streamlit Community Cloud au lieu de Hugging Face Spaces
+- **Constat** : sur Hugging Face Spaces, le SDK Docker est devenu payant et il n'y a plus de
+  SDK Streamlit natif. La démo doit rester gratuite.
+- **Décision** : Streamlit Community Cloud, qui déploie directement depuis le dépôt GitHub
+  (`app/streamlit_app.py`, Python 3.11, secret `ANTHROPIC_API_KEY`). Le `Dockerfile` et la
+  configuration du Space sont retirés : jamais testés, ils auraient trompé le lecteur.
+- **Index** : l'index Chroma d'e5-small (~4 Mo) est **versionné**. Le reconstruire au premier
+  démarrage prendrait ~20 min de calcul d'embeddings (mesuré sur le CPU de dev), à chaque
+  réveil de l'app : inacceptable pour une démo. BM25, lui, n'est pas versionné : il se
+  reconstruit en mémoire en moins d'une seconde, ce qui évite de versionner notre propre pickle.
+- **Dépendances** : `requirements.txt` exporté de `uv.lock` (mêmes versions, `-e .` installe le
+  paquet). Pas de PyTorch : ONNX Runtime suffit. `pysqlite3-binary` (Linux) remplace la SQLite
+  système si elle est trop ancienne pour ChromaDB (< 3.35, cas connu sur cet hébergeur).
+- **Mémoire** : pic mesuré à ~1 Go (modèle, index, Streamlit, SDK) pour ~2,7 Go disponibles.
+  Le modèle d'embeddings est téléchargé au premier démarrage puis gardé en mémoire
+  (`st.cache_resource`).
+- **Secrets** : lus via `st.secrets` (copiés dans l'environnement au démarrage de l'app) et
+  via les variables d'environnement ; `.streamlit/secrets.toml` est ignoré par git.
