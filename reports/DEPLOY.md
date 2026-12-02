@@ -83,16 +83,18 @@ bge-m3 pèse 2,3 Go (latences comparées dans `reports/eval_results.md`).
      `DEMO_MAX_QUESTIONS_PER_SESSION` (10), `DEMO_MAX_QUESTIONS_PER_HOUR` (100).
 3. Pousser le code **et les index** vers le Space (les index ne sont pas dans le dépôt GitHub) :
    ```bash
-   git clone https://huggingface.co/spaces/<vous>/doc-aero hf-space
-   rsync -a --exclude .git --exclude .venv --exclude models --exclude logs \
-         --exclude data/raw ./ hf-space/
-   cp deploy/hf_space/README.md hf-space/README.md   # en-tête YAML requis par HF
-   cd hf-space
-   git add -f data/index data/processed data/demo_cache.json
-   git add . && git commit -m "Deploy DocAero" && git push
+   git clone https://huggingface.co/spaces/<vous>/doc-aero ../hf-space
+   # uniquement les fichiers versionnés (jamais .env, .venv, models/…) + les index
+   git ls-files | rsync -a --files-from=- ./ ../hf-space/
+   rsync -a data/index ../hf-space/data/
+   [ -f data/demo_cache.json ] && cp data/demo_cache.json ../hf-space/data/
+   cp deploy/hf_space/README.md ../hf-space/README.md   # en-tête YAML requis par HF
+   cd ../hf-space
+   git lfs install && git lfs track "data/index/**" "*.pdf"   # HF refuse les binaires hors LFS
+   git add .gitattributes && git add -f data/index && git add .
+   git status   # vérifier qu'aucun .env n'apparaît
+   git commit -m "Deploy DocAero" && git push
    ```
-   (`data/index` contient des fichiers binaires : si le Space les refuse, activer Git LFS /
-   Xet avec `git lfs track "data/index/**"` avant le `git add`.)
 4. Le Dockerfile télécharge le modèle d'embeddings pendant la construction de l'image :
    rien n'est recalculé au démarrage.
 5. Tester la démo publique : une question d'exemple (instantanée), une question libre,
