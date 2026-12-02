@@ -81,9 +81,18 @@ Le jeu *held-out* (16 questions) a été écrit **après** le gel des réglages 
 généralisent. Sur ces jeux, BM25 + glossaire seul fait presque aussi bien que l'hybride : avec e5-small,
 le canal vectoriel apporte surtout des gains de rang (MRR) — voir « Choix du modèle d'embeddings ».
 
-**Génération** (précision des citations, taux de refus correct hors corpus, faux refus) : métriques
-implémentées (`scripts/evaluate.py --with-llm`), à lancer avec une clé API — voir
-[`reports/DEPLOY.md`](reports/DEPLOY.md).
+**Génération** (40 questions, modèle Haiku, `scripts/evaluate.py --with-llm`) :
+
+| Mesure | Résultat |
+|---|---|
+| Citations valides (article cité présent dans les extraits fournis) | 85 % |
+| Réponse qui cite un article attendu (questions couvertes) | 75 % |
+| Refus correct sur les questions hors corpus | 100 % (8/8) |
+| Faux refus sur les questions couvertes | 6 % (2/32) |
+| Réponses couvertes sans aucune citation | 4 |
+
+Les citations invalides sont signalées dans l'interface et journalisées (`logs/queries.jsonl`) : le
+pipeline ne les masque pas, il les rend visibles.
 
 ## Choix techniques et alternatives écartées
 

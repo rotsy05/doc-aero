@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02 18:52 UTC",
+  "date": "2026-12-02 19:53 UTC",
   "top_k": 6,
   "n_covered": 32,
   "n_oos": 8,
@@ -18,7 +18,7 @@
         "mrr": 0.4661458333333333,
         "hit@6[semantic]": 0.5925925925925926,
         "hit@6[ref]": 1.0,
-        "latency_ms_p50": 2.8778535015590023
+        "latency_ms_p50": 8.148777498718118
       },
       "rows": [
         {
@@ -608,7 +608,7 @@
         "mrr": 0.7015625,
         "hit@6[semantic]": 0.9259259259259259,
         "hit@6[ref]": 1.0,
-        "latency_ms_p50": 3.9499960003013257
+        "latency_ms_p50": 10.481129000254441
       },
       "rows": [
         {
@@ -1234,7 +1234,7 @@
         "mrr": 0.5338541666666666,
         "hit@6[semantic]": 0.5555555555555556,
         "hit@6[ref]": 0.8,
-        "latency_ms_p50": 20.2559025001392
+        "latency_ms_p50": 62.98166349733947
       },
       "rows": [
         {
@@ -1858,7 +1858,7 @@
         "mrr": 0.5677083333333334,
         "hit@6[semantic]": 0.6666666666666666,
         "hit@6[ref]": 1.0,
-        "latency_ms_p50": 25.719962000948726
+        "latency_ms_p50": 82.03892199890106
       },
       "rows": [
         {
@@ -2484,7 +2484,7 @@
         "mrr": 0.609375,
         "hit@6[semantic]": 0.6296296296296297,
         "hit@6[ref]": 1.0,
-        "latency_ms_p50": 33.230421498956275
+        "latency_ms_p50": 82.07316900006845
       },
       "rows": [
         {
@@ -3110,7 +3110,7 @@
         "mrr": 0.6927083333333334,
         "hit@6[semantic]": 0.8148148148148148,
         "hit@6[ref]": 1.0,
-        "latency_ms_p50": 25.787081500311615
+        "latency_ms_p50": 89.41942399906111
       },
       "rows": [
         {
@@ -3736,7 +3736,7 @@
         "mrr": 0.6979166666666666,
         "hit@6[semantic]": 0.8518518518518519,
         "hit@6[ref]": 1.0,
-        "latency_ms_p50": 29.418787500617327
+        "latency_ms_p50": 85.64670049599954
       },
       "rows": [
         {
@@ -4362,7 +4362,7 @@
         "mrr": 0.6979166666666666,
         "hit@6[semantic]": 0.8518518518518519,
         "hit@6[ref]": 1.0,
-        "latency_ms_p50": 29.760432998955366
+        "latency_ms_p50": 79.06717250079964
       },
       "rows": [
         {
@@ -4990,7 +4990,7 @@
         "mrr": 0.28125,
         "hit@6[semantic]": 0.3125,
         "hit@6[ref]": 0.0,
-        "latency_ms_p50": 2.4156575000233715
+        "latency_ms_p50": 14.15519800139009
       },
       "rows": [
         {
@@ -5282,7 +5282,7 @@
         "mrr": 0.5541666666666667,
         "hit@6[semantic]": 0.75,
         "hit@6[ref]": 0.0,
-        "latency_ms_p50": 3.193923497747164
+        "latency_ms_p50": 18.26254400293692
       },
       "rows": [
         {
@@ -5604,7 +5604,7 @@
         "mrr": 0.375,
         "hit@6[semantic]": 0.5,
         "hit@6[ref]": 0.0,
-        "latency_ms_p50": 19.31741900079942
+        "latency_ms_p50": 71.61317200007034
       },
       "rows": [
         {
@@ -5926,7 +5926,7 @@
         "mrr": 0.4395833333333333,
         "hit@6[semantic]": 0.5625,
         "hit@6[ref]": 0.0,
-        "latency_ms_p50": 29.92216799975722
+        "latency_ms_p50": 71.39512700086925
       },
       "rows": [
         {
@@ -6248,7 +6248,7 @@
         "mrr": 0.4270833333333333,
         "hit@6[semantic]": 0.5,
         "hit@6[ref]": 0.0,
-        "latency_ms_p50": 28.298539999013883
+        "latency_ms_p50": 87.82484749826835
       },
       "rows": [
         {
@@ -6570,7 +6570,7 @@
         "mrr": 0.5572916666666666,
         "hit@6[semantic]": 0.6875,
         "hit@6[ref]": 0.0,
-        "latency_ms_p50": 29.349946500587976
+        "latency_ms_p50": 81.08888350034249
       },
       "rows": [
         {
@@ -6892,7 +6892,7 @@
         "mrr": 0.5697916666666667,
         "hit@6[semantic]": 0.75,
         "hit@6[ref]": 0.0,
-        "latency_ms_p50": 27.455927000119118
+        "latency_ms_p50": 85.08323850037414
       },
       "rows": [
         {
@@ -7214,7 +7214,7 @@
         "mrr": 0.5697916666666667,
         "hit@6[semantic]": 0.75,
         "hit@6[ref]": 0.0,
-        "latency_ms_p50": 26.429000497955712
+        "latency_ms_p50": 65.10896750114625
       },
       "rows": [
         {
@@ -7524,5 +7524,522 @@
       ]
     }
   ],
-  "generation": []
+  "generation": [
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "summary": {
+        "citation_precision": 0.8505747126436781,
+        "answers_without_citation": 4,
+        "correct_refusal_rate": 1.0,
+        "false_refusal_rate": 0.0625,
+        "cites_expected_article": 0.75,
+        "degraded": 0
+      },
+      "rows": [
+        {
+          "id": "q01",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "**Réponse directe :** une condition de panne catastrophique doit être **extrêmement improbable** (extremely improbable). En probabilité quantitative, cela correspond à un ordre de grandeur d'environ **10⁻⁹** par heure de vol ou moins (AMC 25.1309 §8 [1]; AMC 25.1309 §7 [2]).\n\n**Détails :**\n\n- **Objectif qualitatif :** « Catastrophic » est associé à « Extremely Improbable » (AMC 25.1309 §8, Figure 2b [1]).\n- **Référence quantitative :** la probabilité moyenne par heure\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q02",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 6,
+          "valid_citations": 5,
+          "invalid": [
+            "CS 25.1"
+          ],
+          "cited_expected": true,
+          "answer": "**Réponse :** Les alertes **Warning** doivent être **rouges**, et les alertes **Caution** doivent être **ambres ou jaunes**.\n\n- **Warning :** rouge (red) (CS 25.1322(e)(1)(i) [1]).\n- **Caution :** ambre ou jaune (amber or yellow) (CS 25.1322(e)(1)(ii) [1]).\n- **Advisory :** toute couleur sauf le rouge ou le vert (any colour except red or green) (CS 25.1322(e)(1)(iii) [1]).\n- Le code couleur est une **exigence** CS, donc obligatoire (CS 25.1322(e) [1]).\n- Les AMC précisent que la couleur des voyants Master Warning doit être la même que celle des alertes Warning associées, et que celle du Master Caution doit être la même que celle des alertes Caution associées (AMC 25.1322 [2]). Il s'agit d'un moyen acceptable de conformité, non contraignant.\n- Pour les écrans monochromes, la catégorie doit être distinguée par des techniques de codage visuel (CS 25.1\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q03",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 4,
+          "valid_citations": 3,
+          "invalid": [
+            "CS 25.853(d)"
+          ],
+          "cited_expected": true,
+          "answer": "**Réponse :** Pour un avion ayant plus de 44 passagers, l'ensemble de la capacité maximale en sièges, équipage compris, doit pouvoir être évacué vers le sol en **90 secondes** lors d'une démonstration dans des conditions d'urgence simulées (CS 25.803(c) [2]).\n\n- Cette démonstration réelle suit les critères de l'Appendix J (CS 25.803(c) [2]). Une combinaison d'analyse et d'essais peut être acceptée si l'Agency constate qu'elle fournit des données équivalentes (CS 25.803(c) [2]).\n- Pour les avions non exploités commercialement, S25.20(a)(2) prévoit qu'il n'est pas nécessaire de démontrer la conformité à CS 25.853(d) si l'on montre, par essai ou combinaison essai/analyse dans les conditions de l'Appendix J, que le temps maximal d'évacuation de tous les occupants ne dépasse pas **45 secondes** (Appendix S, S25.20(a)(2) [3]). Il s'agit d'une disposition spécifique qui ne remplace pas la limite de 90 secondes pour les autres cas.\n- L'évacuation est considérée comme terminée lorsque le dernier occupant a quitté l'avion et se trouve au sol. Pour les occupants utilisant des marches ou rampes, ils sont considérés au sol lorsqu'ils se trouvent sur la marche ou la rampe, sous réserve de conditions de débit (App\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q04",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "Une issue de secours de Type I doit présenter une ouverture rectangulaire d'au moins **61 cm (24 inches) de large sur 121,9 cm (48 inches) de haut**, avec des rayons de coin (corner radii) non supérieurs à 20,3 cm (8 inches) (CS 25.807(a)(1) [6]).\n\n- Il s'agit d'une exigence (CS), donc contraignante.\n- L'issue doit être de plain-pied (floor-level exit) (CS 25.807(a)(1) [6]).\n- Une ouverture plus grande est admise si l'ouverture rectangulaire spécifiée peut y être inscrite et si la base de cette ouverture inscrite respecte les hauteurs de marche (step-up) et de descente (step-down) prescrites (CS 25.807(c) [6])."
+        },
+        {
+          "id": "q05",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 7,
+          "valid_citations": 7,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "Le système d'éclairage de secours de la cabine doit être indépendant de l'éclairage principal, et comprendre à la fois des éléments intérieurs et extérieurs (CS 25.812(a) [1]).\n\n**Éléments intérieurs** (CS 25.812(a)(1) [1]) :\n- Signalisation lumineuse des issues de secours et panneaux de localisation\n- Éclairage général de la cabine\n- Éclairage intérieur des zones des issues de secours\n- Marquage lumineux de cheminement au sol (floor proximity escape path marking)\n\n**Éléments extérieurs** (CS 25.812(a)(2) [1]) :\n- Éclairage de secours extérieur (exterior emergency lighting), détaillé au CS 25.812(g) [2]\n\n**Exigences complémentaires (CS, binding) :**\n- Les sources d'éclairage général peuvent être communes avec l'éclairage principal, à condition que l'alimentation du système de secours soit indépendante de celle de l'éclairage principal (CS 25.812(a) [1]).\n- Éclairage général minimal sur l'allée centrale : moyenne d'au moins 0,5 lux et au moins 0,1 lux à chaque intervalle de 1,02 m (CS 25.812(c) [1]).\n- Éclairage d'au moins 0,2 lux au sol dans le passage menant aux issues de plancher (CS 25.812(d) [1]).\n- Autonomie d'au moins 10 minutes à des conditions ambiantes critiques après un atterrissage d'urgence (CS 25.812(i) [\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q06",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "**Réponse directe :** Les coussins de siège passagers doivent satisfaire aux essais de la partie II de l'Appendice F (Part II), en plus des critères d'inflammabilité applicables à tous les matériaux (CS 25.853(c) [3]).\n\n**Détails clés :**\n\n- **Exigence (CS, contraignante) :** Les coussins de siège, sauf ceux des sièges de membres d'équipage de conduite, doivent satisfaire à l'Appendice F, partie II, «\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q07",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "**Réponse directe :** La CS 25.571 impose de démontrer, par évaluation de la résistance, de la conception dét\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q08",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 5,
+          "valid_citations": 3,
+          "invalid": [
+            "CS 25.201(d)",
+            "CS 25.103(b)(5)"
+          ],
+          "cited_expected": true,
+          "answer": "Stall warning must begin at a speed that exceeds the stall-identification speed, or VSR, by a minimum margin. The margins are:\n\n- **Versus stall identification (CS 25.207(c) [2]):** When speed is reduced at no more than 0.5 m/s² (one knot per second), stall warning must begin at VSW, in each normal configuration, at a speed exceeding the stall-identification speed under CS 25.201(d) by **not less than 5 knots (9.3 km/h) or 5% CAS, whichever is greater**. Once started, warning must continue until the angle of attack is reduced to approximately the value at which it began.\n- **Versus VSR (CS 25.207(d) [2]):** In straight flight with engines idling, at the centre-of-gravity position in CS 25.103(b)(5), VSW in each normal configuration must exceed VSR by **not less than 3 knots (5.6 km/h) or 3% CAS, whichever is greater**.\n- **Turning flight and recovery timing (CS 25.207(f) [2]):** Separately, the margin must allow recovery starting not less than one second after stall warning onset in slowdown turns with at least 1.5g and deceleration of at least 1 m/s²\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q09",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 3,
+          "valid_citations": 2,
+          "invalid": [
+            "CS 25.111(c)(2)"
+          ],
+          "cited_expected": true,
+          "answer": "V2 n'est pas définie directement comme un multiple de VR. Le texte fixe une borne inférieure de V2 liée à VR, et V2MIN est défini à partir de VSR et de VMC.\n\n- **Borne liée à VR :** V2 ne peut pas être inférieure à VR plus l'accroissement de vitesse acquis avant d'atteindre 11 m (35 ft) au-dessus de la surface de décollage, cet accroissement étant déterminé selon CS 25.111(c)(2) (CS 25.107(c)(2) [1]).\n- **V2MIN :** V2MIN, en vitesse conventionnelle corrigée (CAS), ne peut pas être inférieur à 1,13 VSR (bimoteurs et tri-turbopropulseurs, et turboréacteurs sans moyen de réduction significative de la vitesse de décrochage moteur en panne), à 1,08 VSR (certains autres cas), ou à 1,10 VMC (CS 25.107(b) [1]).\n- **Condition de gradient :** V2 doit être choisie par le demandeur pour\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q10",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 4,
+          "valid_citations": 4,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "La VMCG est la vitesse minimale de contrôle au sol : la vitesse corrigée (calibrated airspeed) pendant la course de décollage à laquelle, si le moteur critique tombe soudainement en panne, il est possible de maintenir le contrôle de l'avion au moyen de la gouverne de direction seule (sans direction de roulette avant), dans la limite de 667 N (150 lbf), et de la commande latérale pour garder les ailes horizontales, afin de poursuivre le décollage en sécurité (CS 25.149(e) [2]).\n\nÉléments clés (exigences CS, contraignantes) :\n- Le trajet de l'avion ne doit pas s'écarter de plus de 9,1 m (30 ft) latéralement de l'axe de piste, entre la panne et le retour à une direction parallèle à l'axe (CS 25.149(e) [2]).\n- Elle se détermine avec : l'avion dans chaque configuration de décollage (ou la plus critique, au choix du demandeur), puissance maximale de décollage sur les moteurs opérants, centrage le plus défavorable, avion trimé pour le décollage, et masse la plus défavorable de la plage de masses au décollage (CS 25.149(e)(1)-(5) [2]).\n- La VEF ne peut pas être inférieure à la VMCG (CS 25.107(a)(1) [5]).\n\nNote : l'AMC 25.149(e) [1] (guidance, non contraignant) ind\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q11",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 4,
+          "valid_citations": 4,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "**Réponse directe :** L'avion doit être protégé contre les effets catastrophiques de la foudre (catastrophic effects from lightning). Le moyen de conformité dépend du type de composant (CS 25.581 [3]).\n\n**Exigences (CS, obligatoires) :**\n\n- **Règle générale :** « The aeroplane must be protected against catastrophic effects from lightning » (CS 25.581(a) [3]).\n- **Composants métalliques :** la conformité peut être démontrée en (CS 25.581(b) [3]) :\n  - assurant une liaison équipotentielle correcte (bonding) des composants à la cellule (airframe) ; ou\n  - concevant les composants de sorte qu'un impact de foudre ne mette pas l'avion en danger.\n- **Composants non métalliques :** la conformité peut être démontrée en (CS 25.581(c) [3]) :\n  - concevant les composants pour minimiser l'effet d'un impact ; ou\n  - intégrant des moyens acceptables de dériver le courant électrique résultant afin de ne pas mettre l'avion en danger.\n- **Systèmes élect\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q12",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "**Short answer:** CS 25.1317 requires electrical and electronic systems to be protected against High-Intensity Radiated Fields (HIRF). The level of protection depends on how critical the system's function is, and the environments and test levels are set out in Appendix R. These are binding CS requirements.\n\n**Requirements (CS 25.1317 [1])**\n\n- **\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q13",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 3,
+          "valid_citations": 2,
+          "invalid": [
+            "CS 25.801"
+          ],
+          "cited_expected": false,
+          "answer": "**Réponse directe :** Les excerpts contiennent des exigences (CS 25.1415) sur l'équipement d'amerrissage, mais pas les exigences de certification pour l'amerrissage elles-mêmes (CS 25.801 n'y figure pas).\n\n**Exigences contraignantes (CS, « must ») : CS 25.1415 [1]**\n\n- **Champ d'application :** l'équipement d'amerrissage des avions certifiés pour l'amerrissage au titre de CS 25.801 et requis par les règles d'exploitation doit respecter cet article (CS 25.1415(a) [1]).\n- **Radeaux et gilets :** chaque radeau de sauvetage\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q14",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 0,
+          "valid_citations": 0,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q15",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 0,
+          "valid_citations": 0,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "**Réponse directe :** Le CVR doit être approuvé et installé de façon à enregistrer les communications radio, celles de l'équipage sur le poste de pilotage, l'interphone et les signaux de navigation, avec au moins quatre can\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q16",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 4,
+          "valid_citations": 3,
+          "invalid": [
+            "CS 25.1323"
+          ],
+          "cited_expected": true,
+          "answer": "**Direct answer:** CS 25.1459 requires that each flight data recorder (FDR) required by the operating rules be approved and installed to meet the conditions in paragraphs (a) to (e) (CS 25.1459(a) [1]).\n\n**Key requirements (CS, binding):**\n\n- **Data sources:** The FDR must receive airspeed, altitude and directional data from sources meeting the accuracy requirements of CS 25.1323, 25.1325 and 25.1327, as appropriate (CS 25.1459(a)(1) [1]).\n- **Vertical acceleration sensor:** It must be rigidly attached and located within the approved centre of gravity limits, or no more than 25% of the mean aerodynamic chord forward or aft of them (\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q17",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "Le débit minimal dépend du type d'équipement installé pour l'équipage. Les excerpts ne donnent pas de valeur chiffrée en débit massique (kg/h ou l/min) : ils fixent une pression partielle d'oxygène à maintenir dans la trachée (mean tracheal oxygen partial pressure), pour un débit ventilatoire donné.\n\nCes règles sont des exigences CS (binding) ; aucun AMC sur ce point n'est fourni dans les excerpts.\n\n- **Équipement à débit continu (continuous flow)** : le débit minimal doit maintenir, pendant l'inspiration, une pression partielle moyenne d'oxygène trachéal de 149 mmHg, à 15 litres/min BTPS, avec un volume courant maximal de 700 cm³ et un intervalle constant entre les respirations (CS 25.1443(a) [3]).\n- **Équipement à la demande (demand equipment)** : le débit minim\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q18",
+          "covered": true,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "Je ne trouve pas cette information dans la documentation indexée. Les extraits ne contiennent aucune disposition sur les impacts d'oiseaux (bird strike) ni sur la masse d'oiseau à prendre en compte pour l'empennage. Le seul article lié à l'empennage est CS 25.427 [4], qui traite des charges dissymétriques sur l'empennage."
+        },
+        {
+          "id": "q19",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "Réponse directe : 2438 m (8000 ft) d'altitude cabine maximale, à l'altitude maximale de fonctionnement de l'avion en conditions normales (CS 25.841(a) [1]).\n\n- Exigence contraignante (CS, « must ») : les cabines pressurisées doivent être équipées pour fournir une altitude cabine ne dépassant pas 2438 m (8000 ft) à l'altitude maximale de fonctionnement en conditions normales (CS 25.841(a) [1]).\n- Pour une certification au-delà de 7620 m (25 000 ft), l'avion doit pouvoir maintenir au plus 4572 m (15 000 ft) en cas de défaillance raisonnablement probable du système de pressurisation (CS 25.841(a) [1]). Ce point concerne les défaillances, non les conditions normales."
+        },
+        {
+          "id": "q20",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 0,
+          "invalid": [
+            "CS 25.851(a)",
+            "AMC 25.857"
+          ],
+          "cited_expected": false,
+          "answer": "Au moins un extincteur portatif doit être placé dans la cabine passagers pour un avion ayant une capacité de 7 sièges passagers ou plus (CS 25.851(a), tel que résumé dans AMC 25.857 [1]). Les extraits ne donnent pas le nombre minimal exact pour les capacités plus élevées.\n\n- **Exigence (CS, obligatoire) :** CS 25.851(a) impose « one or more hand fire extinguishers » dans la cabine passagers pour les avions de 7 sièges passagers ou plus (CS 25.851(a) [1]).\n-\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q21",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "Un compartiment cargo de Classe C (Class C cargo compartment) est un compartiment qui ne satisfait ni aux exigences de la Classe A ni à celles de la Classe B, et qui dispose d'un système intégré d'extinction ou de suppression d'incendie (CS 25.857(c) [4]).\n\n**Exigences (CS 25.857(c), contraignantes) [4] :**\n- Un système séparé de détection de fumée ou d'incendie approuvé, donnant l'alerte au poste du pilote ou du mécanicien navigant.\n- Un système approuvé d'extinction ou de suppression intégré, contrôlable depuis le cockpit.\n- Des moyens d'exclure les quantités dangereuses de fumée, de flammes ou d'agent extincteur des compartiments occupés par l'équipage ou les passagers.\n- Des moyens de contrôler la ventilation et les courants d'air dans le compartiment, afin que l'agent utilisé puisse maîtriser tout incendie pouvant débuter dans le compartiment.\n\n**Précisions issues de l'AM\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q22",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 3,
+          "valid_citations": 2,
+          "invalid": [
+            "CS 25.1729"
+          ],
+          "cited_expected": true,
+          "answer": "Les ICA doivent être préparées conformément à l'**Appendice H** (Appendix H) de CS-25.\n\n- CS 25.1529 : « Instructions for Continued Airworthiness in accordance with Appendix H must be prepared. » (CS 25.1529 [5])\n- L'Appendice H précise que ses exigences s'appliquent à la préparation des ICA requises par CS 25.1529 et CS 25.1729 (Appendix H, H25.1(a) [3])."
+        },
+        {
+          "id": "q23",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 0,
+          "valid_citations": 0,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "**Réponse directe :** Les excerpts indiquent que la section Limitations de l'AFM doit présenter les limitations d'exploitation propres au modèle d'avion, exprimées en langage impératif (« must »), et que certaines limitations de poids, de bruit et d'exploitation doivent y figurer. La liste fournie est incomplète (le point F sur le vent arrière est tron\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q24",
+          "covered": true,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "Je ne trouve pas cette information dans la documentation indexée. Les extraits traitent des alertes en général (AMC 25.1322) et de l'alerte de configuration au décollage (AMC 25.703), mais aucun ne porte sur la configuration du train d'atterrissage à l'atterrissage."
+        },
+        {
+          "id": "q25",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "Les pneus des roues freinées doivent être gonflés à l'azote sec (dry nitrogen) ou avec un autre gaz démontré inerte (other gases shown to be inert). Ceci s'applique aux avions dont la masse maximale certifiée au décollage dépasse 34 019 kg (75 000 livres) (CS 25.733(e) [1]).\n\n- **Exigence (CS, contraignante) :** le mélange gazeux dans le pneu ne doit pas contenir plus de 5 % d'oxygène en volume (CS 25.733(e) [1]).\n- **Exceptions :** cette exigence ne s'applique pas s'il est démontré que le revêtement interne du pneu (tyre liner) ne produit pas de gaz volatil lorsqu'il est chauffé, ou si des moyens sont prévus pour empêcher les températures de pneu d'atteindre des niveaux dangereux (CS 25.733(e) [1]).\n\nLes extraits fournis ne contiennent pas d'AMC spécifique à ce paragraphe (e)."
+        },
+        {
+          "id": "q26",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "**Direct answer:** AMC 25-11 provides an acceptable means of compliance (AMC, not binding) for certain CS-25 specifications, plus general guidance on designing, installing, integrating and approving electronic flight deck displays, components and systems in large ae\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q27",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "Les exigences spécifiques à la sécurité de l'information (cybersécurité) figurent dans le CS 25.1319, complété par l'Appendice H et un AMC.\n\n- **Exigence (CS, contraignante) :** les équipements, systèmes et réseaux de l'avion, considérés séparément et en relation avec d'autres systèmes, doivent être protégés contre les interactions électroniques non autorisées intentionnelles (IUEIs) pouvant avoir des effets négatifs sur la sécurité de l'avion. Cette protection doit être démontrée en identifiant, évaluant et atténuant les risques de sécurité, selon les besoins (CS 25.1319(a) [1]).\n- **Procédures et ICA (CS, contraignante) :** lorsque le paragraphe (a) s'applique, le demandeur doit mettre à disposition des procédures et des Instructions for\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q28",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 0,
+          "valid_citations": 0,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q29",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "**Réponse directe :** Les excerpts exigent une séparation physique « adéquate » (adequate physical separation), mais ne donnent aucune distance minimale chiffrée. Elles précisent seulement la méthode et les cas particuliers.\n\n**Exigence générale (CS, obligatoire)**\n- Chaque EWIS doit avoir une séparation physique adéquate vis-à-vis des autres EWIS et systèmes, de sorte qu'une défaillance d'un composant EWIS ne crée pas de condition dangereuse (CS 25.1707(a) [2]).\n- Cette séparation s'obtient par une distance de séparation ou par une barrière offrant une protection équivalente à cette distance (CS 25.1707(a) [2]).\n\n**Cas particuliers (CS, obligatoires)**\n- Carburant, hydraulique, oxygène, eau/déchets : séparation adéquate, sauf si une connexion électrique est nécessaire, et fuite sur les EWIS ne doit pas créer de condition dangereuse (CS 25.1707(e), (f), (\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q30",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "**Réponse :** L'Appendix I (CS 25, Appendix I) fixe les exigences applicables aux aéronefs équipés d'\n\n_(réponse tronquée : limite de longueur atteinte)_"
+        },
+        {
+          "id": "q31",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 3,
+          "valid_citations": 3,
+          "invalid": [],
+          "cited_expected": true,
+          "answer": "Le pic de décélération du plancher doit atteindre au minimum **14 g** pour l'essai vertical et **16 g** pour l'essai longitudinal (CS 25.562(b)(1) [1]; CS 25.562(b)(2) [1]).\n\n- **Essai vertical (b)(1) :** variation de vitesse verticale d'au moins 10,7 m/s (35 ft/s), avec un pic de décélération atteint en au plus 0,08 s après l'impact et d'au moins 14 g (CS 25.562(b)(1) [1]).\n- **Essai longitudinal (b)(2) :** variation de vitesse longitudinale d'au moins 13,4 m/s (44 ft/s), avec un pic de décélération atteint en au plus 0,09 s après l'impact et d'au moins 16 g (CS 25.562(b)(2) [1]).\n- Ces seuils relèvent des exigences CS, donc contraignantes.\n- L'AMC 25.562 indique que les AC FAA 25.562-1B Change 1 et AC 20-146A sont acceptés comme moyens acceptables de conformité (AMC 25.562 [5]). Il s'agit de moyens de conformité, non d'exigences."
+        },
+        {
+          "id": "q32",
+          "covered": true,
+          "refused": false,
+          "degraded": false,
+          "error": null,
+          "citations": 3,
+          "valid_citations": 2,
+          "invalid": [
+            "CS 25.1397"
+          ],
+          "cited_expected": true,
+          "answer": "The question is in English, so I answer in English.\n\n**Direct answer:** The aeroplane must have an anti-collision light system consisting of one or more approved anti-collision lights, positioned so their light does not impair the crew's vision or detract from the conspicuity of the position lights, and meeting sub-paragraphs (b) to (f) (CS 25.1401(a) [6]).\n\nKey requirements (all binding CS provisions, CS 25.1401 [6]):\n\n- **Field of coverage (b):** Enough light to illuminate the vital areas around the aeroplane. Coverage must extend at least 75° above and 75° below the horizontal plane, except that obstructed-visibility solid angles totalling not more than 0.03 steradians are allowed within a 0.15 steradian solid angle centred on the rearward longitudinal axis.\n- **Flash frequency (c):** Effective flash frequency of 40 to 100 cycles per minute. In overlaps, frequencies may exceed 100 but not 180 cycles per minute.\n- **Colour (d):** Each light must be aviation red or aviation white, and meet CS 25.1397.\n- **Effective intensity (e), (f):** Minimum effective intensities by angle above or below the horizontal plane:\n  - 0° to 5°: 407 cd (400)\n  - 5° to 10°: 244 cd (240)\n  - 10° to 20°: 81 cd (80)\n  - 20° to 30°: 41 cd (40)\n  - 30° to 75°: 20 cd\n\nThe excerpts do not contain any acceptable means of compliance (AMC) for CS 25.1401, so no guidance on how to demonstrate compliance is available here."
+        },
+        {
+          "id": "o01",
+          "covered": false,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "Je ne trouve pas cette information dans la documentation indexée. Les extraits concernent le dégivrage des hélices (CS 25.929 [2]) et la prise en compte du givre accumulé avant l'activation du système (AMC 25.21(g) Appendix 1 [4]), mais ne décrivent aucune procédure de dégivrage au sol pour un A320."
+        },
+        {
+          "id": "o02",
+          "covered": false,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "Je ne trouve pas cette information dans la documentation indexée. Les extraits concernent la conception des avions gros porteurs (CS-25, par exemple CS 25.773 et AMC 25.671), et non la délivrance de licences de pilote."
+        },
+        {
+          "id": "o03",
+          "covered": false,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 0,
+          "valid_citations": 0,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "I cannot find this information in the indexed documentation. The question is in French, so the reply is: Je ne trouve pas cette information dans la documentation indexée. Les extraits indexés portent sur l'AFM, le décollage et l'atterrissage, le train avant, l'hélice, les freins, et les EWIS, mais aucun ne traite du prix d'un aéronef."
+        },
+        {
+          "id": "o04",
+          "covered": false,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "Je ne trouve pas cette information dans la documentation indexée. Les extraits concernent les CS-25 et leurs AMC (notamment AMC 25.1309 §12, AMC 25-19 et l'Appendice H), mais aucun ne traite de l'agrément d'un organisme de maintenance Part-145."
+        },
+        {
+          "id": "o05",
+          "covered": false,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 1,
+          "valid_citations": 1,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "I cannot find this information in the indexed documentation. The excerpts cover related topics, such as the flight guidance system and control wheel steering in AMC No. 1 to CS 25.1329(g) [1], but they do not describe MCAS or the Boeing 737 MAX."
+        },
+        {
+          "id": "o06",
+          "covered": false,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 4,
+          "valid_citations": 2,
+          "invalid": [
+            "CS 25.671",
+            "CS 25.1302"
+          ],
+          "cited_expected": false,
+          "answer": "I cannot find this information in the indexed documentation. The excerpts only cover CS-25 (large aeroplanes), including CS 25.671, CS 25.1302, CS 25.777, and AMC 25.745(d), and contain no CS-29 (rotorcraft) material."
+        },
+        {
+          "id": "o07",
+          "covered": false,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 3,
+          "valid_citations": 3,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "Je ne trouve pas cette information dans la documentation indexée. Les extraits concernent uniquement les certifications CS-25 des avions de transport (par exemple AMC 25.929, CS 25.161, AMC 25.143), sans aucune référence aux drones de loisir."
+        },
+        {
+          "id": "o08",
+          "covered": false,
+          "refused": true,
+          "degraded": false,
+          "error": null,
+          "citations": 2,
+          "valid_citations": 2,
+          "invalid": [],
+          "cited_expected": false,
+          "answer": "Je ne trouve pas cette information dans la documentation indexée. Les extraits concernent les exigences de navigabilité CS-25 (par exemple CS 25.161 [5] et CS 25.771 [6]), pas les limitations de temps de vol des équipages."
+        }
+      ]
+    }
+  ]
 }
