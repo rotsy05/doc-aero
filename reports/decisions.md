@@ -155,3 +155,10 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
   `.env` : les métriques de génération (précision des citations, refus correct, faux
   refus) n'ont pas pu être mesurées, et `data/demo_cache.json` n'a pas pu être construit.
   Commandes à lancer : voir `reports/DEPLOY.md`.
+
+### D21 — Au plus 2 chunks par article dans le top-k (hors lookup)
+- Constat en testant l'UI (« protection contre la foudre ») : AMC 25.954, découpé en
+  14 chunks, occupait 4 des 6 places et repoussait CS 25.581 en 3e position (point
+  d'attention « les AMC dominent » de CLAUDE.md).
+- Neutre sur Hit@6 / MRR (jeu principal et held-out), meilleure diversité des extraits
+  donnés au LLM. Les chunks d'un article cité explicitement (lookup) ne sont pas plafonnés.

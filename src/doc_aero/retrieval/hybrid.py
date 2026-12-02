@@ -46,6 +46,7 @@ class HybridRetriever:
     # (cf. reports/eval_results.md) ; désactivée par défaut.
     bm25_coverage_weight: bool = False
     query_expansion: bool = True  # glossaire FR → EN pour BM25
+    max_per_article: int | None = 2  # plafond de chunks par article (hors lookup)
     by_id: dict[str, Chunk] = field(init=False)
     lookup: ArticleLookup = field(init=False)
 
@@ -103,6 +104,18 @@ class HybridRetriever:
             return (LOOKUP_BONUS if cid in lookup_ids else 0.0) + fused[cid], -len(cid)
 
         ordered = sorted(fused, key=sort_key, reverse=True)
+        if self.max_per_article:
+            # Diversité : un long AMC découpé en 15 chunks ne doit pas occuper tout le top-k.
+            # Les chunks d'un article explicitement cité (lookup) ne sont pas plafonnés.
+            seen: dict[str, int] = {}
+            diverse = []
+            for cid in ordered:
+                article = self.by_id[cid].article_id
+                if cid not in lookup_ids and seen.get(article, 0) >= self.max_per_article:
+                    continue
+                seen[article] = seen.get(article, 0) + 1
+                diverse.append(cid)
+            ordered = diverse
         if lookup_ids and len(ordered) > top_k:
             max_lookup = max(1, round(top_k * lookup_share))
             from_lookup = [c for c in ordered if c in lookup_ids][:max_lookup]

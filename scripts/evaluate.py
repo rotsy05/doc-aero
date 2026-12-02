@@ -39,7 +39,7 @@ from doc_aero.models import Chunk, RetrievedChunk
 from doc_aero.retrieval.hybrid import HybridRetriever, build_retriever, load_chunks
 
 KS = (1, 3, 6)
-FINAL = "hybride + glossaire (config. retenue)"
+FINAL = "hybride + glossaire + max 2 chunks/article (config. retenue)"
 
 
 @dataclass
@@ -342,6 +342,13 @@ def main() -> int:
         ("hybride, RRF simple", ("lookup", "vector", "bm25"), False, False, True),
         ("hybride + pondération BM25", ("lookup", "vector", "bm25"), True, False, True),
         ("hybride + pondération + glossaire", ("lookup", "vector", "bm25"), True, True, True),
+        (
+            "hybride + glossaire, sans plafond par article",
+            ("lookup", "vector", "bm25"),
+            False,
+            True,
+            True,
+        ),
         (FINAL, ("lookup", "vector", "bm25"), False, True, True),
     ]
     model_free_done = False
@@ -359,6 +366,7 @@ def main() -> int:
                 continue
             retriever.bm25_coverage_weight = weight
             retriever.query_expansion = expansion
+            retriever.max_per_article = None if "sans plafond" in label else 2
             for key, qset in (("retrieval", questions), ("holdout", holdout)):
                 if not qset:
                     continue
