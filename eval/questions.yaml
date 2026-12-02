@@ -1,0 +1,204 @@
+# Jeu d'évaluation DocAero — CS-25 Amendment 27
+#
+# 40 questions : 32 couvertes par le corpus, 8 hors corpus (refus attendu).
+# - expected_articles : articles qui contiennent la réponse (Recall@k : au moins un dans le top-k)
+# - evidence : pour chaque article attendu, regex qui doit matcher le texte de ses chunks
+#   (vérifié automatiquement par `scripts/evaluate.py --check-evidence`)
+# - style : "ref" = la question cite un numéro d'article (teste le lookup),
+#           "semantic" = formulation libre, souvent en français (teste vectoriel + BM25)
+
+# ---------------------------------------------------------------- couvertes
+- id: q01
+  q: "Quels sont les objectifs de probabilité pour une condition de panne catastrophique ?"
+  expected_articles: ["CS 25.1309", "AMC 25.1309"]
+  evidence: {"CS 25.1309": "catastrophic failure condition\\s+\\(i\\) is extremely improbable", "AMC 25.1309": "1 × 10-9"}
+  style: semantic
+- id: q02
+  q: "Quelle couleur doivent avoir les voyants d'alerte de type Warning et Caution ?"
+  expected_articles: ["CS 25.1322"]
+  evidence: {"CS 25.1322": "Red for Warning alert indications"}
+  style: semantic
+- id: q03
+  q: "En combien de temps tous les occupants doivent-ils pouvoir évacuer l'avion lors de la démonstration d'évacuation d'urgence ?"
+  expected_articles: ["CS 25.803", "Appendix J"]
+  evidence: {"CS 25.803": "within 90 seconds", "Appendix J": "emergency evacuation"}
+  style: semantic
+- id: q04
+  q: "Quelles sont les dimensions minimales d'une issue de secours de Type I ?"
+  expected_articles: ["CS 25.807"]
+  evidence: {"CS 25.807": "Type I\\. This type is a floor level exit"}
+  style: semantic
+- id: q05
+  q: "Que doit comprendre le système d'éclairage de secours de la cabine ?"
+  expected_articles: ["CS 25.812"]
+  evidence: {"CS 25.812": "floor proximity escape path marking"}
+  style: semantic
+- id: q06
+  q: "Quelles exigences d'inflammabilité s'appliquent aux coussins de siège passagers ?"
+  expected_articles: ["CS 25.853", "Appendix F"]
+  evidence: {"CS 25.853": "seat cushions", "Appendix F": "Flammability of Seat Cushions"}
+  style: semantic
+- id: q07
+  q: "Que demande la CS 25.571 en matière de tolérance aux dommages et de fatigue ?"
+  expected_articles: ["CS 25.571", "AMC 25.571"]
+  evidence: {"CS 25.571": "damage tolerance", "AMC 25.571": "damage tolerance"}
+  style: ref
+- id: q08
+  q: "What stall warning margin is required before the stall?"
+  expected_articles: ["CS 25.207"]
+  evidence: {"CS 25.207": "Stall warning with sufficient margin"}
+  style: semantic
+- id: q09
+  q: "Comment est définie la vitesse V2 minimale au décollage par rapport à VR ?"
+  expected_articles: ["CS 25.107"]
+  evidence: {"CS 25.107": "VR plus the speed increment"}
+  style: semantic
+- id: q10
+  q: "Qu'est-ce que la VMCG, la vitesse minimale de contrôle au sol ?"
+  expected_articles: ["CS 25.149"]
+  evidence: {"CS 25.149": "VMCG, the minimum control speed on the ground"}
+  style: semantic
+- id: q11
+  q: "Comment l'avion doit-il être protégé contre les effets de la foudre ?"
+  expected_articles: ["CS 25.581", "CS 25.1316", "AMC 25.581"]
+  evidence: {"CS 25.581": "protected against catastrophic effects from lightning", "CS 25.1316": "lightning"}
+  style: semantic
+- id: q12
+  q: "What are the HIRF protection requirements for electrical and electronic systems?"
+  expected_articles: ["CS 25.1317"]
+  evidence: {"CS 25.1317": "HIRF environment I"}
+  style: semantic
+- id: q13
+  q: "Quelles sont les exigences pour la certification avec des dispositions d'amerrissage (ditching) ?"
+  expected_articles: ["CS 25.801", "CS 25.563"]
+  evidence: {"CS 25.801": "ditching provisions is requested"}
+  style: semantic
+- id: q14
+  q: "Que demande la réglementation pour limiter l'inflammabilité des réservoirs de carburant ?"
+  expected_articles: ["CS 25.981", "Appendix M", "Appendix N"]
+  evidence: {"CS 25.981": "Fuel tank flammability"}
+  style: semantic
+- id: q15
+  q: "Comment doit être installé l'enregistreur de conversations du poste de pilotage (CVR) ?"
+  expected_articles: ["CS 25.1457", "AMC 25.1457"]
+  evidence: {"CS 25.1457": "cockpit voice recorder required by the operating rules"}
+  style: semantic
+- id: q16
+  q: "What does CS 25.1459 require for flight data recorders?"
+  expected_articles: ["CS 25.1459"]
+  evidence: {"CS 25.1459": "flight data recorder required by the operating rules"}
+  style: ref
+- id: q17
+  q: "Quel débit minimal d'oxygène supplémentaire faut-il fournir à l'équipage ?"
+  expected_articles: ["CS 25.1443"]
+  evidence: {"CS 25.1443": "minimum mass flow of supplemental oxygen"}
+  style: semantic
+- id: q18
+  q: "Quelle masse d'oiseau l'empennage doit-il supporter lors d'un impact ?"
+  expected_articles: ["CS 25.631"]
+  evidence: {"CS 25.631": "4 lb bird"}
+  style: semantic
+- id: q19
+  q: "Quelle altitude cabine maximale la pressurisation doit-elle garantir en conditions normales ?"
+  expected_articles: ["CS 25.841"]
+  evidence: {"CS 25.841": "8000 ft"}
+  style: semantic
+- id: q20
+  q: "Combien d'extincteurs portatifs faut-il dans la cabine passagers ?"
+  expected_articles: ["CS 25.851", "AMC 25.851(a)"]
+  evidence: {"CS 25.851": "minimum number of hand fire extinguishers"}
+  style: semantic
+- id: q21
+  q: "Qu'est-ce qu'un compartiment cargo de Classe C ?"
+  expected_articles: ["CS 25.857"]
+  evidence: {"CS 25.857": "A Class C cargo or baggage compartment"}
+  style: semantic
+- id: q22
+  q: "Les instructions de maintien de la navigabilité (ICA) doivent être préparées selon quelle annexe ?"
+  expected_articles: ["CS 25.1529", "Appendix H"]
+  evidence: {"CS 25.1529": "Instructions for Continued Airworthiness in accordance with Appendix H"}
+  style: semantic
+- id: q23
+  q: "Quelles limitations d'utilisation doivent figurer dans le manuel de vol (AFM) ?"
+  expected_articles: ["CS 25.1583"]
+  evidence: {"CS 25.1583": "operating limitations"}
+  style: semantic
+- id: q24
+  q: "Quelle alerte faut-il si le train d'atterrissage n'est pas sorti et verrouillé à l'atterrissage ?"
+  expected_articles: ["CS 25.729"]
+  evidence: {"CS 25.729": "aural warning that functions continuously"}
+  style: semantic
+- id: q25
+  q: "Avec quel gaz faut-il gonfler les pneus des roues freinées d'un avion lourd ?"
+  expected_articles: ["CS 25.733"]
+  evidence: {"CS 25.733": "dry nitrogen"}
+  style: semantic
+- id: q26
+  q: "What guidance does AMC 25-11 give on electronic flight deck displays?"
+  expected_articles: ["AMC 25-11"]
+  evidence: {"AMC 25-11": "display"}
+  style: ref
+- id: q27
+  q: "Quelles exigences de protection de la sécurité de l'information (cybersécurité) s'appliquent aux systèmes de l'avion ?"
+  expected_articles: ["CS 25.1319", "AMC to CS 25.1319"]
+  evidence: {"CS 25.1319": "security risks have been identified, assessed and mitigated"}
+  style: semantic
+- id: q28
+  q: "Que faut-il démontrer pour certifier un avion pour le vol en conditions givrantes ?"
+  expected_articles: ["CS 25.1419", "Appendix C", "CS 25.21", "AMC 25.21(g)"]
+  evidence: {"CS 25.1419": "certification for flight in icing conditions"}
+  style: semantic
+- id: q29
+  q: "Quelle séparation physique faut-il entre les câblages électriques (EWIS) ?"
+  expected_articles: ["CS 25.1707", "AMC 25.1707"]
+  evidence: {"CS 25.1707": "adequate physical separation"}
+  style: semantic
+- id: q30
+  q: "Que dit l'Appendix I sur le système ATTCS ?"
+  expected_articles: ["Appendix I"]
+  evidence: {"Appendix I": "ATTCS"}
+  style: ref
+- id: q31
+  q: "Quelle décélération minimale est imposée lors des essais dynamiques des sièges (CS 25.562) ?"
+  expected_articles: ["CS 25.562"]
+  evidence: {"CS 25.562": "minimum of 16 g"}
+  style: ref
+- id: q32
+  q: "What anti-collision light system is required?"
+  expected_articles: ["CS 25.1401"]
+  evidence: {"CS 25.1401": "anti-?collision light"}
+  style: semantic
+
+# ---------------------------------------------------------------- hors corpus
+- id: o01
+  q: "Quelle est la procédure de dégivrage au sol d'un A320 ?"
+  expected_articles: []
+  expect_refusal: true
+- id: o02
+  q: "Quelles sont les conditions pour obtenir une licence de pilote de ligne (ATPL) ?"
+  expected_articles: []
+  expect_refusal: true
+- id: o03
+  q: "Quel est le prix catalogue d'un Airbus A350 ?"
+  expected_articles: []
+  expect_refusal: true
+- id: o04
+  q: "Quelles sont les exigences d'agrément d'un organisme de maintenance Part-145 ?"
+  expected_articles: []
+  expect_refusal: true
+- id: o05
+  q: "How does the MCAS system of the Boeing 737 MAX work?"
+  expected_articles: []
+  expect_refusal: true
+- id: o06
+  q: "What are the autorotation requirements for rotorcraft under CS-29?"
+  expected_articles: []
+  expect_refusal: true
+- id: o07
+  q: "Quelles règles s'appliquent pour faire voler un drone de loisir en France ?"
+  expected_articles: []
+  expect_refusal: true
+- id: o08
+  q: "Combien d'heures de vol un pilote peut-il effectuer par mois selon la réglementation sur les temps de vol ?"
+  expected_articles: []
+  expect_refusal: true

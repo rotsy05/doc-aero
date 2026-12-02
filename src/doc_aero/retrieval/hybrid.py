@@ -1,6 +1,8 @@
 """Recherche hybride : lookup exact + vectoriel + BM25, fusionnés par Reciprocal Rank Fusion.
 
-RRF : score(d) = Σ_canal 1 / (k + rang_canal(d)), avec k = 60.
+RRF : score(d) = Σ_canal w_canal / (k + rang_canal(d)), avec k = 60 et w = 1.
+La requête BM25 est enrichie par un glossaire FR → EN (`glossary.py`). Option :
+w_bm25 = part des mots de la question connus du corpus (`bm25_coverage_weight`).
 Les chunks trouvés par le lookup exact reçoivent un bonus qui les place en tête
 (priorité maximale), ordonnés entre eux par leur score RRF sur les deux autres canaux.
 """
@@ -16,6 +18,7 @@ from doc_aero.models import Chunk, RetrievedChunk
 from doc_aero.retrieval.article_lookup import ArticleLookup
 from doc_aero.retrieval.bm25 import BM25Index
 from doc_aero.retrieval.embedder import Embedder, model_slug
+from doc_aero.retrieval.glossary import expand_query
 from doc_aero.retrieval.vector_store import VectorStore
 
 LOOKUP_BONUS = 1.0  # > tout score RRF possible (max 2/(k+1) ≈ 0,033)
@@ -39,6 +42,10 @@ class HybridRetriever:
     bm25: BM25Index
     rrf_k: int = 60
     candidates: int = 30
+    # Pondération BM25 par couverture : utile sans glossaire, contre-productive avec
+    # (cf. reports/eval_results.md) ; désactivée par défaut.
+    bm25_coverage_weight: bool = False
+    query_expansion: bool = True  # glossaire FR → EN pour BM25
     by_id: dict[str, Chunk] = field(init=False)
     lookup: ArticleLookup = field(init=False)
 
@@ -65,20 +72,25 @@ class HybridRetriever:
         if "vector" in channels and self.embedder is not None and self.vector_store is not None:
             query_vec = self.embedder.embed_query(question)
             ranked["vector"] = self.vector_store.search(query_vec, self.candidates, doc_types)
+        bm25_query = expand_query(question) if self.query_expansion else question
         if "bm25" in channels:
-            ranked["bm25"] = self.bm25.search(question, self.candidates, doc_types)
+            ranked["bm25"] = self.bm25.search(bm25_query, self.candidates, doc_types)
         lookup_ids = (
             [c.chunk_id for c in self.lookup.lookup(question, doc_types)]
             if "lookup" in channels
             else []
         )
 
+        weights = {name: 1.0 for name in ranked}
+        if "bm25" in ranked and self.bm25_coverage_weight:
+            weights["bm25"] = self.bm25.coverage(bm25_query)
+
         fused: dict[str, float] = {}
         channel_scores: dict[str, dict[str, float]] = {}
         channel_ranks: dict[str, dict[str, int]] = {}
         for name, results in ranked.items():
             for rank, (cid, score) in enumerate(results, start=1):
-                fused[cid] = fused.get(cid, 0.0) + 1.0 / (self.rrf_k + rank)
+                fused[cid] = fused.get(cid, 0.0) + weights[name] / (self.rrf_k + rank)
                 channel_scores.setdefault(cid, {})[name] = round(score, 4)
                 channel_ranks.setdefault(cid, {})[name] = rank
 

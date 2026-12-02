@@ -1,0 +1,6582 @@
+{
+  "date": "2026-12-02 18:42 UTC",
+  "top_k": 6,
+  "n_covered": 32,
+  "n_oos": 8,
+  "n_holdout": 16,
+  "retrieval": [
+    {
+      "model": "—",
+      "channels": "BM25 + lookup",
+      "summary": {
+        "hit@1": 0.34375,
+        "recall@1": 0.2890625,
+        "hit@3": 0.59375,
+        "recall@3": 0.4765625,
+        "hit@6": 0.625,
+        "recall@6": 0.5546875,
+        "mrr": 0.4609375,
+        "hit@6[semantic]": 0.5555555555555556,
+        "hit@6[ref]": 1.0,
+        "latency_ms_p50": 4.598957499183598
+      },
+      "rows": [
+        {
+          "id": "q01",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 0.5,
+          "top": [
+            "CS 25J1045",
+            "AMC 25.1309",
+            "CS 25.343",
+            "AMC No. 1 to CS 25.1329",
+            "CS 25.1707",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "CS 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC to Appendix S, S25.10(c)",
+            "CS 25.801",
+            "CS 25.1411",
+            "CS 25.561",
+            "CS 25.1438",
+            "AMC 25.813(e)"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.807",
+            "AMC 25.811(e)(4)",
+            "AMC to Appendix S, S25.20(b)",
+            "AMC 25.813(c)",
+            "AMC 25.1302",
+            "Appendix F"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.735",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.571",
+            "CS 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.613",
+            "AMC 25.571"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.207(c) and (d)",
+            "CS 25.207",
+            "AMC 25.145(a)",
+            "AMC 25.207(b)",
+            "AMC 25.143(h)",
+            "AMC 25.21(g)"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.107",
+            "AMC 25.111(b)",
+            "CS 25.111",
+            "AMC 25.1581",
+            "AMC 25.113(a)(2), (b)(2) and (c)(2)",
+            "AMC 25.107(d)"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.25,
+          "top": [
+            "AMC 25.149(e)",
+            "AMC 25.107(e)(3)",
+            "AMC 25.149",
+            "CS 25.149",
+            "AMC 25.777(c)",
+            "CS 25.107"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": []
+        },
+        {
+          "id": "q12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1317",
+            "Appendix R",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "CS 25.1316",
+            "CS 25.899"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "CS 25.1411",
+            "CS 25.801",
+            "CS 25.1415",
+            "CS 25.563",
+            "AMC 25.671",
+            "CS 25.1362"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.671"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC to Appendix S, S25.10(d) and (e)",
+            "AMC 25.1403",
+            "AMC 25.1460"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1459",
+            "AMC 25-11",
+            "AMC 25.1459",
+            "AMC 25.1457",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1309",
+            "AMC 25.621(c)(1)",
+            "AMC to Appendix F, Part IV",
+            "AMC 25.1309",
+            "AMC to Appendix N, N25.1(b)",
+            "AMC 25.509"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.427",
+            "AMC 25.963(d)",
+            "CS 25.301",
+            "AMC 25.571",
+            "AMC 25.963(e)",
+            "AMC No. 2 to CS 25.603(a)"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.783",
+            "AMC 25.783",
+            "CS 25.841",
+            "AMC No. 2 to CS 25.101(c)",
+            "CS 25.783",
+            "CS 25.775"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": []
+        },
+        {
+          "id": "q21",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.851(b)",
+            "CS 25.855",
+            "AMC 25.851(b)",
+            "AMC 25.851(b)",
+            "AMC 25.855",
+            "AMC 25.851(b)"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 0.5,
+          "top": [
+            "AMC to Appendix H, H25.5",
+            "Appendix H",
+            "AMC to CS 25.1319",
+            "AMC 25.1591",
+            "AMC 25.1436(b)(3)",
+            "AMC to Appendix H, H25.5"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1581",
+            "AMC 25.855",
+            "AMC 25-13",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.21(g)"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.735",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1591",
+            "AMC 25.1365(b)"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.1322",
+            "Appendix H",
+            "AMC to CS 25.1319",
+            "CS 25.1319",
+            "AMC 25.21(g)",
+            "CS 25.1419"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.25,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.21(g)",
+            "AMC 25.21(g)",
+            "AMC 25.1420",
+            "AMC 25.21(g)",
+            "AMC 25.1420",
+            "CS 25.1420"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC to Appendix H, H25.5",
+            "CS 25.1707",
+            "CS 25.1721",
+            "AMC 25.1721",
+            "CS 25.1711",
+            "AMC 25.1707"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix I",
+            "Appendix I",
+            "CS 25.904",
+            "AMC 25-13",
+            "AMC 25.21(g)",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.562",
+            "AMC 25.562",
+            "CS 25.785",
+            "AMC 25.735",
+            "AMC 25.1581",
+            "AMC 25.813(c)"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1401",
+            "AMC 25.1302",
+            "CS 25.1385",
+            "CS 25.812",
+            "AMC 25.1322",
+            "AMC 25.1302"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "—",
+      "channels": "BM25 + lookup + glossaire",
+      "summary": {
+        "hit@1": 0.5625,
+        "recall@1": 0.4140625,
+        "hit@3": 0.8125,
+        "recall@3": 0.7057291666666666,
+        "hit@6": 0.9375,
+        "recall@6": 0.8463541666666666,
+        "mrr": 0.6979166666666666,
+        "hit@6[semantic]": 0.9259259259259259,
+        "hit@6[ref]": 1.0,
+        "latency_ms_p50": 6.304976999672363
+      },
+      "rows": [
+        {
+          "id": "q01",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.1322",
+            "CS 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.803",
+            "Appendix J",
+            "CS 25.819",
+            "Appendix S",
+            "CS 25.561",
+            "AMC 25.1457"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.807",
+            "AMC to Appendix S, S25.20(b)",
+            "AMC 25.811(e)(4)",
+            "AMC 25.813(c)",
+            "CS 25.807",
+            "CS 25.813"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.812",
+            "Appendix J",
+            "AMC 25.812(e)(2)",
+            "AMC 25.809(a)(3)",
+            "AMC 25.812"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.853",
+            "Appendix F",
+            "CS 25.853",
+            "AMC 25.813(c)",
+            "Appendix F",
+            "AMC to Appendix S, S25.10(d) and (e)"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.571",
+            "CS 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.207(c) and (d)",
+            "CS 25.207",
+            "AMC 25.145(a)",
+            "AMC 25.207(b)",
+            "AMC 25.143(h)",
+            "AMC 25.21(g)"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.107",
+            "AMC 25.111(b)",
+            "CS 25.111",
+            "AMC 25.1581",
+            "AMC 25.113(a)(2), (b)(2) and (c)(2)",
+            "AMC 25.107(d)"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.25,
+          "top": [
+            "AMC 25.149(e)",
+            "AMC 25.149",
+            "AMC 25.107(e)(3)",
+            "CS 25.149",
+            "CS 25.107",
+            "AMC 25.777(c)"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 0.3333333333333333,
+          "mrr": 0.25,
+          "top": [
+            "AMC 25.954",
+            "AMC 25.954",
+            "AMC 25.954",
+            "AMC 25.581",
+            "AMC 25.954",
+            "AMC 25.954"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1317",
+            "Appendix R",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "CS 25.1316",
+            "CS 25.899"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "CS 25.1411",
+            "CS 25.801",
+            "CS 25.1415",
+            "CS 25.563",
+            "AMC 25.671",
+            "CS 25.807"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.3333333333333333,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC to Appendix N, N25.1(b)",
+            "AMC 25.981(b)(1)",
+            "Appendix M",
+            "CS 25.981",
+            "Appendix N",
+            "Appendix N"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "CS 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1460",
+            "AMC 25.1457"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1459",
+            "AMC 25-11",
+            "AMC 25.1459",
+            "AMC 25.1457",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "CS 25.1445",
+            "CS 25.1447",
+            "CS 25.1439",
+            "CS 25.1441",
+            "AMC 25.1309",
+            "CS 25.1443"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "CS 25.427",
+            "AMC 25.963(d)",
+            "CS 25.631",
+            "CS 25.301",
+            "AMC No. 2 to CS 25.603(a)",
+            "CS 25.775"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.783",
+            "CS 25.841",
+            "CS 25.843",
+            "CS 25.775",
+            "AMC 25.783",
+            "CS 25.1325"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.851(a)(1)",
+            "AMC 25.1365(b)",
+            "AMC 25.851(a)(2)",
+            "AMC 25.851(b)",
+            "AMC to Appendix S, S25.10(c)",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "CS 25.855",
+            "AMC 25.851(b)",
+            "AMC 25.851(b)",
+            "AMC 25.851(b)",
+            "AMC 25.855",
+            "CS 25.857"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "Appendix H",
+            "AMC to Appendix H, H25.5",
+            "AMC to Appendix H, H25.4(a)(3)",
+            "AMC to CS 25.1319",
+            "AMC to Appendix H, H25.5",
+            "Appendix H"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.705",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.735",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.1591",
+            "CS 25.511",
+            "CS 25.733",
+            "AMC 25.735",
+            "CS 25.479",
+            "AMC 25.734"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC to CS 25.1319",
+            "Appendix H",
+            "CS 25.1319",
+            "AMC 25.795",
+            "AMC 25.795(d)",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.25,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.21(g)",
+            "AMC 25.21(g)",
+            "AMC 25.1420",
+            "CS 25.1420",
+            "AMC 25.21(g)",
+            "AMC 25.1420"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1707",
+            "CS 25.1707",
+            "AMC 25.1701",
+            "AMC to Appendix H, H25.5",
+            "AMC 25.1707",
+            "AMC 25.1703"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix I",
+            "Appendix I",
+            "CS 25.904",
+            "AMC 25-13",
+            "AMC 25.21(g)",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.562",
+            "CS 25.785",
+            "AMC 25.562",
+            "AMC 25.813(c)",
+            "Appendix S",
+            "CS 25.817"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1401",
+            "AMC 25.1302",
+            "CS 25.1385",
+            "CS 25.812",
+            "AMC 25.1322",
+            "AMC 25.1302"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "vectoriel seul",
+      "summary": {
+        "hit@1": 0.5,
+        "recall@1": 0.390625,
+        "hit@3": 0.5625,
+        "recall@3": 0.5,
+        "hit@6": 0.59375,
+        "recall@6": 0.546875,
+        "mrr": 0.5338541666666666,
+        "hit@6[semantic]": 0.5555555555555556,
+        "hit@6[ref]": 0.8,
+        "latency_ms_p50": 37.75712499918882
+      },
+      "rows": [
+        {
+          "id": "q01",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.734",
+            "AMC 25.1309",
+            "AMC 25.1309"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix J",
+            "CS 25.812",
+            "AMC 25.954",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "Appendix S",
+            "CS 25.803"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.813(c)",
+            "AMC 25.929(a)",
+            "AMC 25.735",
+            "CS 25.811",
+            "CS 25.810",
+            "CS 25.813"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.811",
+            "CS 25.812",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "AMC 25.1322",
+            "AMC 25.1457"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.745(d)",
+            "CS 25.1193",
+            "AMC 25.929(a)",
+            "AMC 25.853",
+            "Appendix S",
+            "AMC 25.1193(e)"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.571",
+            "AMC 25.571",
+            "CS 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.954"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.207(c) and (d)",
+            "CS 25.207",
+            "AMC 25-11",
+            "AMC 25.703",
+            "AMC 25-11",
+            "AMC 25.207(b)"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.25,
+          "top": [
+            "AMC 25.149(g)",
+            "CS 25.335",
+            "CS 25.149",
+            "CS 25.107",
+            "AMC 25.735",
+            "AMC 25.255"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.149",
+            "AMC 25.149(e)",
+            "AMC 25.255",
+            "AMC 25.149",
+            "AMC 25.735",
+            "CS 25.1513"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.954",
+            "CS 25.161",
+            "AMC 25.929(a)",
+            "CS 25.671",
+            "AMC No. 2 to CS 25.1329",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1317",
+            "AMC 25.981(a)",
+            "AMC 25.869(a)(1)",
+            "CS 25.1351",
+            "AMC 25.1441(b)",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "CS 25.1193",
+            "AMC 25.735",
+            "AMC 25.1309",
+            "AMC 25.621",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "AMC 25.954",
+            "AMC 25.981(a)",
+            "CS 25.1436",
+            "AMC 25.1193(e)",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1457",
+            "CS 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1322",
+            "CS 25.161"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1459",
+            "AMC 25.1459",
+            "AMC 25.1302",
+            "AMC 25.1460",
+            "AMC 25.1457",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1443",
+            "AMC 25.929(a)",
+            "CS 25.1445",
+            "CS 25.1447",
+            "CS 25.1439",
+            "CS 25.811"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "Appendix C",
+            "AMC 25.954",
+            "AMC 25.773(b)(4)",
+            "AMC 25.1591",
+            "AMC 25.734"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.841",
+            "AMC No. 2 to CS 25.101(c)",
+            "AMC 25.783",
+            "AMC 25.1441(d)",
+            "AMC 25.143(b)(4)",
+            "CS 25.1325"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.811",
+            "AMC to Appendix S, S25.10(d) and (e)",
+            "AMC 25.1701",
+            "CS 25.812",
+            "CS 25.807",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.855",
+            "AMC 25.855",
+            "CS 25.857",
+            "AMC 25.851(b)",
+            "AMC 25.855",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "Appendix H",
+            "AMC 25.929(a)",
+            "AMC 25.773(b)(4)",
+            "AMC 25.21(g)",
+            "AMC 25.1322",
+            "AMC 25.21(g)"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "Appendix S",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.851(b)"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC to Appendix S, S25.20(b)(1)",
+            "AMC No. 2 to CS 25.1329",
+            "AMC 25.1322",
+            "CS 25.812",
+            "CS 25.811",
+            "AMC No. 1 to CS 25.1329"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.161",
+            "CS 25.1436",
+            "AMC No. 2 to CS 25.1329",
+            "AMC 25.745(d)",
+            "AMC 25.143(b)(4)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1319",
+            "CS 25.1309",
+            "CS 25.1351",
+            "AMC No. 2 to CS 25.101(c)",
+            "AMC 25.1302",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.161",
+            "Appendix D",
+            "AMC 25.929(a)",
+            "AMC 25.341",
+            "AMC 25.671",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1707",
+            "CS 25.1707",
+            "AMC 25.1701",
+            "AMC 25.1707",
+            "AMC 25.1707",
+            "AMC 25.1717"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix I",
+            "AMC 25.21(g)",
+            "AMC 25.1701",
+            "AMC 25.929(a)",
+            "AMC 25.745(d)",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "ref",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.735",
+            "AMC 25.813(c)",
+            "AMC 25.671",
+            "AMC 25.255",
+            "AMC 25.1093(b)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1711",
+            "CS 25.777",
+            "AMC 25.745(d)",
+            "AMC No. 1 to CS 25.1329",
+            "CS 25.812",
+            "CS 25.812"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "hybride, RRF simple",
+      "summary": {
+        "hit@1": 0.46875,
+        "recall@1": 0.375,
+        "hit@3": 0.625,
+        "recall@3": 0.5546875,
+        "hit@6": 0.71875,
+        "recall@6": 0.6640625,
+        "mrr": 0.5677083333333334,
+        "hit@6[semantic]": 0.6666666666666666,
+        "hit@6[ref]": 1.0,
+        "latency_ms_p50": 44.824330499977805
+      },
+      "rows": [
+        {
+          "id": "q01",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "CS 25J1045",
+            "AMC 25.1309"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 0.25,
+          "top": [
+            "CS 25.810",
+            "CS 25.819",
+            "CS 25.811",
+            "Appendix J",
+            "AMC to Appendix S, S25.10(c)",
+            "CS 25.801"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.813(c)",
+            "CS 25.807",
+            "CS 25.807",
+            "CS 25.813",
+            "AMC 25.795(d)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25-11",
+            "CS 25.812",
+            "CS 25.811",
+            "CS 25.812",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.745(d)",
+            "AMC 25.735",
+            "CS 25.1193",
+            "AMC 25.1581",
+            "AMC 25.929(a)",
+            "AMC 25.853"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.571",
+            "CS 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.207(c) and (d)",
+            "CS 25.207",
+            "AMC 25.145(a)",
+            "AMC 25.207(b)",
+            "AMC 25-11",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.107",
+            "AMC 25.111(b)",
+            "AMC 25.491",
+            "AMC 25.177(d)",
+            "AMC No. 1 to CS 25.1329",
+            "AMC 25.149(g)"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.149(e)",
+            "CS 25.149",
+            "AMC 25.149",
+            "CS 25.107",
+            "AMC 25.107(e)(3)",
+            "AMC 25.255"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.954",
+            "CS 25.161",
+            "AMC 25.929(a)",
+            "CS 25.671",
+            "AMC No. 2 to CS 25.1329",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1317",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.899",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1415",
+            "AMC 25.671",
+            "AMC 25.1302",
+            "AMC 25-19",
+            "AMC 25.735",
+            "AMC 25.1420"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "AMC 25.671",
+            "AMC 25.954",
+            "AMC 25.981(a)",
+            "CS 25.1436",
+            "AMC 25.1193(e)"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1460",
+            "CS 25.1457",
+            "AMC to Appendix S, S25.10(d) and (e)"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1459",
+            "AMC 25.1459",
+            "AMC 25.1457",
+            "AMC 25.1302",
+            "AMC 25.1460",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1443",
+            "AMC 25.1309",
+            "AMC 25.929(a)",
+            "AMC 25.621(c)(1)",
+            "CS 25.1445",
+            "AMC to Appendix F, Part IV"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.734",
+            "AMC 25.788(b)",
+            "AMC 25.1457",
+            "CS 25.427",
+            "AMC 25.929(a)",
+            "Appendix C"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.841",
+            "AMC 25.783",
+            "AMC No. 2 to CS 25.101(c)",
+            "CS 25.843",
+            "Appendix C",
+            "AMC 25.783"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.811",
+            "AMC to Appendix S, S25.10(d) and (e)",
+            "AMC 25.1701",
+            "CS 25.812",
+            "CS 25.807",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.25,
+          "top": [
+            "AMC 25.855",
+            "AMC 25.851(b)",
+            "CS 25.855",
+            "CS 25.857",
+            "AMC 25.855",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix H",
+            "AMC to Appendix H, H25.5",
+            "AMC to CS 25.1319",
+            "Appendix H",
+            "AMC to Appendix H, H25.5",
+            "CS 25.1529"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.735",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "AMC 25.1581",
+            "AMC No. 2 to CS 25.1329",
+            "AMC 25.1322",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.161",
+            "AMC 25.1591",
+            "AMC 25.1365(b)",
+            "CS 25.1436",
+            "AMC No. 2 to CS 25.1329",
+            "AMC 25.745(d)"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1319",
+            "AMC to CS 25.1319",
+            "Appendix H",
+            "CS 25.1419",
+            "AMC 25.1581",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.25,
+          "mrr": 0.5,
+          "top": [
+            "CS 25.161",
+            "AMC 25.21(g)",
+            "Appendix D",
+            "AMC 25.21(g)",
+            "AMC 25.929(a)",
+            "AMC 25.1420"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1707",
+            "AMC 25.1707",
+            "AMC 25.1701",
+            "AMC 25.1721",
+            "AMC to Appendix H, H25.5",
+            "AMC 25.1707"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix I",
+            "Appendix I",
+            "CS 25.904",
+            "AMC 25.21(g)",
+            "AMC 25.21(g)",
+            "AMC 25.1420"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.562",
+            "AMC 25.813(c)",
+            "AMC 25.1309",
+            "AMC 25.562",
+            "AMC 25.735",
+            "CS 25.785"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "CS 25.812",
+            "AMC 25.783",
+            "AMC 25.1322",
+            "CS 25.812",
+            "AMC 25.671",
+            "CS 25.1401"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "hybride + pondération BM25",
+      "summary": {
+        "hit@1": 0.5625,
+        "recall@1": 0.453125,
+        "hit@3": 0.65625,
+        "recall@3": 0.59375,
+        "hit@6": 0.6875,
+        "recall@6": 0.65625,
+        "mrr": 0.609375,
+        "hit@6[semantic]": 0.6296296296296297,
+        "hit@6[ref]": 1.0,
+        "latency_ms_p50": 45.33066700059862
+      },
+      "rows": [
+        {
+          "id": "q01",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.734"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "Appendix J",
+            "CS 25.812",
+            "AMC 25.954",
+            "CS 25.810",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.813(c)",
+            "CS 25.807",
+            "CS 25.807",
+            "CS 25.813",
+            "AMC 25.795(d)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.811",
+            "CS 25.812",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "AMC 25.1322",
+            "AMC 25.1457"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.745(d)",
+            "CS 25.1193",
+            "AMC 25.929(a)",
+            "AMC 25.853",
+            "Appendix S",
+            "AMC 25.1193(e)"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.571",
+            "CS 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.207(c) and (d)",
+            "CS 25.207",
+            "AMC 25.145(a)",
+            "AMC 25.207(b)",
+            "AMC 25-11",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.107",
+            "AMC 25.491",
+            "AMC 25.177(d)",
+            "AMC 25.111(b)",
+            "AMC 25.149(g)",
+            "CS 25.335"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.149",
+            "AMC 25.149(e)",
+            "AMC 25.149",
+            "AMC 25.255",
+            "AMC 25.735",
+            "CS 25.1513"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.954",
+            "CS 25.161",
+            "AMC 25.929(a)",
+            "CS 25.671",
+            "AMC No. 2 to CS 25.1329",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1317",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.899",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1415",
+            "AMC 25.671",
+            "AMC 25-19",
+            "AMC 25.735",
+            "AMC 25.1302",
+            "AMC 25.1420"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "AMC 25.954",
+            "AMC 25.981(a)",
+            "CS 25.1436",
+            "AMC 25.1193(e)",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1460",
+            "CS 25.1457",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1459",
+            "AMC 25.1459",
+            "AMC 25.1457",
+            "AMC 25.1302",
+            "AMC 25.1460",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1443",
+            "AMC 25.929(a)",
+            "CS 25.1445",
+            "CS 25.1447",
+            "CS 25.1439",
+            "CS 25.811"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.734",
+            "AMC 25.788(b)",
+            "AMC 25.929(a)",
+            "Appendix C",
+            "AMC 25.1457",
+            "AMC 25.954"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.841",
+            "AMC 25.783",
+            "AMC No. 2 to CS 25.101(c)",
+            "Appendix C",
+            "CS 25.843",
+            "AMC 25.1441(d)"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.811",
+            "AMC to Appendix S, S25.10(d) and (e)",
+            "AMC 25.1701",
+            "CS 25.812",
+            "CS 25.807",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.855",
+            "AMC 25.855",
+            "CS 25.857",
+            "AMC 25.855",
+            "AMC 25.855",
+            "AMC 25.851(b)"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix H",
+            "AMC to Appendix H, H25.5",
+            "Appendix H",
+            "AMC to CS 25.1319",
+            "AMC to Appendix H, H25.5",
+            "CS 25.1529"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "Appendix S",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC to Appendix S, S25.20(b)(1)",
+            "AMC No. 2 to CS 25.1329",
+            "AMC 25.1322",
+            "CS 25.812",
+            "CS 25.811",
+            "AMC No. 1 to CS 25.1329"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.161",
+            "CS 25.1436",
+            "AMC No. 2 to CS 25.1329",
+            "AMC 25.745(d)",
+            "AMC 25.143(b)(4)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1319",
+            "AMC to CS 25.1319",
+            "Appendix H",
+            "CS 25.1419",
+            "CS 25.1309",
+            "CS 25.1351"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.161",
+            "Appendix D",
+            "AMC 25.929(a)",
+            "AMC 25.341",
+            "AMC 25.671",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1707",
+            "AMC 25.1707",
+            "AMC 25.1701",
+            "AMC 25.1707",
+            "AMC 25.1707",
+            "AMC 25.1717"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix I",
+            "Appendix I",
+            "AMC 25.21(g)",
+            "CS 25.904",
+            "AMC 25.21(g)",
+            "AMC 25.1420"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.562",
+            "AMC 25.813(c)",
+            "AMC 25.735",
+            "AMC 25.1309",
+            "AMC 25.671",
+            "AMC 25.255"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "CS 25.812",
+            "AMC 25.783",
+            "AMC 25.1322",
+            "CS 25.812",
+            "AMC 25.671",
+            "CS 25.1401"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "hybride + pondération + glossaire",
+      "summary": {
+        "hit@1": 0.59375,
+        "recall@1": 0.4609375,
+        "hit@3": 0.78125,
+        "recall@3": 0.6901041666666666,
+        "hit@6": 0.8125,
+        "recall@6": 0.7526041666666666,
+        "mrr": 0.6875,
+        "hit@6[semantic]": 0.7777777777777778,
+        "hit@6[ref]": 1.0,
+        "latency_ms_p50": 32.72629599996435
+      },
+      "rows": [
+        {
+          "id": "q01",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix J",
+            "Appendix S",
+            "CS 25.803",
+            "CS 25.810",
+            "CS 25.819",
+            "AMC 25.783"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.813(c)",
+            "CS 25.807",
+            "CS 25.810",
+            "CS 25.813",
+            "CS 25.811",
+            "CS 25.807"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.812",
+            "CS 25.811",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.819",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.853",
+            "Appendix F",
+            "Appendix S",
+            "CS 25.853",
+            "CS 25.785",
+            "AMC 25.745(d)"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.571",
+            "CS 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.207(c) and (d)",
+            "CS 25.207",
+            "AMC 25.145(a)",
+            "AMC 25.207(b)",
+            "AMC 25-11",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.107",
+            "CS 25.149",
+            "AMC 25.491",
+            "AMC 25.111(b)",
+            "AMC 25.149(g)",
+            "CS 25.335"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.149",
+            "AMC 25.149(e)",
+            "AMC 25.149",
+            "CS 25.1513",
+            "AMC 25.145(f)",
+            "CS 25.107"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.954",
+            "CS 25.161",
+            "AMC 25.929(a)",
+            "CS 25.671",
+            "AMC No. 2 to CS 25.1329",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1317",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.899",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1415",
+            "AMC 25.671",
+            "AMC 25-19",
+            "AMC 25.735",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.3333333333333333,
+          "hit@6": 1.0,
+          "recall@6": 0.3333333333333333,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.981(a)",
+            "Appendix M",
+            "AMC 25.981(a)",
+            "CS 25.963",
+            "AMC 25.975(a)(7)",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1457",
+            "CS 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1460"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1459",
+            "AMC 25.1459",
+            "AMC 25.1457",
+            "AMC 25.1302",
+            "AMC 25.1460",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "CS 25.1445",
+            "CS 25.1443",
+            "CS 25.1447",
+            "CS 25.1439",
+            "CS 25.1441",
+            "AMC 25.795(d)"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.734",
+            "AMC 25.788(b)",
+            "AMC 25.1457",
+            "AMC 25.929(a)",
+            "Appendix C",
+            "AMC 25.954"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.841",
+            "AMC 25.783",
+            "AMC No. 2 to CS 25.101(c)",
+            "CS 25.1325",
+            "CS 25.365",
+            "AMC No. 1 to CS 25.1329"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.855",
+            "AMC 25.855",
+            "AMC 25.851(b)",
+            "CS 25.854",
+            "AMC 25.855",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.855",
+            "AMC 25.855",
+            "CS 25.857",
+            "CS 25.855",
+            "AMC 25.855",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix H",
+            "AMC to Appendix H, H25.5",
+            "Appendix H",
+            "AMC to CS 25.1319",
+            "CS 25.1529",
+            "AMC to Appendix H, H25.5"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "Appendix S",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.703",
+            "AMC 25.1322",
+            "AMC No. 1 to CS 25.1329"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.733",
+            "AMC 25.1591",
+            "CS 25.161",
+            "AMC 25.734",
+            "CS 25.1436",
+            "AMC No. 2 to CS 25.1329"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1319",
+            "AMC to CS 25.1319",
+            "Appendix H",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "CS 25.1309"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.25,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.21(g)",
+            "CS 25.161",
+            "Appendix D",
+            "AMC 25.929(a)",
+            "AMC 25.341",
+            "AMC 25.671"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1707",
+            "CS 25.1707",
+            "AMC 25.1701",
+            "AMC 25.1707",
+            "AMC 25.1707",
+            "AMC 25.1721"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix I",
+            "Appendix I",
+            "CS 25.904",
+            "AMC 25.1420",
+            "AMC 25.21(g)",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.562",
+            "AMC 25.813(c)",
+            "AMC 25.735",
+            "AMC 25.671",
+            "AMC 25.255",
+            "AMC 25.1093(b)"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "CS 25.812",
+            "AMC 25.783",
+            "AMC 25.1322",
+            "CS 25.812",
+            "AMC 25.671",
+            "CS 25.1401"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "hybride + glossaire (config. retenue)",
+      "summary": {
+        "hit@1": 0.59375,
+        "recall@1": 0.4401041666666667,
+        "hit@3": 0.78125,
+        "recall@3": 0.6848958333333334,
+        "hit@6": 0.875,
+        "recall@6": 0.7786458333333334,
+        "mrr": 0.6979166666666666,
+        "hit@6[semantic]": 0.8518518518518519,
+        "hit@6[ref]": 1.0,
+        "latency_ms_p50": 48.75380100020266
+      },
+      "rows": [
+        {
+          "id": "q01",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309",
+            "AMC 25.1309"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix J",
+            "CS 25.803",
+            "Appendix S",
+            "CS 25.810",
+            "CS 25.819",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.813(c)",
+            "CS 25.807",
+            "CS 25.810",
+            "CS 25.813",
+            "CS 25.811",
+            "CS 25.807"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.812",
+            "CS 25.811",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.819",
+            "Appendix J"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.853",
+            "Appendix F",
+            "CS 25.853",
+            "Appendix S",
+            "CS 25.785",
+            "AMC 25.745(d)"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.571",
+            "CS 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571",
+            "AMC 25.571"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.207(c) and (d)",
+            "CS 25.207",
+            "AMC 25.145(a)",
+            "AMC 25.207(b)",
+            "AMC 25-11",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.107",
+            "AMC 25.111(b)",
+            "AMC 25.491",
+            "CS 25.149",
+            "AMC 25.149(g)",
+            "CS 25.335"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.149(e)",
+            "CS 25.149",
+            "AMC 25.149",
+            "CS 25.1513",
+            "CS 25.107",
+            "AMC 25.145(f)"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 0.3333333333333333,
+          "hit@6": 1.0,
+          "recall@6": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.954",
+            "AMC 25.954",
+            "CS 25.581",
+            "AMC 25.954",
+            "CS 25.161",
+            "AMC 25.954"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1317",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.899",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1415",
+            "AMC 25.671",
+            "AMC 25-19",
+            "AMC 25.735",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.3333333333333333,
+          "hit@3": 1.0,
+          "recall@3": 0.3333333333333333,
+          "hit@6": 1.0,
+          "recall@6": 0.3333333333333333,
+          "mrr": 1.0,
+          "top": [
+            "Appendix M",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "CS 25.963",
+            "AMC 25.975(a)(7)"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1457",
+            "AMC 25.1457",
+            "CS 25.1457",
+            "AMC 25.1457",
+            "AMC 25.1460",
+            "AMC 25.1457"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1459",
+            "AMC 25.1459",
+            "AMC 25.1457",
+            "AMC 25.1302",
+            "AMC 25.1460",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "CS 25.1445",
+            "CS 25.1447",
+            "CS 25.1443",
+            "CS 25.1439",
+            "CS 25.1441",
+            "AMC 25.795(d)"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.734",
+            "AMC 25.788(b)",
+            "AMC 25.1457",
+            "CS 25.427",
+            "AMC 25.929(a)",
+            "Appendix C"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.841",
+            "AMC 25.783",
+            "AMC No. 2 to CS 25.101(c)",
+            "CS 25.1325",
+            "CS 25.365",
+            "CS 25.843"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 0.25,
+          "top": [
+            "AMC 25.855",
+            "AMC 25.851(b)",
+            "AMC 25.855",
+            "AMC 25.851(a)(1)",
+            "AMC 25.855",
+            "CS 25.854"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.25,
+          "top": [
+            "AMC 25.855",
+            "CS 25.855",
+            "AMC 25.855",
+            "CS 25.857",
+            "AMC 25.851(b)",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix H",
+            "AMC to Appendix H, H25.5",
+            "Appendix H",
+            "AMC to CS 25.1319",
+            "CS 25.1529",
+            "AMC to Appendix H, H25.5"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.1322",
+            "AMC 25.703",
+            "AMC No. 1 to CS 25.1329"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.733",
+            "AMC 25.734",
+            "AMC 25.1591",
+            "AMC 25.1591",
+            "CS 25.161",
+            "AMC 25.1591"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25-11",
+            "AMC 25.1302",
+            "AMC 25.1302"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1319",
+            "AMC to CS 25.1319",
+            "Appendix H",
+            "AMC 25.1581",
+            "AMC 25.1581",
+            "CS 25.1309"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.25,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.21(g)",
+            "CS 25.161",
+            "AMC 25.21(g)",
+            "Appendix D",
+            "AMC 25.21(g)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.1707",
+            "CS 25.1707",
+            "AMC 25.1701",
+            "AMC 25.1707",
+            "AMC 25.1707",
+            "AMC 25.1703"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "Appendix I",
+            "Appendix I",
+            "CS 25.904",
+            "AMC 25.1420",
+            "AMC 25.1322",
+            "AMC 25.21(g)"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "ref",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.562",
+            "AMC 25.813(c)",
+            "AMC 25.735",
+            "CS 25.785",
+            "AMC 25.562",
+            "AMC 25.671"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "CS 25.812",
+            "AMC 25.783",
+            "AMC 25.1322",
+            "CS 25.812",
+            "AMC 25.671",
+            "CS 25.1401"
+          ]
+        }
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "model": "—",
+      "channels": "BM25 + lookup",
+      "summary": {
+        "hit@1": 0.25,
+        "recall@1": 0.203125,
+        "hit@3": 0.3125,
+        "recall@3": 0.265625,
+        "hit@6": 0.3125,
+        "recall@6": 0.296875,
+        "mrr": 0.28125,
+        "hit@6[semantic]": 0.3125,
+        "hit@6[ref]": 0.0,
+        "latency_ms_p50": 4.165790500337607
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.735",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "h02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.812(b)(1)",
+            "AMC 25.1309",
+            "AMC 25.981(a)",
+            "AMC 25.812(b)(2)",
+            "AMC 25.981(a)",
+            "AMC 25.812(e)(2)"
+          ]
+        },
+        {
+          "id": "h03",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.735",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "h04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": []
+        },
+        {
+          "id": "h05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.954",
+            "AMC 25.1457",
+            "AMC 25.1302",
+            "AMC No. 1 to CS 25.1329",
+            "AMC 25.1302",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "h06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1323",
+            "AMC 25.1323(d)",
+            "AMC 25.1323(e)",
+            "CS 25.125",
+            "CS 25.121",
+            "CS 25.207"
+          ]
+        },
+        {
+          "id": "h07",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1303",
+            "AMC 25.1303(c)(1)",
+            "CS 25.1321",
+            "CS 25.1331",
+            "CS 25.1705",
+            "Appendix D"
+          ]
+        },
+        {
+          "id": "h08",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": []
+        },
+        {
+          "id": "h09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.75,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1385",
+            "CS 25.1401",
+            "AMC 25.1302",
+            "CS 25.1387",
+            "CS 25.1389",
+            "AMC 25.671"
+          ]
+        },
+        {
+          "id": "h10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.103",
+            "CS 25.181",
+            "AMC 25.1323(d)",
+            "AMC 25.21(g)",
+            "CS 25.121",
+            "AMC 25.729"
+          ]
+        },
+        {
+          "id": "h11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1591",
+            "AMC 25.1365(b)"
+          ]
+        },
+        {
+          "id": "h12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1001",
+            "CS 25.1161",
+            "AMC 25.735",
+            "CS 25.1555",
+            "CS 25.801",
+            "CS 25.1337"
+          ]
+        },
+        {
+          "id": "h13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "AMC 25.795(a)(1)",
+            "CS 25.795"
+          ]
+        },
+        {
+          "id": "h14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1731",
+            "CS 25.1203",
+            "CS 25.1195",
+            "AMC 25.1189",
+            "AMC to Appendix S, S25.10(d) and (e)",
+            "CS 25J1203"
+          ]
+        },
+        {
+          "id": "h15",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1461",
+            "CS 25.1323",
+            "AMC 25.1323(e)",
+            "AMC 25.1323(d)",
+            "CS 25J903",
+            "AMC 25.933(a)(1)"
+          ]
+        },
+        {
+          "id": "h16",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.703",
+            "AMC to Appendix S, S25.1",
+            "AMC 25.21(g)",
+            "AMC 25.21(g)",
+            "AMC 25.125(b)(3)",
+            "AMC 25.703"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "—",
+      "channels": "BM25 + lookup + glossaire",
+      "summary": {
+        "hit@1": 0.5,
+        "recall@1": 0.421875,
+        "hit@3": 0.5,
+        "recall@3": 0.421875,
+        "hit@6": 0.75,
+        "recall@6": 0.671875,
+        "mrr": 0.5541666666666667,
+        "hit@6[semantic]": 0.75,
+        "hit@6[ref]": 0.0,
+        "latency_ms_p50": 6.29806950200873
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "Appendix S",
+            "Appendix S",
+            "AMC to Appendix S, S25.10(d) and (e)",
+            "AMC to Appendix S, S25.30(b)",
+            "AMC 25.854",
+            "AMC to Appendix S, S25.10(d) and (e)"
+          ]
+        },
+        {
+          "id": "h02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.812(b)(1)",
+            "AMC 25.1309",
+            "AMC 25.981(a)",
+            "AMC 25.812(b)(2)",
+            "AMC 25.981(a)",
+            "AMC 25.812(e)(2)"
+          ]
+        },
+        {
+          "id": "h03",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.933(a)(1)",
+            "AMC 25.933(a)(1)",
+            "AMC 25.933(a)(1)",
+            "AMC 25.1155",
+            "AMC 25.933(a)(1)",
+            "AMC 25.933(a)(1)"
+          ]
+        },
+        {
+          "id": "h04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.2,
+          "top": [
+            "CS 25.775",
+            "AMC 25.773(b)(4)",
+            "AMC 25.773(b)(1)(ii)",
+            "AMC 25.21(g)",
+            "CS 25.773",
+            "AMC 25.773(c)"
+          ]
+        },
+        {
+          "id": "h05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "Appendix J",
+            "Appendix S",
+            "CS 25.807",
+            "CS 25.813",
+            "AMC 25.813(c)",
+            "AMC to Appendix S, S25.10(d) and (e)"
+          ]
+        },
+        {
+          "id": "h06",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.25,
+          "top": [
+            "CS 25.857",
+            "AMC 25.855",
+            "AMC 25.869(a)(1)",
+            "CS 25.1439",
+            "CS 25.858",
+            "AMC 25.831(a)"
+          ]
+        },
+        {
+          "id": "h07",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1303",
+            "CS 25.1321",
+            "CS 25.1331",
+            "CS 25.1333",
+            "CS 25.1705",
+            "AMC 25.1303(c)(1)"
+          ]
+        },
+        {
+          "id": "h08",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.812",
+            "AMC 25.809(a)",
+            "AMC 25.809(a)(3)",
+            "AMC 25.812(e)(2)",
+            "AMC 25.812"
+          ]
+        },
+        {
+          "id": "h09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.75,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1385",
+            "CS 25.1401",
+            "AMC 25.1302",
+            "CS 25.1387",
+            "CS 25.1389",
+            "AMC 25.671"
+          ]
+        },
+        {
+          "id": "h10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.103",
+            "AMC 25.1323(d)",
+            "CS 25.207",
+            "AMC 25.103(b)",
+            "AMC 25.21(g)",
+            "AMC 25.21(g)"
+          ]
+        },
+        {
+          "id": "h11",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.854",
+            "AMC 25.1591",
+            "CS 25.820",
+            "CS 25.857",
+            "Appendix F",
+            "CS 25.858"
+          ]
+        },
+        {
+          "id": "h12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1001",
+            "CS 25.1161",
+            "AMC 25.735",
+            "CS 25.1555",
+            "CS 25.801",
+            "CS 25.1337"
+          ]
+        },
+        {
+          "id": "h13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.772",
+            "AMC to Appendix S, S25.10(b)",
+            "AMC to Appendix S, S25.10(a)",
+            "AMC 25.795(a)(1)",
+            "AMC 25.783",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "h14",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1189",
+            "AMC 25.1189",
+            "CS 25.1195",
+            "AMC 25.901(c)",
+            "AMC 25.1193(e)",
+            "AMC 25.1103(d)"
+          ]
+        },
+        {
+          "id": "h15",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 0.25,
+          "top": [
+            "CS 25.1323",
+            "AMC 25-11",
+            "AMC 25-24",
+            "CS 25.903",
+            "CS 25.125",
+            "AMC 25-24"
+          ]
+        },
+        {
+          "id": "h16",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "AMC 25.703",
+            "CS 25.121",
+            "AMC 25.703",
+            "CS 25.111",
+            "AMC 25.21(g)",
+            "CS 25.703"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "vectoriel seul",
+      "summary": {
+        "hit@1": 0.3125,
+        "recall@1": 0.265625,
+        "hit@3": 0.4375,
+        "recall@3": 0.390625,
+        "hit@6": 0.5,
+        "recall@6": 0.453125,
+        "mrr": 0.375,
+        "hit@6[semantic]": 0.5,
+        "hit@6[ref]": 0.0,
+        "latency_ms_p50": 35.630576001494774
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "CS 25.807",
+            "AMC 25.745(d)",
+            "CS 25.785",
+            "Appendix S",
+            "Appendix S",
+            "AMC to Appendix S, S25.10(d) and (e)"
+          ]
+        },
+        {
+          "id": "h02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC No. 2 to CS 25.143(g)",
+            "AMC 25.735",
+            "CS 25.1436",
+            "AMC 25.255",
+            "AMC 25.929(a)",
+            "AMC 25.671"
+          ]
+        },
+        {
+          "id": "h03",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.811",
+            "CS 25.1351",
+            "AMC 25.929(a)",
+            "CS 25.161",
+            "AMC 25.954"
+          ]
+        },
+        {
+          "id": "h04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "CS 25.161",
+            "CS 25.773",
+            "CS 25.812",
+            "AMC 25.745(d)",
+            "AMC 25.929(a)",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "h05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "AMC 25.745(d)",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "Appendix S",
+            "CS 25.812",
+            "CS 25.819",
+            "CS 25.810"
+          ]
+        },
+        {
+          "id": "h06",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1439",
+            "AMC 25.929(a)",
+            "CS 25.1193",
+            "CS 25.1436",
+            "AMC 25.1193(e)",
+            "CS 25.853"
+          ]
+        },
+        {
+          "id": "h07",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.161",
+            "AMC 25.671",
+            "CS 25.1333",
+            "Appendix D",
+            "AMC 25.1155",
+            "AMC 25.1581"
+          ]
+        },
+        {
+          "id": "h08",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.811",
+            "AMC 25.954",
+            "AMC 25.1322",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "h09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.25,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1385",
+            "CS 25.812",
+            "CS 25.819",
+            "AMC 25.929(a)",
+            "CS 25.812",
+            "Appendix I"
+          ]
+        },
+        {
+          "id": "h10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.103",
+            "CS 25.175",
+            "AMC 25.335(b)(2)",
+            "AMC 25.1591",
+            "AMC 25.735",
+            "AMC 25.1457"
+          ]
+        },
+        {
+          "id": "h11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.853",
+            "AMC 25.929(a)",
+            "CS 25.1436",
+            "AMC to Appendix S, S25.10(c)",
+            "CS 25.811",
+            "CS 25.1365"
+          ]
+        },
+        {
+          "id": "h12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1001",
+            "AMC 25.981(a)",
+            "AMC 25.981(a)",
+            "AMC 25.963(d)",
+            "AMC 25.975(a)(7)",
+            "AMC 25.975(a)(7)"
+          ]
+        },
+        {
+          "id": "h13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1155",
+            "AMC 25.783",
+            "CS 25.161",
+            "AMC 25.929(a)",
+            "CS 25.777",
+            "AMC 25.145(f)"
+          ]
+        },
+        {
+          "id": "h14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "CS 25.811",
+            "AMC 25.981(a)",
+            "AMC 25.1193(e)",
+            "AMC 25.783",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "h15",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.954",
+            "CS 25.1193",
+            "AMC 25.981(a)",
+            "AMC 25.929(a)",
+            "AMC 25.783",
+            "CS 25.811"
+          ]
+        },
+        {
+          "id": "h16",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1322",
+            "AMC 25.954",
+            "AMC 25.783",
+            "CS 25.811",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "AMC 25.929(a)"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "hybride, RRF simple",
+      "summary": {
+        "hit@1": 0.375,
+        "recall@1": 0.296875,
+        "hit@3": 0.5,
+        "recall@3": 0.421875,
+        "hit@6": 0.5625,
+        "recall@6": 0.5,
+        "mrr": 0.4395833333333333,
+        "hit@6[semantic]": 0.5625,
+        "hit@6[ref]": 0.0,
+        "latency_ms_p50": 45.602046500789584
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.2,
+          "top": [
+            "CS 25.807",
+            "AMC 25.735",
+            "AMC 25.745(d)",
+            "AMC 25.1581",
+            "CS 25.785",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "h02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.813(c)",
+            "AMC 25.341",
+            "AMC 25.812(b)(1)",
+            "AMC No. 2 to CS 25.143(g)",
+            "AMC 25.735",
+            "AMC 25.1309"
+          ]
+        },
+        {
+          "id": "h03",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.735",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.811",
+            "AMC 25.1581",
+            "CS 25.1351",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "h04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "CS 25.161",
+            "CS 25.773",
+            "CS 25.812",
+            "AMC 25.745(d)",
+            "AMC 25.929(a)",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "h05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "AMC to Appendix S, S25.30(a)",
+            "AMC 25.954",
+            "AMC 25.745(d)",
+            "AMC 25.954",
+            "AMC 25.1457"
+          ]
+        },
+        {
+          "id": "h06",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1439",
+            "CS 25.1323",
+            "AMC 25.929(a)",
+            "AMC 25.1323(d)",
+            "CS 25.1193",
+            "AMC 25.1323(e)"
+          ]
+        },
+        {
+          "id": "h07",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "Appendix D",
+            "CS 25.1333",
+            "CS 25.1321",
+            "CS 25.1305",
+            "AMC No. 1 to CS 25.1329",
+            "AMC No. 1 to CS 25.1329"
+          ]
+        },
+        {
+          "id": "h08",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.811",
+            "AMC 25.954",
+            "AMC 25.1322",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "h09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1385",
+            "CS 25.1401",
+            "CS 25.812",
+            "CS 25.1389",
+            "AMC 25.783",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "h10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.103",
+            "CS 25.107",
+            "Appendix Q",
+            "AMC 25.177(d)",
+            "CS 25.175",
+            "CS 25.181"
+          ]
+        },
+        {
+          "id": "h11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1365(b)",
+            "CS 25.853",
+            "AMC 25.1591",
+            "AMC 25.929(a)",
+            "CS 25.1436",
+            "AMC to Appendix S, S25.10(c)"
+          ]
+        },
+        {
+          "id": "h12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1001",
+            "CS 25J993",
+            "AMC 25.975(a)(7)",
+            "AMC 25.981(a)",
+            "CS 25.1161",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "h13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "AMC 25.795(a)(1)",
+            "AMC 25.1155",
+            "CS 25.795",
+            "AMC 25.783",
+            "CS 25.161",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "h14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1189",
+            "CS 25.1193",
+            "AMC 25.1193(e)",
+            "CS 25.1731",
+            "AMC 25.929(a)",
+            "CS 25.811"
+          ]
+        },
+        {
+          "id": "h15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.903",
+            "AMC 25-24",
+            "CS 25.1461",
+            "AMC 25.954",
+            "CS 25.1193",
+            "CS 25.1323"
+          ]
+        },
+        {
+          "id": "h16",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.703",
+            "AMC 25.703",
+            "AMC 25.703",
+            "AMC 25.1322",
+            "AMC 25.954",
+            "AMC to Appendix S, S25.1"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "hybride + pondération BM25",
+      "summary": {
+        "hit@1": 0.375,
+        "recall@1": 0.296875,
+        "hit@3": 0.5,
+        "recall@3": 0.421875,
+        "hit@6": 0.5,
+        "recall@6": 0.4375,
+        "mrr": 0.4270833333333333,
+        "hit@6[semantic]": 0.5,
+        "hit@6[ref]": 0.0,
+        "latency_ms_p50": 29.675741001483402
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "CS 25.807",
+            "AMC 25.745(d)",
+            "CS 25.785",
+            "Appendix S",
+            "Appendix S",
+            "AMC to Appendix S, S25.10(d) and (e)"
+          ]
+        },
+        {
+          "id": "h02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.813(c)",
+            "AMC No. 2 to CS 25.143(g)",
+            "AMC 25.735",
+            "CS 25.1436",
+            "AMC 25.255",
+            "AMC 25.341"
+          ]
+        },
+        {
+          "id": "h03",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.811",
+            "CS 25.1351",
+            "AMC 25.929(a)",
+            "CS 25.161",
+            "AMC 25.954"
+          ]
+        },
+        {
+          "id": "h04",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "CS 25.161",
+            "CS 25.773",
+            "CS 25.812",
+            "AMC 25.745(d)",
+            "AMC 25.929(a)",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "h05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "AMC 25.745(d)",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "Appendix S",
+            "CS 25.812",
+            "CS 25.819"
+          ]
+        },
+        {
+          "id": "h06",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1439",
+            "AMC 25.929(a)",
+            "CS 25.1193",
+            "CS 25.1436",
+            "AMC 25.1193(e)",
+            "CS 25.853"
+          ]
+        },
+        {
+          "id": "h07",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1333",
+            "Appendix D",
+            "CS 25.1321",
+            "CS 25.1305",
+            "AMC No. 1 to CS 25.1329",
+            "CS 25.161"
+          ]
+        },
+        {
+          "id": "h08",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.811",
+            "AMC 25.954",
+            "AMC 25.1322",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "h09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1385",
+            "CS 25.1401",
+            "CS 25.812",
+            "CS 25.1389",
+            "AMC 25.783",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "h10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.103",
+            "CS 25.175",
+            "AMC 25.335(b)(2)",
+            "AMC 25.1591",
+            "AMC 25.735",
+            "AMC 25.1457"
+          ]
+        },
+        {
+          "id": "h11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.853",
+            "AMC 25.929(a)",
+            "CS 25.1436",
+            "AMC to Appendix S, S25.10(c)",
+            "CS 25.811",
+            "AMC 25.1365(b)"
+          ]
+        },
+        {
+          "id": "h12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1001",
+            "CS 25J993",
+            "AMC 25.975(a)(7)",
+            "AMC 25.981(a)",
+            "CS 25.1161",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "h13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1155",
+            "AMC 25.783",
+            "CS 25.161",
+            "AMC 25.929(a)",
+            "CS 25.777",
+            "AMC 25.145(f)"
+          ]
+        },
+        {
+          "id": "h14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.929(a)",
+            "CS 25.811",
+            "AMC 25.981(a)",
+            "AMC 25.1193(e)",
+            "AMC 25.783",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "h15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.903",
+            "AMC 25-24",
+            "AMC 25.954",
+            "CS 25.1193",
+            "AMC 25.981(a)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "h16",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.703",
+            "AMC 25.1322",
+            "AMC 25.954",
+            "AMC 25.783",
+            "CS 25.811",
+            "AMC to Appendix S, S25.20(b)(1)"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "hybride + pondération + glossaire",
+      "summary": {
+        "hit@1": 0.5,
+        "recall@1": 0.390625,
+        "hit@3": 0.625,
+        "recall@3": 0.515625,
+        "hit@6": 0.6875,
+        "recall@6": 0.59375,
+        "mrr": 0.5572916666666666,
+        "hit@6[semantic]": 0.6875,
+        "hit@6[ref]": 0.0,
+        "latency_ms_p50": 46.67362950021925
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.25,
+          "top": [
+            "CS 25.807",
+            "Appendix S",
+            "AMC to Appendix S, S25.10(d) and (e)",
+            "CS 25.785",
+            "Appendix S",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "h02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.813(c)",
+            "AMC No. 2 to CS 25.143(g)",
+            "AMC 25.735",
+            "CS 25.1436",
+            "AMC 25.255",
+            "AMC 25.341"
+          ]
+        },
+        {
+          "id": "h03",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.933(a)(1)",
+            "AMC 25.1155",
+            "AMC 25.933(a)(1)",
+            "AMC 25.1155",
+            "AMC to Appendix S, S25.20(b)(1)",
+            "CS 25.811"
+          ]
+        },
+        {
+          "id": "h04",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.773",
+            "AMC 25.773(b)(4)",
+            "CS 25.161",
+            "CS 25.812",
+            "AMC 25.745(d)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "h05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "Appendix S",
+            "Appendix S",
+            "CS 25.810",
+            "CS 25.807",
+            "Appendix J",
+            "AMC 25.813(c)"
+          ]
+        },
+        {
+          "id": "h06",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1439",
+            "AMC 25.855",
+            "AMC 25.851(b)",
+            "AMC 25.855",
+            "AMC to Appendix S, S25.10(c)",
+            "CS 25.831"
+          ]
+        },
+        {
+          "id": "h07",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1333",
+            "Appendix D",
+            "CS 25.1321",
+            "AMC 25.1155",
+            "CS 25.1305",
+            "CS 25.161"
+          ]
+        },
+        {
+          "id": "h08",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.811",
+            "CS 25.812",
+            "AMC 25.954",
+            "CS 25.819",
+            "AMC 25.1322"
+          ]
+        },
+        {
+          "id": "h09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1385",
+            "CS 25.1401",
+            "CS 25.812",
+            "CS 25.1389",
+            "AMC 25.783",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "h10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.103",
+            "AMC 25-11",
+            "CS 25.107",
+            "AMC 25.177(d)",
+            "CS 25.175",
+            "Appendix Q"
+          ]
+        },
+        {
+          "id": "h11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.3333333333333333,
+          "top": [
+            "CS 25.853",
+            "AMC to Appendix S, S25.10(c)",
+            "CS 25.854",
+            "CS 25.858",
+            "AMC 25.1365(b)",
+            "AMC 25.851(b)"
+          ]
+        },
+        {
+          "id": "h12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1001",
+            "CS 25J993",
+            "AMC 25.975(a)(7)",
+            "AMC 25.981(a)",
+            "CS 25.1161",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "h13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.783",
+            "AMC 25.783",
+            "CS 25.777",
+            "AMC to Appendix S, S25.10(a)",
+            "CS 25.783",
+            "CS 25.772"
+          ]
+        },
+        {
+          "id": "h14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.1193(e)",
+            "AMC 25.1193(e)",
+            "AMC 25.981(a)",
+            "AMC 25.1189",
+            "CS 25.1193",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "h15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.903",
+            "AMC 25-24",
+            "AMC 25.954",
+            "CS 25.1193",
+            "AMC 25.981(a)",
+            "AMC 25.929(a)"
+          ]
+        },
+        {
+          "id": "h16",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.703",
+            "AMC 25.703",
+            "AMC 25.1322",
+            "AMC 25.954",
+            "AMC 25.783",
+            "AMC 25.703"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "channels": "hybride + glossaire (config. retenue)",
+      "summary": {
+        "hit@1": 0.5,
+        "recall@1": 0.390625,
+        "hit@3": 0.5625,
+        "recall@3": 0.453125,
+        "hit@6": 0.75,
+        "recall@6": 0.65625,
+        "mrr": 0.5697916666666667,
+        "hit@6[semantic]": 0.75,
+        "hit@6[ref]": 0.0,
+        "latency_ms_p50": 48.75606799942034
+      },
+      "rows": [
+        {
+          "id": "h01",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.25,
+          "top": [
+            "Appendix S",
+            "CS 25.807",
+            "AMC to Appendix S, S25.10(d) and (e)",
+            "CS 25.785",
+            "Appendix S",
+            "Appendix S"
+          ]
+        },
+        {
+          "id": "h02",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.813(c)",
+            "AMC 25.341",
+            "AMC 25.812(b)(1)",
+            "AMC No. 2 to CS 25.143(g)",
+            "AMC 25.735",
+            "AMC 25.1309"
+          ]
+        },
+        {
+          "id": "h03",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "AMC 25.933(a)(1)",
+            "AMC 25.933(a)(1)",
+            "AMC 25.1155",
+            "AMC 25.1155",
+            "AMC 25.933(a)(1)",
+            "AMC to Appendix S, S25.20(b)(1)"
+          ]
+        },
+        {
+          "id": "h04",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.773",
+            "AMC 25.773(b)(4)",
+            "AMC No. 1 to CS 25.1329",
+            "AMC 25-11",
+            "CS 25.161",
+            "CS 25.775"
+          ]
+        },
+        {
+          "id": "h05",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.2,
+          "top": [
+            "Appendix S",
+            "CS 25.807",
+            "Appendix J",
+            "Appendix S",
+            "CS 25.810",
+            "AMC 25.813(c)"
+          ]
+        },
+        {
+          "id": "h06",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1439",
+            "AMC 25.855",
+            "AMC 25.851(b)",
+            "AMC to Appendix S, S25.10(c)",
+            "CS 25.831",
+            "AMC 25.855"
+          ]
+        },
+        {
+          "id": "h07",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "CS 25.1333",
+            "CS 25.1321",
+            "Appendix D",
+            "CS 25.1305",
+            "AMC 25.1155",
+            "CS 25.161"
+          ]
+        },
+        {
+          "id": "h08",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.812",
+            "CS 25.812",
+            "CS 25.811",
+            "CS 25.819",
+            "AMC 25.809(a)",
+            "AMC 25.954"
+          ]
+        },
+        {
+          "id": "h09",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.25,
+          "hit@3": 1.0,
+          "recall@3": 0.25,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1385",
+            "CS 25.1401",
+            "CS 25.812",
+            "CS 25.1389",
+            "AMC 25.783",
+            "CS 25.812"
+          ]
+        },
+        {
+          "id": "h10",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.103",
+            "CS 25.107",
+            "AMC 25-11",
+            "AMC 25.177(d)",
+            "Appendix Q",
+            "CS 25.175"
+          ]
+        },
+        {
+          "id": "h11",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.5,
+          "top": [
+            "CS 25.853",
+            "CS 25.854",
+            "CS 25.858",
+            "AMC to Appendix S, S25.10(c)",
+            "AMC 25.1365(b)",
+            "AMC 25.851(b)"
+          ]
+        },
+        {
+          "id": "h12",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 1.0,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.1001",
+            "CS 25J993",
+            "AMC 25.975(a)(7)",
+            "AMC 25.981(a)",
+            "CS 25.1161",
+            "AMC 25.981(a)"
+          ]
+        },
+        {
+          "id": "h13",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC to Appendix S, S25.10(a)",
+            "CS 25.772",
+            "AMC 25.783",
+            "AMC 25.783",
+            "CS 25.783",
+            "CS 25.777"
+          ]
+        },
+        {
+          "id": "h14",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 1.0,
+          "recall@6": 1.0,
+          "mrr": 0.16666666666666666,
+          "top": [
+            "AMC 25.1189",
+            "AMC 25.1193(e)",
+            "AMC 25.1193(e)",
+            "CS 25.1193",
+            "AMC 25.981(a)",
+            "CS 25.1189"
+          ]
+        },
+        {
+          "id": "h15",
+          "style": "semantic",
+          "hit@1": 1.0,
+          "recall@1": 0.5,
+          "hit@3": 1.0,
+          "recall@3": 0.5,
+          "hit@6": 1.0,
+          "recall@6": 0.5,
+          "mrr": 1.0,
+          "top": [
+            "CS 25.903",
+            "AMC 25-24",
+            "CS 25.1323",
+            "AMC 25.954",
+            "CS 25.1193",
+            "AMC 25-11"
+          ]
+        },
+        {
+          "id": "h16",
+          "style": "semantic",
+          "hit@1": 0.0,
+          "recall@1": 0.0,
+          "hit@3": 0.0,
+          "recall@3": 0.0,
+          "hit@6": 0.0,
+          "recall@6": 0.0,
+          "mrr": 0.0,
+          "top": [
+            "AMC 25.703",
+            "AMC 25.703",
+            "AMC 25.703",
+            "AMC 25.1322",
+            "CS 25.121",
+            "AMC 25.954"
+          ]
+        }
+      ]
+    }
+  ],
+  "generation": []
+}

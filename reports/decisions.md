@@ -120,3 +120,38 @@ Chaque entrée : ce qui a été décidé, pourquoi, et l'alternative écartée.
 ### D16 — Format de citation « (CS 25.1309(b) [1]) »
 - Article + numéro d'extrait : l'article rend la réponse lisible et vérifiable, le numéro
   permet le lien cliquable vers l'extrait dans l'UI. La post-vérification valide les deux.
+
+## Évaluation et réglages (étape 4)
+
+Chaque réglage ci-dessous a été mesuré avant/après (`scripts/evaluate.py`, Hit@6 / MRR
+sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
+
+### D17 — BM25 : lettres isolées retirées
+- « d'alerte » produisait le token `d`, qui matche les repères `(d)` de presque tous les
+  chunks : du bruit (AMC 25.745(d) remontait pour toutes les questions).
+- MRR hybride 0,555 → 0,568.
+
+### D18 — Glossaire FR → EN pour la requête BM25
+- Constat : sur une question en français, BM25 ne trouve presque rien (corpus anglais), et
+  e5-small rapproche mal certains termes techniques (« foudre », « pneus », « amerrissage »).
+- Décision : ~190 termes du vocabulaire général de CS-25 (titres de Subparts/sections,
+  systèmes, phénomènes), ajoutés à la requête BM25 uniquement. Coût nul, déterministe,
+  fonctionne aussi en mode dégradé (sans LLM).
+- Alternative écartée : traduire la question avec le LLM (un appel API de plus par
+  question, indisponible en mode dégradé).
+- **Risque de sur-apprentissage** : le glossaire a été écrit après l'analyse des échecs du
+  jeu principal. Il a donc été gelé, puis 16 questions **held-out** ont été écrites sur
+  d'autres sujets (`eval/questions_holdout.yaml`). Gain confirmé : Hit@6 hybride
+  0,56 → 0,75 sur le held-out (0,72 → 0,88 sur le jeu principal).
+
+### D19 — Pondération BM25 par couverture : testée, désactivée
+- Idée : pondérer BM25 dans la RRF par la part des mots de la question connus du corpus.
+- Utile **sans** glossaire (MRR 0,568 → 0,609), contre-productive **avec** (Hit@6
+  0,875 → 0,812 ; held-out 0,750 → 0,688). Gardée en option (`bm25_coverage_weight`),
+  désactivée par défaut.
+
+### D20 — Génération non évaluée faute de clé API
+- `ANTHROPIC_API_KEY` n'était présente ni dans l'environnement de la session ni dans un
+  `.env` : les métriques de génération (précision des citations, refus correct, faux
+  refus) n'ont pas pu être mesurées, et `data/demo_cache.json` n'a pas pu être construit.
+  Commandes à lancer : voir `reports/DEPLOY.md`.

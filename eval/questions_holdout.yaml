@@ -1,0 +1,85 @@
+# Jeu « held-out » : 16 questions écrites APRÈS le gel du glossaire FR → EN
+# (src/doc_aero/retrieval/glossary.py) et des réglages de fusion, sur des sujets absents
+# du jeu principal. Sert à vérifier que ces réglages ne sur-apprennent pas eval/questions.yaml.
+# Aucun réglage ne doit être fait en regardant ces résultats.
+
+- id: h01
+  q: "Quelles exigences s'appliquent aux ceintures de sécurité des sièges passagers ?"
+  expected_articles: ["CS 25.785"]
+  evidence: {"CS 25.785": "safety belt"}
+  style: semantic
+- id: h02
+  q: "Quel facteur de charge de manœuvre positif minimal faut-il considérer ?"
+  expected_articles: ["CS 25.337"]
+  evidence: {"CS 25.337": "may not be less than 2·5"}
+  style: semantic
+- id: h03
+  q: "Que faut-il démontrer si un inverseur de poussée se déploie en vol ?"
+  expected_articles: ["CS 25.933", "AMC 25.933(a)(1)"]
+  evidence: {"CS 25.933": "thrust reversal in flight"}
+  style: semantic
+- id: h04
+  q: "Comment le pilote doit-il conserver une vue suffisante à travers le pare-brise sous la pluie ?"
+  expected_articles: ["CS 25.773"]
+  evidence: {"CS 25.773": "precipitation"}
+  style: semantic
+- id: h05
+  q: "Quelles exigences s'appliquent aux toboggans d'évacuation des issues passagers ?"
+  expected_articles: ["CS 25.810"]
+  evidence: {"CS 25.810": "slide"}
+  style: semantic
+- id: h06
+  q: "Quel équipement respiratoire de protection faut-il pour l'équipage en cas de fumée ?"
+  expected_articles: ["CS 25.1439"]
+  evidence: {"CS 25.1439": "protective breathing equipment must be installed"}
+  style: semantic
+- id: h07
+  q: "Quels instruments de vol et de navigation doivent être installés à chaque poste de pilote ?"
+  expected_articles: ["CS 25.1303"]
+  evidence: {"CS 25.1303": "airspeed indicator"}
+  style: semantic
+- id: h08
+  q: "Pendant combien de temps l'éclairage de secours doit-il fonctionner ?"
+  expected_articles: ["CS 25.812"]
+  evidence: {"CS 25.812": "at least 10 minutes"}
+  style: semantic
+- id: h09
+  q: "What are the requirements for the position light system?"
+  expected_articles: ["CS 25.1385", "CS 25.1387", "CS 25.1389", "CS 25.1391"]
+  evidence: {"CS 25.1385": "position light system"}
+  style: semantic
+- id: h10
+  q: "Comment est définie la vitesse de décrochage de référence VSR ?"
+  expected_articles: ["CS 25.103"]
+  evidence: {"CS 25.103": "reference stall speed VSR"}
+  style: semantic
+- id: h11
+  q: "Les toilettes doivent-elles être équipées d'un détecteur de fumée ?"
+  expected_articles: ["CS 25.854"]
+  evidence: {"CS 25.854": "lavatory must be equipped with a smoke detector"}
+  style: semantic
+- id: h12
+  q: "When must a fuel jettisoning system be installed?"
+  expected_articles: ["CS 25.1001"]
+  evidence: {"CS 25.1001": "fuel jettisoning system must be installed"}
+  style: semantic
+- id: h13
+  q: "La porte du poste de pilotage doit-elle résister à une intrusion ?"
+  expected_articles: ["CS 25.795"]
+  evidence: {"CS 25.795": "forcible intrusion"}
+  style: semantic
+- id: h14
+  q: "Comment couper l'arrivée de carburant vers une zone de feu moteur ?"
+  expected_articles: ["CS 25.1189"]
+  evidence: {"CS 25.1189": "means to shut off"}
+  style: semantic
+- id: h15
+  q: "Comment limiter les risques en cas d'éclatement d'un rotor de moteur ?"
+  expected_articles: ["CS 25.903", "AMC 25.903(d)(1)"]
+  evidence: {"CS 25.903": "engine rotor failure"}
+  style: semantic
+- id: h16
+  q: "Quand l'alarme de configuration au décollage doit-elle se déclencher ?"
+  expected_articles: ["CS 25.703"]
+  evidence: {"CS 25.703": "take-off configuration"}
+  style: semantic

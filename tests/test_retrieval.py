@@ -129,3 +129,24 @@ def test_hybrid_doc_type_filter(retriever: HybridRetriever) -> None:
     results = retriever.retrieve("alerting warning", top_k=5, doc_types=["AMC"])
     assert results
     assert all(r.chunk.doc_type == "AMC" for r in results)
+
+
+def test_glossary_expands_french_terms() -> None:
+    from doc_aero.retrieval.glossary import expand_query
+
+    expanded = expand_query("Comment se protéger de la foudre et du givrage ?")
+    assert "lightning" in expanded and "icing" in expanded
+    assert "landing gear" in expand_query("le train d'atterrissage")
+    assert expand_query("What is VMCG?") == "What is VMCG?"
+
+
+def test_bm25_coverage(corpus: list[Chunk]) -> None:
+    bm25 = BM25Index.build(corpus)
+    assert bm25.coverage("amber caution") == 1.0
+    assert bm25.coverage("couleur amber") == 0.5
+    assert bm25.coverage("le la les") == 0.0
+
+
+def test_hybrid_bm25_query_is_expanded(retriever: HybridRetriever) -> None:
+    results = retriever.retrieve("Quelle est la couleur ambre ?", top_k=2, channels=("bm25",))
+    assert results[0].chunk.chunk_id == "CS25-1322"

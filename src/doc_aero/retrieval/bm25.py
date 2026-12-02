@@ -23,7 +23,16 @@ STOPWORDS = frozenset(_STOPWORDS_TEXT.split())
 
 
 def tokenize(text: str) -> list[str]:
-    return [t for t in TOKEN_RE.findall(text.lower()) if t not in STOPWORDS]
+    """Minuscules, mots vides retirés, lettres isolées retirées.
+
+    Les lettres isolées (« d » de « d'alerte », « a » de « (a) ») matchent les repères de
+    paragraphe présents dans presque tous les chunks : du bruit pur pour BM25.
+    """
+    return [
+        t
+        for t in TOKEN_RE.findall(text.lower())
+        if t not in STOPWORDS and (len(t) > 1 or t.isdigit())
+    ]
 
 
 class BM25Index:
@@ -47,6 +56,17 @@ class BM25Index:
         # Fichier produit localement par scripts/build_index.py (source de confiance).
         with path.open("rb") as f:
             return pickle.load(f)  # noqa: S301
+
+    def coverage(self, query: str) -> float:
+        """Part des termes de la question présents dans le vocabulaire du corpus.
+
+        Une question en français partage peu de mots avec un corpus anglais : son
+        classement BM25 est alors peu fiable et doit peser moins dans la fusion.
+        """
+        tokens = tokenize(query)
+        if not tokens:
+            return 0.0
+        return sum(t in self.bm25.idf for t in tokens) / len(tokens)
 
     def search(
         self, query: str, n: int, doc_types: Sequence[str] | None = None
