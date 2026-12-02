@@ -72,3 +72,51 @@ Chaque entrée : ce qui a été décidé, pourquoi, et l'alternative écartée.
   structure). Les exposants sont aplatis : « 10⁻⁹ » devient « 10-9 ». Pas de traitement
   générique ajouté (conformément à CLAUDE.md : attendre de voir des cas réels gênants
   pendant l'évaluation).
+
+## Recherche
+
+### D11 — Embeddings avec ONNX Runtime au lieu de `sentence-transformers`
+- **Constat** : la machine de dev est un Mac Intel ; PyTorch ne publie plus de wheel macOS
+  x86_64 depuis 2.2.2 (Python ≤ 3.12, NumPy < 2). PyTorch pèse ~800 Mo et ralentit le
+  démarrage sur un hébergement gratuit.
+- **Décision** : `onnxruntime` + `tokenizers` + les exports ONNX **officiels** publiés dans
+  les dépôts Hugging Face des deux modèles candidats (`onnx/model.onnx`). Pooling
+  identique à la référence (moyenne pour e5, CLS pour bge-m3), normalisation L2, préfixes
+  `query:` / `passage:` pour e5. L'interface `Embedder` est inchangée.
+- `onnxruntime` borné à `<1.24` et `bcrypt` (dépendance de ChromaDB) à `<5.1` :
+  dernières versions avec wheel macOS x86_64 ; bornes compatibles Linux (HF Spaces).
+- Modèles téléchargés dans `models/` (dans le projet, non versionné) et non dans le cache
+  global de l'utilisateur.
+
+### D12 — Textes longs : moyenne de fenêtres de 512 tokens
+- Les deux modèles sont utilisés avec 512 tokens max (bge-m3 en accepte 8 192, mais le coût
+  CPU est quadratique et la comparaison doit être équitable). Un chunk plus long est
+  découpé en fenêtres dont on moyenne les embeddings : rien n'est tronqué en silence.
+
+### D13 — Plafond de la part du lookup dans le top-k
+- Un article cité peut compter beaucoup de chunks (AMC 25.1309 : 23). Le lookup garde la
+  priorité, mais occupe au plus ~2/3 du top-k ; le reste vient de la fusion vectoriel + BM25.
+
+### D14 — Lookup : préfixe et périmètre
+- `25.1309` sans préfixe → CS 25.1309 **et** les AMC rattachés ; `CS 25.1309` → la CS seule ;
+  `AMC 25.1309` → les AMC rattachés. `AMC 25-11` désigne l'AMC général, alors que
+  `CS 25-1309` est lu comme `CS 25.1309`.
+
+## Génération
+
+### D15 — Claude Haiku 5.5, sans `temperature`
+- Modèle par défaut `claude-haiku-5-5` (gamme Haiku demandée par CLAUDE.md), configurable
+  via `LLM_MODEL`.
+- CLAUDE.md demande une température de 0 à 0,2. **Écart** : Claude Haiku 5.5 refuse les
+  paramètres d'échantillonnage non par défaut (HTTP 400), comme les versions récentes de
+  l'API pour tous les modèles. La variabilité est limitée par `effort: low`, un prompt
+  strict et la vérification des citations.
+- `effort: low` : la pensée adaptative compte dans `max_tokens` (800) ; un effort bas la
+  réduit au minimum, ce qui laisse le budget à la réponse. Une réponse coupée par
+  `max_tokens` est signalée comme tronquée.
+- `base_url` fixé explicitement à `https://api.anthropic.com` pour ne pas hériter d'un
+  `ANTHROPIC_BASE_URL` présent dans l'environnement.
+
+### D16 — Format de citation « (CS 25.1309(b) [1]) »
+- Article + numéro d'extrait : l'article rend la réponse lisible et vérifiable, le numéro
+  permet le lien cliquable vers l'extrait dans l'UI. La post-vérification valide les deux.
