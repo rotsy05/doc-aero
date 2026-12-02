@@ -21,7 +21,7 @@ Pas de source, pas de réponse : si la documentation indexée ne contient pas l'
 |---|---|
 | **Corpus** | EASA *Easy Access Rules for Large Aeroplanes (CS-25)*, **Amendment 27** — 1 495 pages, 807 articles (CS, AMC, annexes) → 1 361 chunks |
 | **Recherche** | hybride : lookup exact par n° d'article + vectorielle multilingue (ChromaDB) + BM25, fusion RRF |
-| **Génération** | Claude Haiku, réponse en streaming, citation après chaque affirmation, citations vérifiées automatiquement |
+| **Génération** | LLM Haiku (API Anthropic), réponse en streaming, citation après chaque affirmation, citations vérifiées automatiquement |
 | **Évaluation** | 40 questions de référence (dont 8 hors corpus) + 16 questions *held-out* ; réponse attendue vérifiée dans le texte |
 | **Démo publique** | coût API borné : quotas par session et par heure, cache, exemples précalculés, « apportez votre clé », mode dégradé |
 | **Stack** | Python 3.11, uv, PyMuPDF, ONNX Runtime, ChromaDB, rank-bm25, Anthropic SDK, Streamlit — sans LangChain |
@@ -30,18 +30,21 @@ Pas de source, pas de réponse : si la documentation indexée ne contient pas l'
 
 ```mermaid
 flowchart LR
-    PDF[PDF CS-25<br/>1 495 p.] --> ING[Ingestion<br/>PyMuPDF + découpage<br/>par article]
-    ING --> JSONL[(chunks JSONL<br/>1 361 chunks)]
-    JSONL --> IDX[Index hors ligne]
-    IDX --> CH[(ChromaDB<br/>embeddings e5)]
-    IDX --> BM[(BM25)]
-    Q[Question FR/EN] --> LK[Lookup exact<br/>« CS 25.1309 »]
-    Q --> GL[Glossaire FR→EN] --> BM
+    PDF["PDF CS-25<br/>1 495 pages"] --> ING["Ingestion<br/>PyMuPDF, découpage par article"]
+    ING --> JSONL[("Chunks JSONL<br/>1 361 chunks")]
+    JSONL --> IDX["Indexation hors ligne"]
+    IDX --> CH[("ChromaDB<br/>embeddings e5")]
+    IDX --> BM[("BM25")]
+    Q["Question FR ou EN"] --> LK["Lookup exact<br/>ex. CS 25.1309"]
+    Q --> GL["Glossaire FR vers EN"]
+    GL --> BM
     Q --> CH
-    LK & CH & BM --> RRF[Fusion RRF k=60<br/>max 2 chunks/article]
-    RRF --> LLM[Claude Haiku<br/>extraits numérotés]
-    LLM --> CC[Vérification<br/>des citations]
-    CC --> UI[Streamlit<br/>réponse | sources]
+    LK --> RRF["Fusion RRF k=60<br/>max 2 chunks par article"]
+    CH --> RRF
+    BM --> RRF
+    RRF --> LLM["LLM Haiku<br/>extraits numérotés"]
+    LLM --> CC["Vérification<br/>des citations"]
+    CC --> UI["Streamlit<br/>réponse et sources"]
 ```
 
 1. **Ingestion** (`src/doc_aero/ingestion/`) — extraction ligne par ligne avec la mise en forme ; les titres
@@ -92,7 +95,7 @@ implémentées (`scripts/evaluate.py --with-llm`), à lancer avec une clé API �
 | **Recherche hybride** | le vectoriel comprend le sens (FR → EN), BM25 les termes exacts (« HIRF », « 10-9 », « VMCG »), le lookup les numéros d'article | vectoriel seul : 0,59 de Hit@6 contre 0,88 en hybride |
 | **Glossaire FR → EN pour BM25** | gratuit, déterministe, fonctionne même sans LLM ; +0,16 de Hit@6 confirmé sur le held-out | traduire la question par LLM : un appel API de plus par question |
 | **ONNX Runtime** pour les embeddings | pas de PyTorch (~800 Mo), démarrage rapide, faible empreinte sur un hébergement gratuit | `sentence-transformers` (plus de wheel PyTorch récente pour macOS Intel) |
-| **Claude Haiku** | rapide et peu coûteux ; la qualité vient des extraits fournis, pas de la mémoire du modèle | un modèle plus gros : plus cher sans gain mesuré sur une tâche de reformulation sourcée |
+| **Modèle Haiku** | rapide et peu coûteux ; la qualité vient des extraits fournis, pas de la mémoire du modèle | un modèle plus gros : plus cher sans gain mesuré sur une tâche de reformulation sourcée |
 | **Streamlit + HF Spaces (Docker)** | démo publique gratuite, index et modèle intégrés à l'image : rien n'est recalculé au démarrage | API + front séparés : plus de code pour une démo |
 
 Toutes les décisions (et les écarts à la spécification initiale) sont tracées dans

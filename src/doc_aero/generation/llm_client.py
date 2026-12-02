@@ -36,7 +36,7 @@ class AnthropicClient:
     """Appel de l'API Anthropic en streaming.
 
     Modèle Haiku : rapide et peu coûteux, suffisant car la réponse s'appuie sur des
-    extraits fournis. Pas de `temperature` : les modèles Claude récents la refusent
+    extraits fournis. Pas de `temperature` : les modèles récents de l'API la refusent
     (400) ; la variabilité est réduite par l'effort `low` et un prompt strict.
     """
 

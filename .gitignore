@@ -24,5 +24,3 @@ data/index/
 logs/
 models/
 
-# Local tooling
-.claude/

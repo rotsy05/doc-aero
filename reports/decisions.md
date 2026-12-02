@@ -1,4 +1,4 @@
-# Écarts à CLAUDE.md et choix techniques
+# Écarts à la spécification et choix techniques
 
 Chaque entrée : ce qui a été décidé, pourquoi, et l'alternative écartée.
 
@@ -24,7 +24,7 @@ Chaque entrée : ce qui a été décidé, pourquoi, et l'alternative écartée.
 - **Décision** : 1.26.7, sans dépendance.
 
 ### D4 — Titres détectés par la mise en forme, identifiants par regex
-- CLAUDE.md prévoit un découpage « par regex sur les titres ». Une regex seule sur
+- La spécification prévoit un découpage « par regex sur les titres ». Une regex seule sur
   `^CS 25\.\d+` matche aussi les **références croisées** en début de ligne
   (« CS 25.1309(b) apply to… ») et rate les titres sur deux lignes.
 - **Décision** : un titre est une ligne en **gras ≥ 13 pt** (les titres d'articles des Easy
@@ -70,7 +70,7 @@ Chaque entrée : ce qui a été décidé, pourquoi, et l'alternative écartée.
 ### D10 — Tableaux et exposants
 - Les tableaux sont extraits cellule par cellule en texte linéaire (lisible mais sans
   structure). Les exposants sont aplatis : « 10⁻⁹ » devient « 10-9 ». Pas de traitement
-  générique ajouté (conformément à CLAUDE.md : attendre de voir des cas réels gênants
+  générique ajouté (conformément à la spécification : attendre de voir des cas réels gênants
   pendant l'évaluation).
 
 ## Recherche
@@ -104,10 +104,10 @@ Chaque entrée : ce qui a été décidé, pourquoi, et l'alternative écartée.
 
 ## Génération
 
-### D15 — Claude Haiku 5.5, sans `temperature`
-- Modèle par défaut `claude-haiku-5-5` (gamme Haiku demandée par CLAUDE.md), configurable
+### D15 — Modèle Haiku 5.5, sans `temperature`
+- Modèle par défaut : Haiku 5.5 (gamme Haiku demandée par la spécification), configurable
   via `LLM_MODEL`.
-- CLAUDE.md demande une température de 0 à 0,2. **Écart** : Claude Haiku 5.5 refuse les
+- La spécification demande une température de 0 à 0,2. **Écart** : Haiku 5.5 refuse les
   paramètres d'échantillonnage non par défaut (HTTP 400), comme les versions récentes de
   l'API pour tous les modèles. La variabilité est limitée par `effort: low`, un prompt
   strict et la vérification des citations.
@@ -159,7 +159,7 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
 ### D21 — Au plus 2 chunks par article dans le top-k (hors lookup)
 - Constat en testant l'UI (« protection contre la foudre ») : AMC 25.954, découpé en
   14 chunks, occupait 4 des 6 places et repoussait CS 25.581 en 3e position (point
-  d'attention « les AMC dominent » de CLAUDE.md).
+  d'attention « les AMC dominent » de la spécification).
 - Neutre sur Hit@6 / MRR (jeu principal et held-out), meilleure diversité des extraits
   donnés au LLM. Les chunks d'un article cité explicitement (lookup) ne sont pas plafonnés.
 

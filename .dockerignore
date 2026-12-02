@@ -1,7 +1,6 @@
 .git
 .venv
 .idea
-.claude
 .env
 .env.*
 **/__pycache__

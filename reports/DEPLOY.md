@@ -79,7 +79,7 @@ bge-m3 pèse 2,3 Go (latences comparées dans `reports/eval_results.md`).
 1. Créer un Space : https://huggingface.co/new-space → SDK **Docker**, matériel **CPU basic**.
 2. Dans *Settings → Variables and secrets* :
    - secret `ANTHROPIC_API_KEY` = la clé du Workspace de démo ;
-   - variables facultatives : `LLM_MODEL` (défaut `claude-haiku-5-5`),
+   - variables facultatives : `LLM_MODEL` (défaut : le modèle Haiku de `src/doc_aero/config.py`),
      `DEMO_MAX_QUESTIONS_PER_SESSION` (10), `DEMO_MAX_QUESTIONS_PER_HOUR` (100).
 3. Pousser le code **et les index** vers le Space (les index ne sont pas dans le dépôt GitHub) :
    ```bash
