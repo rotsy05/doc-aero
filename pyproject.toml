@@ -5,11 +5,22 @@ description = "Assistant RAG sourcé sur la réglementation de certification EAS
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
 dependencies = [
+    "anthropic>=2.16.0",
+    "chromadb>=1.5.9",
+    "huggingface-hub>=2.5.0",
+    "numpy>=2.4.6",
+    "onnxruntime>=1.22,<1.24",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.3",
     "pymupdf>=1.26,<1.27",
     "pyyaml>=6.0.4",
+    "rank-bm25>=0.2.2",
+    "streamlit>=1.68.0",
+    "tokenizers>=0.23.3",
 ]
+
+[project.scripts]
+ask = "doc_aero.cli:main"
 
 [dependency-groups]
 dev = [
@@ -35,3 +46,12 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 testpaths = ["tests"]
 pythonpath = ["src"]
 filterwarnings = ["ignore:builtin type .* has no __module__ attribute:DeprecationWarning"]
+
+[tool.uv]
+# Machine de dev macOS Intel : certaines versions récentes n'ont plus de wheel x86_64
+# (voir reports/decisions.md). Ces bornes restent compatibles avec Linux (HF Spaces).
+constraint-dependencies = ["bcrypt<5.1", "onnxruntime<1.24"]
+
+[tool.ruff.lint.per-file-ignores]
+# lignes de tableaux Markdown dans les scripts de rapport
+"scripts/*" = ["E501"]

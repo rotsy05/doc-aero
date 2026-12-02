@@ -1,0 +1,137 @@
+"""Recherche hybride : lookup exact + vectoriel + BM25, fusionnés par Reciprocal Rank Fusion.
+
+RRF : score(d) = Σ_canal 1 / (k + rang_canal(d)), avec k = 60.
+Les chunks trouvés par le lookup exact reçoivent un bonus qui les place en tête
+(priorité maximale), ordonnés entre eux par leur score RRF sur les deux autres canaux.
+"""
+
+from __future__ import annotations
+
+import json
+from collections.abc import Sequence
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from doc_aero.models import Chunk, RetrievedChunk
+from doc_aero.retrieval.article_lookup import ArticleLookup
+from doc_aero.retrieval.bm25 import BM25Index
+from doc_aero.retrieval.embedder import Embedder, model_slug
+from doc_aero.retrieval.vector_store import VectorStore
+
+LOOKUP_BONUS = 1.0  # > tout score RRF possible (max 2/(k+1) ≈ 0,033)
+
+
+def load_chunks(path: Path) -> list[Chunk]:
+    with path.open(encoding="utf-8") as f:
+        return [Chunk.model_validate(json.loads(line)) for line in f if line.strip()]
+
+
+def index_paths(index_dir: Path, embedding_model: str) -> tuple[Path, Path]:
+    """(dossier Chroma propre au modèle, fichier BM25 commun)."""
+    return index_dir / model_slug(embedding_model) / "chroma", index_dir / "bm25.pkl"
+
+
+@dataclass
+class HybridRetriever:
+    chunks: list[Chunk]
+    embedder: Embedder | None
+    vector_store: VectorStore | None
+    bm25: BM25Index
+    rrf_k: int = 60
+    candidates: int = 30
+    by_id: dict[str, Chunk] = field(init=False)
+    lookup: ArticleLookup = field(init=False)
+
+    def __post_init__(self) -> None:
+        self.by_id = {c.chunk_id: c for c in self.chunks}
+        self.lookup = ArticleLookup(self.chunks)
+
+    def retrieve(
+        self,
+        question: str,
+        top_k: int = 6,
+        doc_types: Sequence[str] | None = None,
+        channels: Sequence[str] = ("lookup", "vector", "bm25"),
+        lookup_share: float = 0.67,
+    ) -> list[RetrievedChunk]:
+        """Renvoie les `top_k` meilleurs chunks.
+
+        `lookup_share` limite la part du top-k occupée par le lookup exact quand un
+        article cité compte beaucoup de chunks (ex. AMC 25.1309 : 23 chunks), pour
+        laisser de la place aux deux autres canaux.
+        """
+        doc_types = list(doc_types) if doc_types else None
+        ranked: dict[str, list[tuple[str, float]]] = {}
+        if "vector" in channels and self.embedder is not None and self.vector_store is not None:
+            query_vec = self.embedder.embed_query(question)
+            ranked["vector"] = self.vector_store.search(query_vec, self.candidates, doc_types)
+        if "bm25" in channels:
+            ranked["bm25"] = self.bm25.search(question, self.candidates, doc_types)
+        lookup_ids = (
+            [c.chunk_id for c in self.lookup.lookup(question, doc_types)]
+            if "lookup" in channels
+            else []
+        )
+
+        fused: dict[str, float] = {}
+        channel_scores: dict[str, dict[str, float]] = {}
+        channel_ranks: dict[str, dict[str, int]] = {}
+        for name, results in ranked.items():
+            for rank, (cid, score) in enumerate(results, start=1):
+                fused[cid] = fused.get(cid, 0.0) + 1.0 / (self.rrf_k + rank)
+                channel_scores.setdefault(cid, {})[name] = round(score, 4)
+                channel_ranks.setdefault(cid, {})[name] = rank
+
+        for rank, cid in enumerate(lookup_ids, start=1):
+            fused.setdefault(cid, 0.0)
+            channel_scores.setdefault(cid, {})["lookup"] = 1.0
+            channel_ranks.setdefault(cid, {})["lookup"] = rank
+
+        def sort_key(cid: str) -> tuple[float, float]:
+            return (LOOKUP_BONUS if cid in lookup_ids else 0.0) + fused[cid], -len(cid)
+
+        ordered = sorted(fused, key=sort_key, reverse=True)
+        if lookup_ids and len(ordered) > top_k:
+            max_lookup = max(1, round(top_k * lookup_share))
+            from_lookup = [c for c in ordered if c in lookup_ids][:max_lookup]
+            others = [c for c in ordered if c not in lookup_ids]
+            ordered = from_lookup + others
+        results: list[RetrievedChunk] = []
+        for rank, cid in enumerate(ordered[:top_k], start=1):
+            bonus = LOOKUP_BONUS if cid in lookup_ids else 0.0
+            results.append(
+                RetrievedChunk(
+                    chunk=self.by_id[cid],
+                    score=round(fused[cid] + bonus, 5),
+                    rank=rank,
+                    channel_scores=channel_scores.get(cid, {}),
+                    channel_ranks=channel_ranks.get(cid, {}),
+                )
+            )
+        return results
+
+
+def build_retriever(
+    chunks_path: Path,
+    index_dir: Path,
+    embedding_model: str,
+    models_dir: Path,
+    rrf_k: int = 60,
+    candidates: int = 30,
+    with_vectors: bool = True,
+) -> HybridRetriever:
+    """Charge les chunks et les index construits hors ligne par `scripts/build_index.py`."""
+    from doc_aero.retrieval.embedder import get_embedder
+
+    chunks = load_chunks(chunks_path)
+    chroma_path, bm25_path = index_paths(index_dir, embedding_model)
+    bm25 = BM25Index.load(bm25_path) if bm25_path.exists() else BM25Index.build(chunks)
+    embedder = vector_store = None
+    if with_vectors:
+        if not chroma_path.exists():
+            raise FileNotFoundError(
+                f"Index vectoriel absent ({chroma_path}). Lancer scripts/build_index.py."
+            )
+        embedder = get_embedder(embedding_model, models_dir)
+        vector_store = VectorStore(chroma_path)
+    return HybridRetriever(chunks, embedder, vector_store, bm25, rrf_k, candidates)
