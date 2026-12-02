@@ -75,8 +75,8 @@ corpus. Pour chaque question, un test automatique vérifie que l'article attendu
 | **Hybride + glossaire FR→EN + max 2 chunks/article (retenue)** | **0,875** | **0,698** | **0,750** | **0,570** |
 
 Le jeu *held-out* (16 questions) a été écrit **après** le gel des réglages : il mesure si les gains
-généralisent. Comparaison des deux modèles d'embeddings candidats : voir
-[`reports/eval_results.md`](reports/eval_results.md) et la section « Choix du modèle d'embeddings ».
+généralisent. Sur ces jeux, BM25 + glossaire seul fait presque aussi bien que l'hybride : avec e5-small,
+le canal vectoriel apporte surtout des gains de rang (MRR) — voir « Choix du modèle d'embeddings ».
 
 **Génération** (précision des citations, taux de refus correct hors corpus, faux refus) : métriques
 implémentées (`scripts/evaluate.py --with-llm`), à lancer avec une clé API — voir
@@ -100,11 +100,12 @@ Toutes les décisions (et les écarts à la spécification initiale) sont tracé
 
 ### Choix du modèle d'embeddings
 
-Deux candidats multilingues : `intfloat/multilingual-e5-small` (118 M paramètres, 470 Mo) et
-`BAAI/bge-m3` (568 M paramètres, 2,3 Go). Le résultat comparé est dans
-[`reports/eval_results.md`](reports/eval_results.md). Contraintes prises en compte : qualité sur le jeu
-d'évaluation, RAM et CPU de l'offre gratuite de Hugging Face Spaces (2 vCPU), latence par question et taille
-de l'image.
+Deux candidats multilingues étaient prévus : `intfloat/multilingual-e5-small` (118 M paramètres,
+470 Mo) et `BAAI/bge-m3` (568 M paramètres, 2,3 Go). **Seul e5-small est évalué et déployé** : la
+comparaison avec bge-m3 a été reportée, car son index demandait environ 3 h d'embeddings sur le CPU de
+développement (Intel i5 de 2017). e5-small reste adapté à l'offre gratuite de Hugging Face Spaces
+(2 vCPU) : ~0,1 s de recherche par question, image légère. Le code gère déjà bge-m3 ; la commande pour
+reprendre la comparaison est dans [`reports/eval_results.md`](reports/eval_results.md).
 
 ## Démo publique : coûts maîtrisés
 

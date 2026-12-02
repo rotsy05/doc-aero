@@ -100,9 +100,10 @@ bge-m3 pèse 2,3 Go (latences comparées dans `reports/eval_results.md`).
    « Votre clé API » (message d'erreur, pas de stack trace).
 6. Mettre l'URL du Space en haut du `README.md` et dans la page « À propos ».
 
-## 7. Si bge-m3 est retenu
+## 7. (Optionnel) Reprendre la comparaison avec bge-m3
 
-`reports/eval_results.md` compare les deux modèles. Pour déployer bge-m3 à la place d'e5-small :
+Reportée à votre demande (~3 h d'embeddings sur ce CPU). Pour la reprendre puis, si bge-m3
+est meilleur, le déployer à la place d'e5-small :
 - construire son index : `uv run python scripts/build_index.py --embedding-model BAAI/bge-m3`
   (plusieurs heures sur un CPU portable) ;
 - définir la variable `EMBEDDING_MODEL=BAAI/bge-m3` dans le Space **et** passer

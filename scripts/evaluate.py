@@ -224,6 +224,13 @@ def write_report(path: Path, payload: dict) -> None:
         f"Généré le {payload['date']} par `scripts/evaluate.py` — "
         f"{payload['n_covered']} questions couvertes, {payload['n_oos']} hors corpus, top-k = {payload['top_k']}.",
         "",
+        "> **Comparaison avec `BAAI/bge-m3` reportée** à la demande de l'utilisateur : "
+        "construire son index demande environ 3 h d'embeddings sur le CPU de la machine de "
+        "développement (Intel Core i5 de 2017, 2 cœurs). Seul `intfloat/multilingual-e5-small` "
+        "est évalué et déployé. Pour reprendre : `scripts/build_index.py --embedding-model "
+        "BAAI/bge-m3` puis `scripts/evaluate.py --embedding-model intfloat/multilingual-e5-small "
+        "--embedding-model BAAI/bge-m3 --holdout eval/questions_holdout.yaml`.",
+        "",
         "## Recherche (questions couvertes)",
         "",
         "| Modèle | Configuration | Hit@1 | Hit@3 | Hit@6 | Recall@6 | MRR | Hit@6 sémantique | Hit@6 avec n° d'article | Latence p50 |",

@@ -162,3 +162,20 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
   d'attention « les AMC dominent » de CLAUDE.md).
 - Neutre sur Hit@6 / MRR (jeu principal et held-out), meilleure diversité des extraits
   donnés au LLM. Les chunks d'un article cité explicitement (lookup) ne sont pas plafonnés.
+
+### D22 — Limite connue : libellé `part N` de certains sous-chunks
+- Quand un sous-chunk commence par un paragraphe sans repère (ex. « (See AMC 25.1457) »),
+  son `sub_part` vaut `part 1` au lieu de `(a)–(c)`. Purement cosmétique (l'`article_id` et
+  les pages sont justes) ; la correction change les `chunk_id` et impose de reconstruire les
+  deux index : reportée.
+
+### D23 — Comparaison e5-small / bge-m3 reportée
+- À la demande de l'utilisateur (2026-12-02), le calcul de l'index bge-m3 a été arrêté
+  après ~20 min (128/1 361 chunks) : l'index complet demandait environ 3 h d'embeddings
+  sur ce CPU (Intel Core i5-7360U de 2017, 2 cœurs ; bge-m3 = 24 couches × 1 024 contre
+  12 × 384 pour e5-small).
+- **`intfloat/multilingual-e5-small` est le seul modèle évalué et déployé.** Le code gère
+  déjà bge-m3 (`MODEL_SPECS`), et ses fichiers ONNX sont présents dans `models/`
+  (2,3 Go, non versionnés) : la comparaison peut être reprise sans rien modifier.
+- Le disque dispose désormais d'environ 35 Go libres : la contrainte de place notée au
+  début de la session n'est plus bloquante.

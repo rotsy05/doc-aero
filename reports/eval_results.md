@@ -1,19 +1,21 @@
 # Résultats d'évaluation
 
-Généré le 2026-12-02 18:48 UTC par `scripts/evaluate.py` — 32 questions couvertes, 8 hors corpus, top-k = 6.
+Généré le 2026-12-02 18:52 UTC par `scripts/evaluate.py` — 32 questions couvertes, 8 hors corpus, top-k = 6.
+
+> **Comparaison avec `BAAI/bge-m3` reportée** à la demande de l'utilisateur : construire son index demande environ 3 h d'embeddings sur le CPU de la machine de développement (Intel Core i5 de 2017, 2 cœurs). Seul `intfloat/multilingual-e5-small` est évalué et déployé. Pour reprendre : `scripts/build_index.py --embedding-model BAAI/bge-m3` puis `scripts/evaluate.py --embedding-model intfloat/multilingual-e5-small --embedding-model BAAI/bge-m3 --holdout eval/questions_holdout.yaml`.
 
 ## Recherche (questions couvertes)
 
 | Modèle | Configuration | Hit@1 | Hit@3 | Hit@6 | Recall@6 | MRR | Hit@6 sémantique | Hit@6 avec n° d'article | Latence p50 |
 |---|---|---|---|---|---|---|---|---|---|
-| — | BM25 + lookup | 0.344 | 0.594 | 0.656 | 0.586 | 0.466 | 0.593 | 1.000 | 5 ms |
-| — | BM25 + lookup + glossaire | 0.562 | 0.844 | 0.938 | 0.865 | 0.702 | 0.926 | 1.000 | 7 ms |
-| intfloat/multilingual-e5-small | vectoriel seul | 0.500 | 0.562 | 0.594 | 0.547 | 0.534 | 0.556 | 0.800 | 34 ms |
-| intfloat/multilingual-e5-small | hybride, RRF simple | 0.469 | 0.625 | 0.719 | 0.664 | 0.568 | 0.667 | 1.000 | 86 ms |
-| intfloat/multilingual-e5-small | hybride + pondération BM25 | 0.562 | 0.656 | 0.688 | 0.656 | 0.609 | 0.630 | 1.000 | 94 ms |
-| intfloat/multilingual-e5-small | hybride + pondération + glossaire | 0.594 | 0.781 | 0.844 | 0.779 | 0.693 | 0.815 | 1.000 | 111 ms |
-| intfloat/multilingual-e5-small | hybride + glossaire, sans plafond par article | 0.594 | 0.781 | 0.875 | 0.779 | 0.698 | 0.852 | 1.000 | 92 ms |
-| intfloat/multilingual-e5-small | hybride + glossaire + max 2 chunks/article (config. retenue) | 0.594 | 0.781 | 0.875 | 0.789 | 0.698 | 0.852 | 1.000 | 140 ms |
+| — | BM25 + lookup | 0.344 | 0.594 | 0.656 | 0.586 | 0.466 | 0.593 | 1.000 | 3 ms |
+| — | BM25 + lookup + glossaire | 0.562 | 0.844 | 0.938 | 0.865 | 0.702 | 0.926 | 1.000 | 4 ms |
+| intfloat/multilingual-e5-small | vectoriel seul | 0.500 | 0.562 | 0.594 | 0.547 | 0.534 | 0.556 | 0.800 | 20 ms |
+| intfloat/multilingual-e5-small | hybride, RRF simple | 0.469 | 0.625 | 0.719 | 0.664 | 0.568 | 0.667 | 1.000 | 26 ms |
+| intfloat/multilingual-e5-small | hybride + pondération BM25 | 0.562 | 0.656 | 0.688 | 0.656 | 0.609 | 0.630 | 1.000 | 33 ms |
+| intfloat/multilingual-e5-small | hybride + pondération + glossaire | 0.594 | 0.781 | 0.844 | 0.779 | 0.693 | 0.815 | 1.000 | 26 ms |
+| intfloat/multilingual-e5-small | hybride + glossaire, sans plafond par article | 0.594 | 0.781 | 0.875 | 0.789 | 0.698 | 0.852 | 1.000 | 29 ms |
+| intfloat/multilingual-e5-small | hybride + glossaire + max 2 chunks/article (config. retenue) | 0.594 | 0.781 | 0.875 | 0.799 | 0.698 | 0.852 | 1.000 | 30 ms |
 
 ## Recherche — jeu held-out (16 questions)
 
@@ -47,7 +49,7 @@ Questions écrites après le gel du glossaire et des réglages : mesure de la g�
 | q09 | semantic | 1 | 1 | CS 25.107, AMC 25.111(b), AMC 25.491 |
 | q10 | semantic | 1 | 2 | AMC 25.149(e), CS 25.149, AMC 25.149 |
 | q11 | semantic | 1 | 3 | AMC 25.954, AMC 25.954, CS 25.581 |
-| q12 | semantic | 1 | 1 | CS 25.1317, AMC 25.981(a), AMC 25.981(a) |
+| q12 | semantic | 1 | 1 | CS 25.1317, Appendix R, AMC 25.981(a) |
 | q13 | semantic | 0 | — | CS 25.1415, AMC 25.671, AMC 25-19 |
 | q14 | semantic | 1 | 1 | Appendix M, AMC 25.981(a), AMC 25.981(a) |
 | q15 | semantic | 1 | 1 | AMC 25.1457, AMC 25.1457, CS 25.1457 |
