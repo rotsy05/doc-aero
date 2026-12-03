@@ -1,4 +1,4 @@
-# DocAero — assistant sourcé sur la réglementation CS-25
+# DocAero - assistant sourcé sur la réglementation CS-25
 
 [![CI](https://github.com/rotsy05/doc-aero/actions/workflows/ci.yml/badge.svg)](https://github.com/rotsy05/doc-aero/actions/workflows/ci.yml)
 
@@ -6,7 +6,7 @@
 DocAero retrouve les articles pertinents et rédige une réponse où chaque affirmation cite son article.**
 Pas de source, pas de réponse : si la documentation indexée ne contient pas l'information, l'assistant le dit.
 
-👉 **Démo : https://doc-aero.streamlit.app** — aucune installation, questions d'exemple instantanées.
+**Démo : https://doc-aero.streamlit.app** - aucune installation, questions d'exemple instantanées.
 
 ![Interface de DocAero](docs/screenshot.png)
 
@@ -19,12 +19,12 @@ Pas de source, pas de réponse : si la documentation indexée ne contient pas l'
 
 | | |
 |---|---|
-| **Corpus** | EASA *Easy Access Rules for Large Aeroplanes (CS-25)*, **Amendment 27** — 1 495 pages, 807 articles (CS, AMC, annexes) → 1 361 chunks |
+| **Corpus** | EASA *Easy Access Rules for Large Aeroplanes (CS-25)*, **Amendment 27** - 1 495 pages, 807 articles (CS, AMC, annexes) → 1 361 chunks |
 | **Recherche** | hybride : lookup exact par n° d'article + vectorielle multilingue (ChromaDB) + BM25, fusion RRF |
 | **Génération** | LLM Haiku (API Anthropic), réponse en streaming, citation après chaque affirmation, citations vérifiées automatiquement |
 | **Évaluation** | 40 questions de référence (dont 8 hors corpus) + 16 questions *held-out* ; réponse attendue vérifiée dans le texte |
 | **Démo publique** | coût API borné : quotas par session et par heure, cache, exemples précalculés, « apportez votre clé », mode dégradé |
-| **Stack** | Python 3.11, uv, PyMuPDF, ONNX Runtime, ChromaDB, rank-bm25, Anthropic SDK, Streamlit — sans LangChain |
+| **Stack** | Python 3.11, uv, PyMuPDF, ONNX Runtime, ChromaDB, rank-bm25, Anthropic SDK, Streamlit - sans LangChain |
 
 ## Architecture
 
@@ -47,19 +47,19 @@ flowchart LR
     CC --> UI["Streamlit<br/>réponse et sources"]
 ```
 
-1. **Ingestion** (`src/doc_aero/ingestion/`) — extraction ligne par ligne avec la mise en forme ; les titres
+1. **Ingestion** (`src/doc_aero/ingestion/`) - extraction ligne par ligne avec la mise en forme ; les titres
    d'articles sont repérés par leur style (gras 16 pt), puis l'identifiant est normalisé par regex
    (`CS 25.1309`, `AMC 25.21(g)`, `AMC No. 1 to CS 25.101(c)`, `AMC 25-11`, `Appendix F`…). En-têtes et pieds
    de page retirés par position, tags `[Amdt 25/x]` extraits en métadonnées, articles longs redécoupés par
    paragraphe `(a)`, `(b)`… en gardant le même `article_id`. Contrôle : les 439 articles CS des signets du
    PDF sont tous retrouvés ([rapport d'ingestion](reports/ingestion_report.md)).
-2. **Recherche** (`src/doc_aero/retrieval/`) — trois canaux fusionnés par *Reciprocal Rank Fusion* ;
+2. **Recherche** (`src/doc_aero/retrieval/`) - trois canaux fusionnés par *Reciprocal Rank Fusion* ;
    le lookup exact a la priorité quand la question cite un article.
-3. **Génération** (`src/doc_aero/generation/`) — prompt versionné : uniquement les extraits fournis,
+3. **Génération** (`src/doc_aero/generation/`) - prompt versionné : uniquement les extraits fournis,
    citation `(CS 25.1309(b) [1])` après chaque affirmation, distinction exigence (CS) / moyen de
    conformité (AMC), phrase de refus explicite. Chaque citation est ensuite comparée aux extraits fournis ;
    une citation hors contexte est signalée dans l'interface et journalisée.
-4. **Interface** (`app/streamlit_app.py`) — réponse à gauche avec citations cliquables, extraits à droite,
+4. **Interface** (`app/streamlit_app.py`) - réponse à gauche avec citations cliquables, extraits à droite,
    **mode transparence** qui affiche le rang et le score de chaque canal de recherche.
 
 ## Résultats d'évaluation
@@ -68,7 +68,7 @@ Jeu principal : 32 questions couvertes (majoritairement en français, sur un cor
 corpus. Pour chaque question, un test automatique vérifie que l'article attendu contient bien la réponse
 (`scripts/evaluate.py --check-evidence`). Détail complet : [`reports/eval_results.md`](reports/eval_results.md).
 
-**Recherche — Hit@6** (au moins un article attendu dans les 6 extraits) **et MRR**, `multilingual-e5-small` :
+**Recherche - Hit@6** (au moins un article attendu dans les 6 extraits) **et MRR**, `multilingual-e5-small` :
 
 | Configuration | Jeu principal Hit@6 | MRR | Held-out Hit@6 | MRR |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ corpus. Pour chaque question, un test automatique vérifie que l'article attendu
 
 Le jeu *held-out* (16 questions) a été écrit **après** le gel des réglages : il mesure si les gains
 généralisent. Sur ces jeux, BM25 + glossaire seul fait presque aussi bien que l'hybride : avec e5-small,
-le canal vectoriel apporte surtout des gains de rang (MRR) — voir « Choix du modèle d'embeddings ».
+le canal vectoriel apporte surtout des gains de rang (MRR) - voir « Choix du modèle d'embeddings ».
 
 **Génération** (40 questions, modèle Haiku, prompt v2, recherche avec CS mère, `scripts/evaluate.py --with-llm`) :
 

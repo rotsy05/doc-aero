@@ -6,7 +6,7 @@
   "n_holdout": 16,
   "retrieval": [
     {
-      "model": "—",
+      "model": "-",
       "channels": "BM25 + lookup",
       "summary": {
         "hit@1": 0.34375,
@@ -596,7 +596,7 @@
       ]
     },
     {
-      "model": "—",
+      "model": "-",
       "channels": "BM25 + lookup + glossaire",
       "summary": {
         "hit@1": 0.5625,
@@ -5604,7 +5604,7 @@
   ],
   "holdout": [
     {
-      "model": "—",
+      "model": "-",
       "channels": "BM25 + lookup",
       "summary": {
         "hit@1": 0.25,
@@ -5896,7 +5896,7 @@
       ]
     },
     {
-      "model": "—",
+      "model": "-",
       "channels": "BM25 + lookup + glossaire",
       "summary": {
         "hit@1": 0.5,

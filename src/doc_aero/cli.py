@@ -19,7 +19,7 @@ def print_sources(results: list[RetrievedChunk], width: int = 100) -> None:
             for name in ("lookup", "vector", "bm25", "parent_cs")
             if name in r.channel_ranks
         )
-        print(f"[{r.rank}] {c.article_id}{sub} — {c.title} (p. {c.page_start}-{c.page_end})")
+        print(f"[{r.rank}] {c.article_id}{sub} - {c.title} (p. {c.page_start}-{c.page_end})")
         print(f"    score={r.score:.4f}  {channels}")
         print(textwrap.indent(textwrap.shorten(c.text, width * 3), "    "))
         print()
@@ -49,11 +49,11 @@ def main(argv: list[str] | None = None) -> int:
     )
     print("\n")
     if answer.invalid_citations:
-        print("⚠ Citations absentes des extraits fournis :")
+        print("Attention : citations absentes des extraits fournis :")
         for c in answer.invalid_citations:
             print(f"   - {c.raw}")
     if answer.degraded:
-        print(f"⚠ Mode dégradé : {answer.error}")
+        print(f"Mode dégradé : {answer.error}")
     print("\nSources :")
     print_sources(answer.sources)
     return 0

@@ -1,6 +1,6 @@
-# Rapport d'ingestion — CS-25
+# Rapport d'ingestion - CS-25
 
-Source : `data/raw/cs25_amdt27.pdf` — Easy Access Rules for Large Aeroplanes (CS-25) (Amendment 27)
+Source : `data/raw/cs25_amdt27.pdf` - Easy Access Rules for Large Aeroplanes (CS-25) (Amendment 27)
 
 Généré par `scripts/ingest.py`. À relire à la main pour valider le découpage.
 
@@ -44,9 +44,9 @@ Généré par `scripts/ingest.py`. À relire à la main pour valider le découpa
 
 ### CS 25.1309
 
-_Titre :_ Equipment, systems and installations — _Subpart :_ SUBPART F – EQUIPMENT — _Section :_ GENERAL — _Amendements :_ Amdt 25/5, Amdt 25/6, Amdt 25/19, Amdt 25/20, Amdt 25/24 — _ED Decision :_ 2020/001/R
+_Titre :_ Equipment, systems and installations - _Subpart :_ SUBPART F – EQUIPMENT - _Section :_ GENERAL - _Amendements :_ Amdt 25/5, Amdt 25/6, Amdt 25/19, Amdt 25/20, Amdt 25/24 - _ED Decision :_ 2020/001/R
 
-**`CS25-1309`** — pages 831–832 — ~778 tokens
+**`CS25-1309`** - pages 831–832 - ~778 tokens
 
 ```text
 (See AMC 25.1309)
@@ -72,9 +72,9 @@ The requirements of this paragraph, except as identified below, are applicable, 
 
 ### CS 25.1322
 
-_Titre :_ Flight Crew Alerting — _Subpart :_ SUBPART F – EQUIPMENT — _Section :_ INSTRUMENTS: INSTALLATION — _Amendements :_ Amdt 25/11 — _ED Decision :_ 2011/004/R
+_Titre :_ Flight Crew Alerting - _Subpart :_ SUBPART F – EQUIPMENT - _Section :_ INSTRUMENTS: INSTALLATION - _Amendements :_ Amdt 25/11 - _ED Decision :_ 2011/004/R
 
-**`CS25-1322`** — pages 878–879 — ~681 tokens
+**`CS25-1322`** - pages 878–879 - ~681 tokens
 
 ```text
 (See AMC 25.1322)
@@ -106,11 +106,11 @@ _Titre :_ Flight Crew Alerting — _Subpart :_ SUBPART F – EQUIPMENT — _Sect
 
 ## 10 articles tirés au hasard (graine 25)
 
-### CS 25.1091 — Air intake
+### CS 25.1091 - Air intake
 
-_Subpart :_ SUBPART E – POWERPLANT — _Section :_ AIR INTAKE SYSTEM — _Amendements :_ Amdt 25/18
+_Subpart :_ SUBPART E – POWERPLANT - _Section :_ AIR INTAKE SYSTEM - _Amendements :_ Amdt 25/18
 
-**`CS25-1091`** — pages 734–734 — ~359 tokens
+**`CS25-1091`** - pages 734–734 - ~359 tokens
 
 ```text
 (See AMC 25.1091)
@@ -124,11 +124,11 @@ _Subpart :_ SUBPART E – POWERPLANT — _Section :_ AIR INTAKE SYSTEM — _Amen
 (e) If the engine air intake system contains parts or components that could be damaged by foreign objects entering the air intake, it must be shown by tests or, if appropriate, by analysis that the air intake system design can withstand the foreign object ingestion test conditions of CS-E 790 and CS-E 800 without failure of parts or components that could create a hazard. (See AMC 25.1091(e).)
 ```
 
-### CS 25J1549 — APU instruments
+### CS 25J1549 - APU instruments
 
-_Subpart :_ SUBPART J – AUXILIARY POWER UNIT INSTALLATIONS — _Section :_ MARKINGS AND PLACARDS — _Amendements :_ Amdt 25/1
+_Subpart :_ SUBPART J – AUXILIARY POWER UNIT INSTALLATIONS - _Section :_ MARKINGS AND PLACARDS - _Amendements :_ Amdt 25/1
 
-**`CS25J1549`** — pages 1240–1240 — ~177 tokens
+**`CS25J1549`** - pages 1240–1240 - ~177 tokens
 
 ```text
 For each APU instrument either a placard or colour markings or an acceptable combination must be provided to convey information on the maximum and (where applicable) minimum operating limits. Colour coding must comply with the following:
@@ -138,11 +138,11 @@ For each APU instrument either a placard or colour markings or an acceptable com
 (d) Each APU speed range that is restricted because of excessive vibration stresses must be marked with red arcs or red lines.
 ```
 
-### AMC 25.1043 — Cooling tests
+### AMC 25.1043 - Cooling tests
 
-_Subpart :_ SUBPART E – POWERPLANT — _Section :_ COOLING — _Amendements :_ Amdt 25/15
+_Subpart :_ SUBPART E – POWERPLANT - _Section :_ COOLING - _Amendements :_ Amdt 25/15
 
-**`AMC25-1043`** — pages 732–733 — ~400 tokens
+**`AMC25-1043`** - pages 732–733 - ~400 tokens
 
 ```text
 In accordance with CS 25.1041, applicants must show that the cooling provisions can maintain the temperatures of powerplant components and engine fluids within the temperature limits for which they have been certified, under ground and flight operating conditions, and after normal engine shutdown.
@@ -151,11 +151,11 @@ The assumed temperature lapse rate is 6.6°C per thousand meter (3.6°F per thou
 The maximum ambient temperature selected and demonstrated satisfactorily, taking account of correction factors, shall not be less than the minimum hot day conditions prescribed by CS 25.1043(b) and shall be an aeroplane operating limitation per the requirements of CS 25.1521(d). The applicant should correct the engine temperatures to as high a value as possible in order to minimise the impact of this limitation.
 ```
 
-### AMC 25.745(d) — Nose-wheel steering
+### AMC 25.745(d) - Nose-wheel steering
 
-_Subpart :_ SUBPART D – DESIGN AND CONSTRUCTION — _Section :_ LANDING GEAR — _Amendements :_ Amdt 25/13
+_Subpart :_ SUBPART D – DESIGN AND CONSTRUCTION - _Section :_ LANDING GEAR - _Amendements :_ Amdt 25/13
 
-**`AMC25-745-d`** — pages 445–447 — ~1058 tokens
+**`AMC25-745-d`** - pages 445–447 - ~1058 tokens
 
 ```text
 CS 25.745(d) provides for the two following options:
@@ -186,31 +186,31 @@ Towbarless towing vehicles that are specifically accepted for this type of aerop
 Such a declaration must be made regarding all Towbarless Towing Vehicles to be used for ground manoeuvring of CS-25 certificated aeroplanes.
 ```
 
-### AMC 25.994 — Fuel system components
+### AMC 25.994 - Fuel system components
 
-_Subpart :_ SUBPART E – POWERPLANT — _Section :_ FUEL SYSTEM COMPONENTS — _Amendements :_ —
+_Subpart :_ SUBPART E – POWERPLANT - _Section :_ FUEL SYSTEM COMPONENTS - _Amendements :_ -
 
-**`AMC25-994`** — pages 725–725 — ~51 tokens
+**`AMC25-994`** - pages 725–725 - ~51 tokens
 
 ```text
 FAA Advisory Circular 25.994-1 Design Considerations To Protect Fuel Systems During A Wheels-Up Landing, dated 24/07/86, is accepted by the Agency as providing acceptable means of compliance with CS 25.994.
 ```
 
-### CS 25.693 — Joints
+### CS 25.693 - Joints
 
-_Subpart :_ SUBPART D – DESIGN AND CONSTRUCTION — _Section :_ CONTROL SYSTEMS — _Amendements :_ —
+_Subpart :_ SUBPART D – DESIGN AND CONSTRUCTION - _Section :_ CONTROL SYSTEMS - _Amendements :_ -
 
-**`CS25-693`** — pages 399–399 — ~104 tokens
+**`CS25-693`** - pages 399–399 - ~104 tokens
 
 ```text
 Control system joints (in push-pull systems) that are subject to angular motion, except those in ball and roller bearing systems must have a special factor of safety of not less than 3·33 with respect to the ultimate bearing strength of the softest material used as a bearing. This factor may be reduced to 2·0 for joints in cable control systems. For ball or roller bearings, the approved ratings, may not be exceeded.
 ```
 
-### CS 25.1457 — Cockpit voice recorders
+### CS 25.1457 - Cockpit voice recorders
 
-_Subpart :_ SUBPART F – EQUIPMENT — _Section :_ MISCELLANEOUS EQUIPMENT — _Amendements :_ Amdt 25/23, Amdt 25/26
+_Subpart :_ SUBPART F – EQUIPMENT - _Section :_ MISCELLANEOUS EQUIPMENT - _Amendements :_ Amdt 25/23, Amdt 25/26
 
-**`CS25-1457-part-1`** — sous-partie `part 1` — pages 1085–1087 — ~1394 tokens
+**`CS25-1457-part-1`** - sous-partie `part 1` - pages 1085–1087 - ~1394 tokens
 
 ```text
 (See AMC 25.1457)
@@ -252,7 +252,7 @@ As far as is practicable, all the sounds received by the microphones listed in s
 (viii) An alert is provided to the flight crew when the flight recorder is no longer attached to the aeroplane.
 ```
 
-**`CS25-1457-e-g`** — sous-partie `(e)–(g)` — pages 1087–1087 — ~469 tokens
+**`CS25-1457-e-g`** - sous-partie `(e)–(g)` - pages 1087–1087 - ~469 tokens
 
 ```text
 (e) If the recorder is not deployable, the container of the recording medium must be located and mounted so as to minimise the probability of the container rupturing, the recording medium being destroyed, or the underwater locating device failing as a result of any possible combinations of:
@@ -273,21 +273,21 @@ If the recorder is deployable, the deployed part must be designed and installed 
 (5) Be, if the recorder is deployable, able to float on water and self-oriented so that the transmission of the emergency signal is not impeded.
 ```
 
-### AMC 25.121(a)(1) — Climb: One-engine-inoperative
+### AMC 25.121(a)(1) - Climb: One-engine-inoperative
 
-_Subpart :_ SUBPART B – FLIGHT — _Section :_ PERFORMANCE — _Amendements :_ —
+_Subpart :_ SUBPART B – FLIGHT - _Section :_ PERFORMANCE - _Amendements :_ -
 
-**`AMC25-121-a-1`** — pages 145–145 — ~64 tokens
+**`AMC25-121-a-1`** - pages 145–145 - ~64 tokens
 
 ```text
 A ‘power operating condition’ more critical than that existing at the time when retraction of the landing gear is begun would occur, for example, if water injection were discontinued prior to reaching the point at which the landing gear is fully retracted.
 ```
 
-### CS 25J1195 — Fire extinguisher systems
+### CS 25J1195 - Fire extinguisher systems
 
-_Subpart :_ SUBPART J – AUXILIARY POWER UNIT INSTALLATIONS — _Section :_ APU FIRE PROTECTION — _Amendements :_ Amdt 25/1, Amdt 25/18
+_Subpart :_ SUBPART J – AUXILIARY POWER UNIT INSTALLATIONS - _Section :_ APU FIRE PROTECTION - _Amendements :_ Amdt 25/1, Amdt 25/18
 
-**`CS25J1195`** — pages 1235–1235 — ~122 tokens
+**`CS25J1195`** - pages 1235–1235 - ~122 tokens
 
 ```text
 (See AMC 25J1195)
@@ -296,11 +296,11 @@ _Subpart :_ SUBPART J – AUXILIARY POWER UNIT INSTALLATIONS — _Section :_ APU
 (c) The fire-extinguishing system for an APU compartment must be able to simultaneously protect each zone of the APU compartment for which protection is provided.
 ```
 
-### AMC 25.812 — Emergency lighting
+### AMC 25.812 - Emergency lighting
 
-_Subpart :_ SUBPART D – DESIGN AND CONSTRUCTION — _Section :_ EMERGENCY PROVISIONS — _Amendements :_ Amdt 25/11, Amdt 25/26
+_Subpart :_ SUBPART D – DESIGN AND CONSTRUCTION - _Section :_ EMERGENCY PROVISIONS - _Amendements :_ Amdt 25/11, Amdt 25/26
 
-**`AMC25-812`** — pages 523–523 — ~117 tokens
+**`AMC25-812`** - pages 523–523 - ~117 tokens
 
 ```text
 The relevant parts of FAA Advisory Circular (AC) 25-17A Change 1, Transport Airplane Cabin Interiors Crashworthiness Handbook, dated 24.5.2016 and AC 25.812-2 Floor Proximity Emergency Escape Path Marking Systems Incorporating Photoluminescent Elements, dated 24/7/97 are accepted by the Agency as providing acceptable means of compliance with CS 25.812.

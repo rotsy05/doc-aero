@@ -222,7 +222,7 @@ def write_report(path: Path, payload: dict) -> None:
     lines = [
         "# Résultats d'évaluation",
         "",
-        f"Généré le {payload['date']} par `scripts/evaluate.py` — "
+        f"Généré le {payload['date']} par `scripts/evaluate.py` - "
         f"{payload['n_covered']} questions couvertes, {payload['n_oos']} hors corpus, top-k = {payload['top_k']}.",
         "",
         "> **Comparaison avec `BAAI/bge-m3` reportée** à la demande de l'utilisateur : "
@@ -247,7 +247,7 @@ def write_report(path: Path, payload: dict) -> None:
     if payload.get("holdout"):
         lines += [
             "",
-            f"## Recherche — jeu held-out ({payload['n_holdout']} questions)",
+            f"## Recherche - jeu held-out ({payload['n_holdout']} questions)",
             "",
             "Questions écrites après le gel du glossaire et des réglages : mesure de la "
             "généralisation, aucun réglage n'a été fait sur ces résultats.",
@@ -288,7 +288,7 @@ def write_report(path: Path, payload: dict) -> None:
             "|---|---|---|---|---|",
         ]
         for r in run["rows"]:
-            rank = f"{1 / r['mrr']:.0f}" if r["mrr"] else "—"
+            rank = f"{1 / r['mrr']:.0f}" if r["mrr"] else "-"
             lines.append(
                 f"| {r['id']} | {r['style']} | {int(r['hit@6'])} | {rank} | {', '.join(r['top'][:3])} |"
             )
@@ -325,7 +325,7 @@ def main() -> int:
         for e in errors:
             print("ERREUR", e)
         n = sum(q.covered for q in questions)
-        print(f"{len(questions)} questions ({n} couvertes) — {len(errors)} erreur(s)")
+        print(f"{len(questions)} questions ({n} couvertes) - {len(errors)} erreur(s)")
         return 1 if errors else 0
     if errors:
         print("Jeu de questions invalide, lancer --check-evidence", file=sys.stderr)
@@ -381,7 +381,7 @@ def main() -> int:
                 if not qset:
                     continue
                 summary, rows = run_retrieval(retriever, qset, channels, args.top_k)
-                name = model if uses_model else "—"
+                name = model if uses_model else "-"
                 payload[key].append(
                     {"model": name, "channels": label, "summary": summary, "rows": rows}
                 )

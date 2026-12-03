@@ -3,7 +3,7 @@
  "llm_model": "claude-haiku-5-5",
  "embedding_model": "intfloat/multilingual-e5-small",
  "prompt_version": "v2",
- "corpus_version": "EASA CS-25 Amendment 27 — Easy Access Rules (janvier 2023)",
+ "corpus_version": "EASA CS-25 Amendment 27 - Easy Access Rules (janvier 2023)",
  "examples": [
   {
    "question": "Quels sont les objectifs de probabilité pour une condition de panne catastrophique ?",

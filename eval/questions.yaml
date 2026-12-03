@@ -1,4 +1,4 @@
-# Jeu d'évaluation DocAero — CS-25 Amendment 27
+# Jeu d'évaluation DocAero - CS-25 Amendment 27
 #
 # 40 questions : 32 couvertes par le corpus, 8 hors corpus (refus attendu).
 # - expected_articles : articles qui contiennent la réponse (Recall@k : au moins un dans le top-k)

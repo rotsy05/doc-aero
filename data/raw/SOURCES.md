@@ -17,5 +17,5 @@ téléchargements par un challenge JavaScript : le fichier doit être téléchar
 dans un navigateur, puis placé à l'emplacement ci-dessus (voir
 `scripts/download_corpus.py`).
 
-Droits : © EASA — reproduction autorisée avec mention de la source
+Droits : © EASA - reproduction autorisée avec mention de la source
 (voir la page « Disclaimer » du document).

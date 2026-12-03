@@ -39,7 +39,7 @@ def main() -> int:
         if answer.degraded:
             print(f"ÉCHEC : {question} → {answer.error}", file=sys.stderr)
             return 1
-        flag = " ⚠ citations invalides" if answer.invalid_citations else ""
+        flag = " [citations invalides]" if answer.invalid_citations else ""
         print(f"OK  {question[:70]} (refus={answer.refused}){flag}")
         examples.append({"question": question, "top_k": args.top_k, "answer": answer.model_dump()})
 

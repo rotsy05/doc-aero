@@ -1,4 +1,4 @@
-"""DocAero — interface Streamlit.
+"""DocAero - interface Streamlit.
 
 Lancer : `uv run streamlit run app/streamlit_app.py`
 """
@@ -47,7 +47,7 @@ def _load_streamlit_secrets() -> None:
 _load_streamlit_secrets()
 settings = get_settings()
 
-st.set_page_config(page_title="DocAero — CS-25", page_icon="✈️", layout="wide")
+st.set_page_config(page_title="DocAero - CS-25", page_icon=":material/flight:", layout="wide")
 
 CSS = """
 <style>
@@ -120,12 +120,12 @@ def render_sources(sources: list[RetrievedChunk], question: str, transparency: b
                     parts.append(f"{name} #{r.channel_ranks[name]} ({r.channel_scores[name]:.3f})")
             chan = (
                 f'<div class="chan">RRF = {r.score:.4f} · rang final {r.rank} · '
-                f"{' · '.join(parts) or '—'}</div>"
+                f"{' · '.join(parts) or '-'}</div>"
             )
         st.markdown(
             f"""<div class="src-card" id="src-{i}">
 <div class="src-head">[{i}] <span class="badge badge-{c.doc_type}">{c.doc_type}</span>
-{html.escape(c.article_id)}{sub} — {html.escape(c.title)}</div>
+{html.escape(c.article_id)}{sub} - {html.escape(c.title)}</div>
 <div class="src-meta">p. {c.page_start}–{c.page_end}{amdt}{" · " + context if context else ""}</div>
 {chan}
 <div class="src-text">{highlight(c.text, question)}</div>
@@ -139,14 +139,14 @@ def render_answer(answer: Answer) -> None:
         st.caption("Réponse servie depuis le cache (aucun appel API).")
     if answer.degraded:
         st.warning(
-            f"**Mode dégradé** — {answer.error or 'génération indisponible'}\n\n"
+            f"**Mode dégradé** - {answer.error or 'génération indisponible'}\n\n"
             "Les extraits les plus pertinents sont affichés à droite."
         )
         return
     st.markdown(link_citations(answer.text, len(answer.sources)), unsafe_allow_html=True)
     if answer.invalid_citations:
         st.warning(
-            "⚠️ Citation(s) absente(s) des extraits fournis, à vérifier : "
+            "Citation(s) absente(s) des extraits fournis, à vérifier : "
             + ", ".join(f"`{c.raw}`" for c in answer.invalid_citations)
         )
 
@@ -208,7 +208,7 @@ def handle_question(
 
 def sidebar() -> tuple[list[str] | None, int, str | None, bool]:
     with st.sidebar:
-        st.markdown("### ✈️ DocAero")
+        st.markdown("### DocAero")
         st.caption(f"Corpus : **{settings.corpus_version}**")
         st.divider()
         st.markdown("**Filtres**")
@@ -249,7 +249,7 @@ def assistant_page(
     doc_types: list[str] | None, top_k: int, visitor_key: str | None, transparency: bool
 ) -> None:
     st.markdown(CSS, unsafe_allow_html=True)
-    st.title("DocAero — assistant CS-25")
+    st.title("DocAero - assistant CS-25")
     st.caption(
         "Posez une question (FR ou EN) sur la réglementation EASA CS-25. "
         "Chaque affirmation de la réponse cite l'article source."
@@ -307,14 +307,14 @@ et annexes, découpés **par article**.
 
 **Pipeline**
 
-1. **Recherche hybride** — trois canaux fusionnés par *Reciprocal Rank Fusion* (k = 60) :
+1. **Recherche hybride** - trois canaux fusionnés par *Reciprocal Rank Fusion* (k = 60) :
    - lookup exact si la question cite un article (`CS 25.1309`, `AMC 25-11`…), priorité maximale ;
    - recherche vectorielle multilingue (`{settings.embedding_model}`, ChromaDB) : une question en
      français retrouve un texte en anglais ;
    - BM25 sur les termes exacts (« HIRF », « 10-9 », « VMCG »).
-2. **Génération** — `{settings.llm_model}` reçoit les extraits numérotés et doit citer l'article
+2. **Génération** - `{settings.llm_model}` reçoit les extraits numérotés et doit citer l'article
    après chaque affirmation, en distinguant exigence (CS) et moyen de conformité (AMC).
-3. **Vérification** — chaque citation est comparée aux extraits fournis ; une citation hors
+3. **Vérification** - chaque citation est comparée aux extraits fournis ; une citation hors
    contexte est signalée.
 
 Activez le **mode transparence** dans la barre latérale pour voir les scores de chaque canal.

@@ -81,9 +81,9 @@ def article_text(chunks: list[Chunk], article_id: str) -> str:
         return "_(article introuvable)_"
     out = []
     for c in parts:
-        label = f" — sous-partie `{c.sub_part}`" if c.sub_part else ""
+        label = f" - sous-partie `{c.sub_part}`" if c.sub_part else ""
         out.append(
-            f"**`{c.chunk_id}`**{label} — pages {c.page_start}–{c.page_end} — "
+            f"**`{c.chunk_id}`**{label} - pages {c.page_start}–{c.page_end} - "
             f"~{estimate_tokens(c.text)} tokens\n\n```text\n{c.text}\n```"
         )
     return "\n\n".join(out)
@@ -126,9 +126,9 @@ def build_report(pdf: Path, chunks: list[Chunk], max_tokens: int, seed: int) -> 
     sample = rng.sample(pool, 10)
 
     lines = [
-        "# Rapport d'ingestion — CS-25",
+        "# Rapport d'ingestion - CS-25",
         "",
-        f"Source : `{pdf}` — {pdf_title(pdf)}",
+        f"Source : `{pdf}` - {pdf_title(pdf)}",
         "",
         "Généré par `scripts/ingest.py`. À relire à la main pour valider le découpage.",
         "",
@@ -164,19 +164,19 @@ def build_report(pdf: Path, chunks: list[Chunk], max_tokens: int, seed: int) -> 
         meta = ""
         if c0:
             meta = (
-                f"\n\n_Titre :_ {c0.title} — _Subpart :_ {c0.subpart} — _Section :_ {c0.section}"
-                f" — _Amendements :_ {', '.join(c0.amendments) or '—'}"
-                f" — _ED Decision :_ {c0.ed_decision}"
+                f"\n\n_Titre :_ {c0.title} - _Subpart :_ {c0.subpart} - _Section :_ {c0.section}"
+                f" - _Amendements :_ {', '.join(c0.amendments) or '-'}"
+                f" - _ED Decision :_ {c0.ed_decision}"
             )
         lines += [f"### {a}{meta}", "", article_text(chunks, a), ""]
     lines += [f"## 10 articles tirés au hasard (graine {seed})", ""]
     for a in sample:
         c0 = by_article[a][0]
         lines += [
-            f"### {a} — {c0.title}",
+            f"### {a} - {c0.title}",
             "",
-            f"_Subpart :_ {c0.subpart} — _Section :_ {c0.section} — "
-            f"_Amendements :_ {', '.join(c0.amendments) or '—'}",
+            f"_Subpart :_ {c0.subpart} - _Section :_ {c0.section} - "
+            f"_Amendements :_ {', '.join(c0.amendments) or '-'}",
             "",
             article_text(chunks, a),
             "",

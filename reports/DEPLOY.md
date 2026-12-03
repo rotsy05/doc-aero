@@ -1,4 +1,4 @@
-# Déploiement — étapes manuelles restantes
+# Déploiement - étapes manuelles restantes
 
 Tout ce qui sortait du périmètre autorisé (dépôt distant, push, déploiement, clé API,
 réglages de compte) n'a **pas** été fait. Voici, dans l'ordre, ce qu'il reste à faire.
@@ -7,7 +7,7 @@ réglages de compte) n'a **pas** été fait. Voici, dans l'ordre, ce qu'il reste
 
 - PDF dans `data/raw/cs25_amdt27.pdf` (SHA-256 vérifié par `scripts/download_corpus.py`)
 - chunks : `data/processed/cs25_chunks.jsonl` (versionné)
-- index Chroma e5-small : `data/index/multilingual-e5-small/` (**versionné**, ~4 Mo) — à
+- index Chroma e5-small : `data/index/multilingual-e5-small/` (**versionné**, ~4 Mo) - à
   reconstruire et recommiter si les chunks changent : `uv run python scripts/build_index.py`.
   L'index BM25 n'est pas versionné : il est reconstruit en mémoire au démarrage (< 1 s).
 - `requirements.txt` est exporté de `uv.lock` ; après tout `uv add`, le régénérer :
@@ -53,7 +53,7 @@ un appel API au lieu d'être servie instantanément.
 
 Lancer `uv run streamlit run app/streamlit_app.py`, poser une question d'exemple avec le
 mode transparence activé, puis enregistrer une capture (ou un GIF court) dans
-`docs/screenshot.png` — le README y fait référence.
+`docs/screenshot.png` - le README y fait référence.
 
 ## 5. Dépôt GitHub
 

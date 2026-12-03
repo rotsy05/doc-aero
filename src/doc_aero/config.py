@@ -42,7 +42,7 @@ class Settings(BaseSettings):
     demo_cache_path: Path = PROJECT_ROOT / "data/demo_cache.json"
 
     # --- Corpus ---
-    corpus_version: str = "EASA CS-25 Amendment 27 — Easy Access Rules (janvier 2023)"
+    corpus_version: str = "EASA CS-25 Amendment 27 - Easy Access Rules (janvier 2023)"
 
     # --- Démo publique ---
     demo_max_questions_per_session: int = 10
