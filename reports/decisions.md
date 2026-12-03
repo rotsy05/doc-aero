@@ -200,3 +200,17 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
   (`st.cache_resource`).
 - **Secrets** : lus via `st.secrets` (copiés dans l'environnement au démarrage de l'app) et
   via les variables d'environnement ; `.streamlit/secrets.toml` est ignoré par git.
+
+### D25 — Réflexion du modèle désactivée, longueur bornée dans le prompt (v2)
+- **Constat** (signalé sur la démo en ligne) : 29 réponses sur 48 de l'évaluation, et 5 des 8
+  réponses d'exemple, étaient tronquées. Sur Haiku 5.5, la réflexion (*thinking*) est active
+  par défaut et ses tokens comptent dans `max_tokens` (800) : elle consommait l'essentiel du
+  budget, même à `effort: low`.
+- **Décision** : `thinking: {"type": "disabled"}` (accepté par Haiku 5.5 à effort low/medium/high)
+  — reformuler des extraits fournis n'en a pas besoin — et prompt v2 : « moins de 250 mots ».
+  `max_tokens` reste à 800 : le coût par requête reste borné.
+- **Avant / après** (40 questions) : réponses tronquées 29/48 → 3/40 ; réponses couvertes sans
+  citation 4 → 0 ; réponse citant un article attendu 75 % → 88 % ; précision des citations
+  85 % → 85 % ; faux refus 2/32 → 3/32 (questions où la recherche échoue) ; refus correct hors
+  corpus 100 % → 100 %. Les premiers chiffres avaient été mesurés sur des réponses tronquées.
+- Test unitaire : les paramètres envoyés à l'API désactivent la réflexion et gardent 800 tokens.

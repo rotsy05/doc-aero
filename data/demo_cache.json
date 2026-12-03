@@ -1,8 +1,8 @@
 {
- "built_at": "2026-12-02T20:00:03+00:00",
+ "built_at": "2026-12-02T20:25:11+00:00",
  "llm_model": "claude-haiku-5-5",
  "embedding_model": "intfloat/multilingual-e5-small",
- "prompt_version": "v1",
+ "prompt_version": "v2",
  "corpus_version": "EASA CS-25 Amendment 27 — Easy Access Rules (janvier 2023)",
  "examples": [
   {
@@ -10,7 +10,7 @@
    "top_k": 6,
    "answer": {
     "question": "Quels sont les objectifs de probabilité pour une condition de panne catastrophique ?",
-    "text": "Pour une condition de panne catastrophique, l'objectif est qu'elle soit **extrêmement improbable (extremely improbable)**. Ces éléments sont des recommandations (AMC), non des exigences contraignantes (CS).\n\n- **Qualitatif :** « extrêmement improbable » signifie ne pas être anticipé pendant la vie opérationnelle complète de tous les avions d'un même type (AMC 25.1309 part 5, §7.b(4) [2]).\n- **Quantitatif :** la probabilité moyenne par heure de vol doit être de l'ordre de 1 × 10⁻⁹ ou moins (AMC 25.1309 part\n\n_(réponse tronquée : limite de longueur atteinte)_",
+    "text": "Une condition de panne catastrophique doit être **extrêmement improbable** (extremely improbable) (AMC 25.1309 §8 [1]).\n\nLes moyens de démonstration (AMC 25.1309 §8.c [1]) sont :\n- aucune panne unique ne doit entraîner une condition de panne catastrophique (AMC 25.1309 §8.c(1) [1]) ;\n- chaque condition catastrophique doit être extrêmement improbable (AMC 25.1309 §8.c(2) [1]) ;\n- en présence d'une panne latente unique sur un vol, chaque condition catastrophique résultant de deux pannes, dont l'une au moins est latente pendant plus d'un vol, doit être **remote** (AMC 25.1309 §8.c(3) [1]).\n\nRepères quantitatifs indicatifs (AMC 25.1309 §8.b, Figure 2b [1]) : probabilité moyenne par heure de vol de l'ordre de 10⁻⁹ ou moins pour « extrêmement improbable » (AMC 25.1309 §7.c(1)(iv) [2]). Cette plage est donnée à titre de référence ; le demandeur n'est pas tenu de démontrer ce critère quantitativement pour les conditions mineures seulement (AMC 25.1309 §8.b, note 1 [1]).\n\nRemarque : ces éléments proviennent d'AMC (moyens acceptables de conformité, non contraignants), et non du texte CS 25.1309 lui-même, qui n'figure pas dans les extraits fournis.",
     "sources": [
      {
       "chunk": {
@@ -223,6 +223,20 @@
       ]
      },
      {
+      "raw": "CS 25.1309",
+      "article_id": "CS 25.1309",
+      "valid": false,
+      "source_indices": []
+     },
+     {
+      "raw": "[1]",
+      "article_id": "AMC 25.1309",
+      "valid": true,
+      "source_indices": [
+       1
+      ]
+     },
+     {
       "raw": "[2]",
       "article_id": "AMC 25.1309",
       "valid": true,
@@ -242,7 +256,7 @@
    "top_k": 6,
    "answer": {
     "question": "Quelle couleur doivent avoir les alertes de type Warning, Caution et Advisory ?",
-    "text": "Les alertes visuelles doivent suivre la convention suivante : rouge pour les Warning, ambre ou jaune pour les Caution, et toute couleur sauf le rouge ou le vert pour les Advisory (CS 25.1322(e)(1) [1]).\n\nCette convention est une exigence CS, donc contraignante. Les éléments AMC ci-dessous sont des moyens acceptables de démonstration de conformité, non contraignants :\n\n- **Warning** : rouge (CS 25.1322(e)(1)(i) [1]).\n- **Caution** : ambre ou jaune (CS 25.1322(e)(1)(ii) [1]).\n- **Advisory** : toute couleur sauf rouge ou vert (CS 25.1322(e)(1)(iii) [1]).\n- **Vert exclu pour les Advisory** : le vert indique généralement un état « normal », alors qu'une alerte Advisory signale un état « non normal » (AMC 25.1322, § 11.a, Note [2]).\n- **Caution et Advisory distincts** : une couleur distincte est recommandée pour séparer Caution et Advisory. Sinon, d'autres techniques de codage doivent être utilisées pour que la différence soit détectable (AMC 25.1322, § 11.b [2]).\n- **Cohér\n\n_(réponse tronquée : limite de longueur atteinte)_",
+    "text": "Réponse directe : les alertes visuelles doivent suivre la convention de couleurs suivante : rouge pour les Warning, ambre ou jaune pour les Caution, et toute couleur sauf rouge ou vert pour les Advisory.\n\n- Warning : rouge (CS 25.1322(e)(1)(i) [1] ; AMC 25.1322 [2] §11a(1))\n- Caution : ambre ou jaune (CS 25.1322(e)(1)(ii) [1] ; AMC 25.1322 [2] §11a(2))\n- Advisory : toute couleur sauf rouge ou vert (CS 25.1322(e)(1)(iii) [1] ; AMC 25.1322 [2] §11a(3))\n\nPrécisions :\n- Le vert est exclu pour les Advisory car il indique normalement une condition « normale » (AMC 25.1322 [2] §11a, note).\n- Une couleur distincte devrait être utilisée pour différencier Caution et Advisory ; sinon, d'autres techniques de codage doivent être employées (AMC 25.1322 [2] §11b).\n- Les Master visual alerts doivent suivre la même convention (CS 25.1322(e)(1)) ; pour les alertes autres que Warning ou Caution, une couleur autre que rouge, ambre ou jaune est recommandée (AMC 25.1322 Appendix 1 [3] §1f(2)).\n- Sur les afficheurs monochromes, des techniques de codage visuel (forme, taille, position) doivent être utilisées à la place (CS 25.1322(e)(2) [1] ; AMC 25.1322 [2] §11e).",
     "sources": [
      {
       "chunk": {
@@ -453,19 +467,20 @@
     ],
     "citations": [
      {
-      "raw": "CS 25.1322(e)(1)",
-      "article_id": "CS 25.1322(e)(1)",
+      "raw": "CS 25.1322(e)(1)(i)",
+      "article_id": "CS 25.1322(e)(1)(i)",
       "valid": true,
       "source_indices": [
        1
       ]
      },
      {
-      "raw": "CS 25.1322(e)(1)(i)",
-      "article_id": "CS 25.1322(e)(1)(i)",
+      "raw": "AMC 25.1322",
+      "article_id": "AMC 25.1322",
       "valid": true,
       "source_indices": [
-       1
+       2,
+       3
       ]
      },
      {
@@ -485,12 +500,19 @@
       ]
      },
      {
-      "raw": "AMC 25.1322",
-      "article_id": "AMC 25.1322",
+      "raw": "CS 25.1322(e)(1)",
+      "article_id": "CS 25.1322(e)(1)",
       "valid": true,
       "source_indices": [
-       2,
-       3
+       1
+      ]
+     },
+     {
+      "raw": "CS 25.1322(e)(2)",
+      "article_id": "CS 25.1322(e)(2)",
+      "valid": true,
+      "source_indices": [
+       1
       ]
      },
      {
@@ -508,6 +530,14 @@
       "source_indices": [
        2
       ]
+     },
+     {
+      "raw": "[3]",
+      "article_id": "AMC 25.1322",
+      "valid": true,
+      "source_indices": [
+       3
+      ]
      }
     ],
     "refused": false,
@@ -521,7 +551,7 @@
    "top_k": 6,
    "answer": {
     "question": "En combien de temps l'avion doit-il pouvoir être évacué lors de la démonstration ?",
-    "text": "**Réponse : 90 secondes**, pour un avion ayant une capacité en sièges de plus de 44 passagers (CS 25.803(c) [2]).\n\n- La capacité maximale, y compris l'équipage requis par les règles d'exploitation visées, doit pouvoir être évacuée vers le sol dans ce délai, dans des conditions d'urgence simulées (CS 25.803(c) [2]).\n- La preuve se fait par démonstration réelle selon les critères de l'Appendix J (CS 25.803(c) [2]). Une combinaison d'analyse et d'essais peut être acceptée si l'Agency considère qu'elle fournit des données équivalentes (CS 25.803(c) [2]).\n- Le temps est arrêté lorsque le dernier occupant a évacué l'avion et se trouve au sol (Appendix J, para. (s) [1]).",
+    "text": "Pour un avion ayant une capacité de plus de 44 passagers, l'évacuation doit pouvoir se faire en 90 secondes (CS 25.803(c) [2]).\n\n- Le maximum de sièges, équipage requis inclus, doit pouvoir être évacué vers le sol dans ce délai, dans des conditions d'urgence simulées (CS 25.803(c) [2]).\n- La preuve doit se faire par démonstration réelle selon les critères de l'Appendice J (CS 25.803(c) [2]), sauf si l'Agence admet une combinaison d'analyse et d'essais fournissant des données équivalentes (CS 25.803(c) [2]).\n- Lors de la démonstration, le temps se termine lorsque le dernier occupant a quitté l'avion et se trouve au sol ; un occupant sur une rampe ou un escabeau est considéré au sol dans les conditions prévues (Appendice J, S(s) [1]).",
     "sources": [
      {
       "chunk": {
@@ -710,14 +740,6 @@
       ]
      },
      {
-      "raw": "Appendix J",
-      "article_id": "Appendix J",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
       "raw": "[2]",
       "article_id": "CS 25.803",
       "valid": true,
@@ -745,7 +767,7 @@
    "top_k": 6,
    "answer": {
     "question": "Que dit la CS 25.1309 sur les pannes latentes ?",
-    "text": "**Réponse directe :** CS 25.1309 impose que les pannes latentes significatives soient éliminées dans la mesure du possible, ou que leur latence soit minimisée, et encadre spécifiquement les doubles pannes dont l'une est latente. Les textes d'acceptation (AMC) donnent des méthodes pour y satisfaire.\n\n**Exigences (CS, contraignantes) :**\n\n- **(b)(4)** : toute panne latente significative doit être éliminée dans la mesure du possible ; s'il n'\n\n_(réponse tronquée : limite de longueur atteinte)_",
+    "text": "Les pannes latentes sont traitées au paragraphe CS 25.1309(b)(4) et (b)(5), et dans l'AMC 25.1309.\n\n- Toute panne latente significative doit être éliminée autant que possible ; si ce n'est pas pratique, sa latence doit être réduite au minimum (CS 25.1309(b)(4) [1]).\n- Pour une condition de défaillance catastrophique résultant de deux pannes dont l'une au moins est latente pendant plus d'un vol, il faut démontrer : qu'il est impossible en pratique d'ajouter de la redondance ; que, sachant qu'une panne latente est survenue, la condition est « remote » (CS 25.1309(b)(5)(i)-(ii) [1]) ; et que la somme des probabilités des pannes latentes combinées à chaque panne évidente ne dépasse pas 1/1 000 (CS 25.1309(b)(5)(iii) [1]).\n- L'AMC 25.1309 (non contraignant) indique que, pour ces pannes, les tâches de maintenance périodiques destinées à détecter la panne latente peuvent devenir des CMR (Certification Maintenance Requirements) et doivent figurer dans la Section des limitations de navigabilité (CS 25.1309(e) [1] ; AMC 25.1309 §12.c [4]).\n- L'AMC 25-19 §10 (non contraignant) précise que l'évaluation de sécurité doit traiter toutes les pannes latentes significatives et identifier une CCMR (candidate CMR) pour chacune, sauf justification (AMC 25-19 §10.a et f [5]).",
     "sources": [
      {
       "chunk": {
@@ -959,11 +981,76 @@
     ],
     "citations": [
      {
-      "raw": "CS 25.1309",
+      "raw": "CS 25.1309(b)(4)",
+      "article_id": "CS 25.1309(b)(4)",
+      "valid": true,
+      "source_indices": [
+       1
+      ]
+     },
+     {
+      "raw": "AMC 25.1309",
+      "article_id": "AMC 25.1309",
+      "valid": true,
+      "source_indices": [
+       2,
+       4
+      ]
+     },
+     {
+      "raw": "CS 25.1309(b)(5)(i)",
+      "article_id": "CS 25.1309(b)(5)(i)",
+      "valid": true,
+      "source_indices": [
+       1
+      ]
+     },
+     {
+      "raw": "CS 25.1309(b)(5)(iii)",
+      "article_id": "CS 25.1309(b)(5)(iii)",
+      "valid": true,
+      "source_indices": [
+       1
+      ]
+     },
+     {
+      "raw": "CS 25.1309(e)",
+      "article_id": "CS 25.1309(e)",
+      "valid": true,
+      "source_indices": [
+       1
+      ]
+     },
+     {
+      "raw": "AMC 25-19",
+      "article_id": "AMC 25-19",
+      "valid": true,
+      "source_indices": [
+       5
+      ]
+     },
+     {
+      "raw": "[1]",
       "article_id": "CS 25.1309",
       "valid": true,
       "source_indices": [
        1
+      ]
+     },
+     {
+      "raw": "[4]",
+      "article_id": "AMC 25.1309",
+      "valid": true,
+      "source_indices": [
+       4
+      ]
+     },
+     {
+      "raw": "[5]",
+      "article_id": "AMC 25-19",
+      "valid": true,
+      "source_indices": [
+       5
       ]
      }
     ],
@@ -978,7 +1065,7 @@
    "top_k": 6,
    "answer": {
     "question": "Comment l'avion doit-il être protégé contre les effets de la foudre ?",
-    "text": "**Réponse directe :** L'avion doit être protégé contre les effets catastrophiques de la foudre (CS 25.581(a) [3]). Les moyens de conformité diffèrent selon la nature des composants.\n\n**Exigences (CS, contraignantes) :**\n- **Composants métalliques :** conformité par (1) un bonding correct des composants à la structure de l'avion, ou (2) une conception telle qu'un impact de foudre ne mette pas l'avion en danger (CS 25.581(b) [3]).\n- **Composants non métalliques :** conformité par (1) une conception qui minimise les effets d'un impact, ou (2) des moyens acceptables de dérivation du courant électrique résultant, afin de ne pas mettre l'avion en danger (CS 25.581(c) [3]).\n- **Systèmes électriques et électroniques dont la défaillance empêcherait le vol et l'atterrissage sûrs :** la fonction ne doit pas être affectée de manière négative pendant et après l'exposition\n\n_(réponse tronquée : limite de longueur atteinte)_",
+    "text": "L'avion doit être protégé contre les effets catastrophiques de la foudre (CS 25.581(a) [3]).\n\n- Pour les composants métalliques, la conformité peut être démontrée soit par un bon raccordement (bonding) à la structure de l'avion, soit par une conception telle qu'un impact de foudre ne mette pas l'avion en danger (CS 25.581(b)(1) et (b)(2) [3]).\n- Pour les composants non métalliques, la conformité peut être démontrée soit en concevant les composants pour minimiser l'effet d'un impact, soit en incorporant des moyens acceptables de dériver le courant électrique résultant afin de ne pas mettre l'avion en danger (CS 25.581(c)(1) et (c)(2) [3]).\n- Renvoi : la règle CS 25.581 mentionne également CS 25.899 et AMC 25.581 pour le sujet (CS 25.581(a) [3]).\n\nPour le système de carburant, l'AMC 25.954 (guide, non contraignant) indique que la protection tolérante aux pannes (fault-tolerant) est à privilégier et qu'elle est considérée conforme à CS 25.954(c) si elle est démontrée efficace et fiable (AMC 25.954 [2]). Les points non tolérants aux pannes doivent être minimisés et démontrés comme rendant une ignition catastrophique extrêmement improbable (AMC 25.954 [2]).",
     "sources": [
      {
       "chunk": {
@@ -1031,14 +1118,14 @@
        "page_end": 634,
        "text": "3.4.3 The probability of occurrence of a lightning strike attaching to, or conducting currents through, the fuel system during flammable conditions, at a sufficiently severe level represented by the test levels of EUROCAE ED-84A/SAE ARP5412B, is remote by itself. Remote failure conditions are defined in AMC 25.1309 (Qualitative Probability Terms).\n3.4.4 If shown to be effective and reliable, fault-tolerant lightning protection complies with CS 25.954(c) without further analysing the probability of the failures, taking into account the remote probability of the environmental conditions discussed above. The applicant should show that the fault-tolerant lightning protection features are designed and installed to be effective over their life or the life of the aeroplane or with appropriate inspections and maintenance. Lightning protection features and elements that have shown their reliability in service by adequate documented service history data on previous similar designs may be incorporated into the fault-tolerant design.\n4 ASSESS NON-FAULT-TOLERANT PROTECTION FOR LIGHTNING IGNITION SOURCES\n4.1 Overview\n4.1.1 Fuel system configurations and failure conditions that result in non-fault-tolerant ignition sources should be minimised and precluded where practical. If the design is identified to be non-fault-tolerant, the design should be re-evaluated to determine whether practical measures could be implemented to make it fault tolerant. Wherever practical, fault-tolerant design protection features and elements should be implemented and assessed. ‘Practicality’ is defined as a balance of the available means, economic viability, and proportional benefit to safety. A means to provide fault tolerance that is possible with little economic impact is practical even if an event is not anticipated to occur in the life of an aeroplane without it. If the applicant determines that the fault-tolerant prevention of ignition sources is impractical for a specific design feature or failure, the applicant should review this determination of impracticality for concurrence with EASA.\n4.1.2 For design features and elements that have failures where the fault-tolerant prevention of ignition sources is impractical, the applicant should assess these non-fault-tolerant design features and elements to demonstrate that, taken together, the likelihood of a catastrophic fuel vapour ignition resulting from a lightning strike and flammable fuel tank conditions is extremely improbable. To successfully demonstrate this, it will likely be necessary to show that the probability of occurrence of such a fault is extremely remote and limited to a very small number of design features and elements. To support the results of the assessment, maintenance considerations have to be identified in order to maintain the aeroplane in this state during the life of the aeroplane. Analysis and similarity can be used, but similarity should include the similarity of the design, similarity of the current density at the design feature, and similarity of the production and maintenance conditions. Agreement with the authorities on the use of similarity should be achieved before this approach is used. In many instances, a specific manufacturer’s limited experience may not be representative of the overall transport fleet experience.\n4.1.2.1 See Appendix B, paragraph B.1 of this AMC for examples of design elements or features where providing fault-tolerant prevention of lightning ignition sources should be practical.\n4.1.2.2 See Appendix B, paragraph B.2 of this AMC for examples of design features or failures where providing fault-tolerant prevention of lightning ignition sources could be impractical.\n4.1.2.3 See Appendix B, paragraph B.3 of this AMC for examples of design, manufacturing, and maintenance processes that may be useful in establishing compliance.\n4.1.3 Applicants should identify all the potential non-fault-tolerant design and protection features early in their design process. All practical measures to provide intrinsically safe protection and fault-tolerant prevention of ignition sources should be incorporated, which is more easily accomplished early in the design process.\n4.1.4 Applicants should establish the probabilities of the flammable conditions within the fuel system where non-fault-tolerant features are present.\n4.1.5 Once the probabilities of flammable conditions and the probabilities of critical lightning strikes occurring within the fuel system are defined, an evaluation of the potential for the occurrence of a structural discrepancy within the fuel system can be performed. When the probability of lightning attachment to certain regions of the aeroplane is included in the compliance approach, applicants should use data from similar aeroplane configurations to substantiate any assumed strike attachment rate."
       },
-      "score": 0.02686,
+      "score": 0.02669,
       "rank": 2,
       "channel_scores": {
        "vector": 0.8355,
        "bm25": 6.8997
       },
       "channel_ranks": {
-       "vector": 16,
+       "vector": 17,
        "bm25": 13
       }
      },
@@ -1062,46 +1149,15 @@
        "page_end": 332,
        "text": "(See AMC 25.581)\n(a)The aeroplane must be protected against catastrophic effects from lightning. (See CS 25.899 and AMC 25.581.)\n(b) For metallic components, compliance with sub-paragraph (a) of this paragraph may be shown by –\n(1) Bonding the components properly to the airframe; or\n(2) Designing the components so that a strike will not endanger the aeroplane.\n(c) For non-metallic components, compliance with sub-paragraph (a) of this paragraph may be shown by –\n(1) Designing the components to minimise the effect of a strike; or\n(2) Incorporating acceptable means of diverting the resulting electrical current so as not to endanger the aeroplane."
       },
-      "score": 0.02617,
+      "score": 0.02599,
       "rank": 3,
       "channel_scores": {
        "vector": 0.8363,
        "bm25": 6.3038
       },
       "channel_ranks": {
-       "vector": 14,
+       "vector": 15,
        "bm25": 19
-      }
-     },
-     {
-      "chunk": {
-       "chunk_id": "CS25-1316",
-       "article_id": "CS 25.1316",
-       "doc_type": "CS",
-       "title": "Electrical and electronic system lightning protection",
-       "ref_article": null,
-       "subpart": "SUBPART F – EQUIPMENT",
-       "section": "GENERAL",
-       "sub_part": null,
-       "amendment": "Amdt 25/17",
-       "amendments": [
-        "Amdt 25/17"
-       ],
-       "ed_decision": "2015/019/R",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 875,
-       "page_end": 875,
-       "text": "(See AMC 20-136)\n(a) Each electrical and electronic system that performs a function whose failure would prevent the continued safe flight and landing of the aeroplane must be designed and installed so that:\n(1) the function is not adversely affected during and after the time the aeroplane is exposed to lightning; and\n(2) the system automatically recovers normal operation of that function, in a timely manner, after the aeroplane is exposed to lightning, unless the system’s recovery conflicts with other operational or functional requirements of the system that would prevent continued safe flight and landing of the aeroplane.\n(b) Each electrical and electronic system that performs a function whose failure would reduce the capability of the aeroplane or the ability of the flight crew to respond to an adverse operating condition must be designed and installed so that the function recovers normal operation in a timely manner after the aeroplane is exposed to lightning."
-      },
-      "score": 0.025,
-      "rank": 4,
-      "channel_scores": {
-       "vector": 0.832,
-       "bm25": 6.9235
-      },
-      "channel_ranks": {
-       "vector": 30,
-       "bm25": 12
       }
      },
      {
@@ -1123,7 +1179,7 @@
        "text": "(a) General. Each aeroplane must meet the trim requirements of this paragraph after being trimmed, and without further pressure upon, or movement of, either the primary controls or their corresponding trim controls by the pilot or the automatic pilot.\n(b) Lateral and directional trim. The aeroplane must maintain lateral and directional trim with the most adverse lateral displacement of the centre of gravity within the relevant operating limitations, during normally expected conditions of operation (including operation at any speed from 1·3 VSR1, to VMO/MMO).\n(c) Longitudinal trim. The aeroplane must maintain longitudinal trim during –\n(1) A climb with maximum continuous power at a speed not more than 1·3 VSR1, with the landing gear retracted, and the wing-flaps (i) retracted and (ii) in the take-off position;\n(2) Either a glide with power off at a speed not more than 1·3 VSR1, or an approach within the normal range of approach speeds appropriate to the weight and configuration with power settings corresponding to a 3° glidepath, whichever is the most severe, with the landing gear extended, the wing-flaps retracted and extended, and with the most unfavourable combination of centre of gravity position and weight approved for landing; and\n(3) Level flight at any speed from 1·3 VSR1, to VMO/MMO, with the landing gear and wing-flaps retracted, and from 1·3 VSR1 to VLE with the landing gear extended.\n(d) Longitudinal, directional, and lateral trim. The aeroplane must maintain longitudinal, directional, and lateral trim (and for lateral trim, the angle of bank may not exceed 5°) at 1·3 VSR1, during the climbing flight with –\n(1) The critical engine inoperative;\n(2) The remaining engines at maximum continuous power; and\n(3) The landing gear and wing-flaps retracted.\n(e) Aeroplanes with four or more engines. Each aeroplane with four or more engines must also maintain trim in rectilinear flight with the most unfavourable centre of gravity and at the climb speed, configuration, and power required by CS 25.123(a) for the purpose of establishing the en-route flight path with two engines inoperative."
       },
       "score": 0.01613,
-      "rank": 5,
+      "rank": 4,
       "channel_scores": {
        "vector": 0.8476
       },
@@ -1153,12 +1209,42 @@
        "text": "1. Analysis.\nThe applicant should perform an analysis that:\n(1) substantiates ice protection coverage in relation to chord length and span.\n(2) substantiates the ice protection system power density.\n(3) consider the effect of intercycle ice accretions and potential for propeller efficiency degradation for all flight phases.\n(4) assess the different propeller Ice Protection System failure modes which are not extremely improbable and leading to the:\n(i) highest propeller performance level degradation, and\n(ii) highest propeller vibration levels taking also into account possible ice shedding.\n(5) assess the impact of ice released by the propeller on the vibration levels, the adjacent components (if any) and the aircraft structure, both for normal operation and in the different propeller de-icing system failure modes. Similarity to prior designs with successful service histories in icing may be used to show compliance. A demonstration of similarity requires an evaluation of both system and installation differences. The applicant should show specific similarities in the areas of physical, functional, thermodynamic, pneumatic, and aerodynamic characteristics as well as in environmental exposure. The analysis should show that propeller installation, operation, and effect on the aeroplane’s performance and handling are equivalent to that of the same or similar propeller in the previously approved configuration. Differences should be evaluated for their effect on IPS functionality and on safe flight in icing. If there is uncertainty about the effects of the differences, the applicant should conduct additional tests and/or analysis as necessary and appropriate to resolve the open issues.\nFor showing compliance with the CS-25 certification specifications relative to SLD icing conditions represented by Appendix O, the applicant may use a comparative analysis. AMC 25.1420(f) provides guidance for comparative analysis.\n2. Compliance Tests.\n2.1 Surface temperature measurements should be made and monitored in dry air flight testing. These measurements are useful for correlating analytically predicted dry air temperatures with actual temperatures, and as a general indicator that the system is functioning and that each de-icer is heating. It is suggested that system current, brush block voltage (i.e., between each input brush and the ground brush) and system duty cycles be monitored to ensure that adequate power is applied to the de-icers.\n2.2 System operation should be checked throughout the full rotation speed range. and propeller cyclic pitch range expected during flight in icing. Additionally, if the propeller Ice Protection System is regulated based on different outside parameters such as temperature, then system operation should also be checked against those parameters. All significant vibrations should be investigated.\n2.3 The analysis assessing the effect of intercycle ice accretions and potential for propeller efficiency degradation should be adequately validated by tests.\n2.4 The Ice Protection System failure modes determined in 1.4 above should be adequately validated by tests.\n2.5 The applicant should consider the maximum temperatures a composite propeller blade may be subjected to when de-icers are energized. It may be useful to monitor de-icer bond-side temperatures. When performing this evaluation, the most critical conditions should be investigated (e.g., aeroplane on the ground; propellers not rotating) on a hot day with the system inadvertently energized.\n2.6 Shedding procedures and post failure procedures mentioned in the AFM should be demonstrated by test.\n3. Runback Ice.\nWater not evaporated by thermal ice protection systems and unfrozen water in near-freezing conditions (or in conditions when the freezing fraction is less than one) may run aft and form runback ice. This runback ice can then accumulate additional mass from direct impingement. Computer codes may be unable to estimate the characteristics of the runback water or resultant ice shapes (rivulets or thin layers), but some codes may be able to estimate the mass of the runback ice. Thus runback ice should be determined experimentally, or the mass determined by computer codes with assumptions about runback extent and thickness similar to those used successfully with prior models. The runback ice should be determined both for normal operation and for propeller Ice Protection System failure modes when not operating in the predefined cycles.\nThe applicant should consider potential hazards resulting from the loss of propeller performance, the increased vibration level and the runback ice shedding."
       },
       "score": 0.01587,
-      "rank": 6,
+      "rank": 5,
       "channel_scores": {
        "vector": 0.8467
       },
       "channel_ranks": {
        "vector": 3
+      }
+     },
+     {
+      "chunk": {
+       "chunk_id": "CS25-671",
+       "article_id": "CS 25.671",
+       "doc_type": "CS",
+       "title": "General",
+       "ref_article": null,
+       "subpart": "SUBPART D – DESIGN AND CONSTRUCTION",
+       "section": "CONTROL SYSTEMS",
+       "sub_part": null,
+       "amendment": "Amdt 25/24",
+       "amendments": [
+        "Amdt 25/18",
+        "Amdt 25/24"
+       ],
+       "ed_decision": "2020/001/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 375,
+       "page_end": 376,
+       "text": "(See AMC 25.671)\n(a) Each flight control system must operate with the ease, smoothness, and positiveness appropriate to its function. In addition, the flight control system shall be designed to continue to operate, respond appropriately to commands, and must not hinder aeroplane recovery, when the aeroplane is in any attitude or experiencing any flight dynamics parameter that could occur due to operating or environmental conditions.\n(b) Each element of each flight control system must be designed to minimise the probability of incorrect assembly that could result in the failure or malfunctioning of the system. Distinctive and permanent marking may be used where design means are impractical, taking into consideration the potential consequence of incorrect assembly.\n(c) The aeroplane must be shown by analysis, test, or both, to be capable of continued safe flight and landing after any of the following failures or jams in the flight control system within the normal flight envelope. In addition, it must be shown that the pilot can readily counteract the effects of any probable failure.\n(1) Any single failure, excluding failures of the type defined in CS 25.671(c)(3);\n(2) Any combination of failures not shown to be extremely improbable, excluding failures of the type defined in CS 25.671(c)(3); and\n(3) Any failure or event that results in a jam of a flight control surface or pilot control that is fixed in position due to a physical interference. The jam must be evaluated as follows:\n(i) The jam must be considered at any normally encountered position of the control surface, or pilot controls;\n(ii) The jam must be assumed to occur anywhere within the normal flight envelope and during any flight phase from take-off to landing; and\nIn the presence of a jam considered under this sub-paragraph, any additional failure conditions that could prevent continued safe flight and landing shall have a combined probability of 1/1 000 or less.\n(d) The aeroplane must be designed so that, if all engines fail at any time of the flight:\n(1) it is controllable in flight;\n(2) an approach can be made;\n(3) a flare to a landing, and a flare to a ditching can be achieved; and\n(4) during the ground phase, the aeroplane can be stopped.\n(e) The aeroplane must be designed to indicate to the flight crew whenever the primary control means is near the limit of control authority.\n(f) If the flight control system has multiple modes of operation, appropriate flight crew alerting must be provided whenever the aeroplane enters any mode that significantly changes or degrades the normal handling or operational characteristics of the aeroplane."
+      },
+      "score": 0.01562,
+      "rank": 6,
+      "channel_scores": {
+       "vector": 0.8453
+      },
+      "channel_ranks": {
+       "vector": 4
       }
      }
     ],
@@ -1172,20 +1258,55 @@
       ]
      },
      {
-      "raw": "CS 25.581(b)",
-      "article_id": "CS 25.581(b)",
+      "raw": "CS 25.581(b)(1)",
+      "article_id": "CS 25.581(b)(1)",
       "valid": true,
       "source_indices": [
        3
       ]
      },
      {
-      "raw": "CS 25.581(c)",
-      "article_id": "CS 25.581(c)",
+      "raw": "CS 25.581(c)(1)",
+      "article_id": "CS 25.581(c)(1)",
       "valid": true,
       "source_indices": [
        3
       ]
+     },
+     {
+      "raw": "CS 25.581",
+      "article_id": "CS 25.581",
+      "valid": true,
+      "source_indices": [
+       3
+      ]
+     },
+     {
+      "raw": "CS 25.899",
+      "article_id": "CS 25.899",
+      "valid": false,
+      "source_indices": []
+     },
+     {
+      "raw": "AMC 25.581",
+      "article_id": "AMC 25.581",
+      "valid": false,
+      "source_indices": []
+     },
+     {
+      "raw": "AMC 25.954",
+      "article_id": "AMC 25.954",
+      "valid": true,
+      "source_indices": [
+       1,
+       2
+      ]
+     },
+     {
+      "raw": "CS 25.954(c)",
+      "article_id": "CS 25.954(c)",
+      "valid": false,
+      "source_indices": []
      },
      {
       "raw": "[3]",
@@ -1193,6 +1314,14 @@
       "valid": true,
       "source_indices": [
        3
+      ]
+     },
+     {
+      "raw": "[2]",
+      "article_id": "AMC 25.954",
+      "valid": true,
+      "source_indices": [
+       2
       ]
      }
     ],
@@ -1207,7 +1336,7 @@
    "top_k": 6,
    "answer": {
     "question": "What are the bird strike requirements for the windshield?",
-    "text": "**Direct answer:** The windshield panes directly in front of the pilots must withstand bird impact without penetration, under the conditions of CS 25.631 (CS 25.775(b) [3]).\n\n**Key details:**\n\n- **Binding requirement (CS 25.775(b) [3]):** Windshield panes directly in front of the pilots, and their supporting structures, must withstand the bird impact conditions in CS 25.631 without penetration.\n- **Bird impact conditions (CS 25.631 [1]):**\n  - Impact with a 4 lb bird.\n  - Aeroplane velocity relative to the bird along the flight path equal to VC at sea level or 0.85 VC at 2438 m (8000 ft), whichever is more critical.\n  - The aeroplane must be capable of continued safe flight and landing after impact.\n  - Compliance may be shown by analysis only if based on tests on sufficiently representative structures of similar design.\n- **Fragmentation (CS 25.775(c) [3]):** Unless analysis or tests show that a critical windshield fragmentation condition is of a low order of probability, the aeroplane must have a means to minimise danger to pilots from flying fragments due to bird impact. This\n\n_(réponse tronquée : limite de longueur atteinte)_",
+    "text": "The windshield panes directly in front of the pilots, and their supporting structures, must withstand bird impact without penetration, using the bird impact conditions of CS 25.631 (CS 25.775(b) [3]). The question is in English, so the answer is in English.\n\n- **Bird impact conditions (CS 25.631 [1]):** The aeroplane must be designed to continue safe flight and landing after impact with a 4 lb bird, at a velocity relative to the bird equal to VC at sea level or 0.85 VC at 2438 m (8000 ft), whichever is more critical.\n- **Analysis-only compliance (CS 25.631 [1]):** Analysis alone is acceptable only if based on tests of sufficiently representative structures of similar design.\n- **Fragmentation hazard (CS 25.775(c) [3]):** Unless analysis or tests show the probability of a critical windshield fragmentation condition is low, the aeroplane must have a means to minimise the danger to pilots from flying fragments. This applies to cockpit panes that appear in the front view, are inclined 15° or more to the longitudinal axis, and have a part where fragmentation would be a hazard.\n- **Design guidance (AMC 25.631 [4]):** Essential items such as control system components and electrical equipment should, as far as practicable, not be installed immediately behind areas liable to be struck by birds. This is guidance, not a binding requirement.\n- **Bird and insect visibility (AMC 25.773(b)(4) [2]):** Guidance states that means of compliance for birds and insects should be proposed by the applicant, and that the Agency is not aware of any in-service occurrence of total loss of windshield visibility from bird or insect encounters.",
     "sources": [
      {
       "chunk": {
@@ -1421,6 +1550,22 @@
       ]
      },
      {
+      "raw": "AMC 25.631",
+      "article_id": "AMC 25.631",
+      "valid": true,
+      "source_indices": [
+       4
+      ]
+     },
+     {
+      "raw": "AMC 25.773(b)(4)",
+      "article_id": "AMC 25.773(b)(4)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
+     },
+     {
       "raw": "[3]",
       "article_id": "CS 25.775",
       "valid": true,
@@ -1435,6 +1580,22 @@
       "source_indices": [
        1
       ]
+     },
+     {
+      "raw": "[4]",
+      "article_id": "AMC 25.631",
+      "valid": true,
+      "source_indices": [
+       4
+      ]
+     },
+     {
+      "raw": "[2]",
+      "article_id": "AMC 25.773(b)(4)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
      }
     ],
     "refused": false,
@@ -1448,7 +1609,7 @@
    "top_k": 6,
    "answer": {
     "question": "Quelle altitude cabine maximale la pressurisation doit-elle garantir ?",
-    "text": "La pressurisation doit maintenir une altitude cabine ne dépassant pas **2438 m (8000 ft)** à l'altitude maximale d'exploitation de l'avion en conditions normales (CS 25.841(a) [1]).\n\n- **Exigence (CS, contraignante) :** Si la certification pour une exploitation au-dessus de 7620 m (25 000 ft) est demandée, l'avion doit pouvoir maintenir une altitude cabine ne dépassant pas **4572 m (15 000 ft)** en cas de toute défaillance ou dysfonctionnement raisonnablement probable du système de pressurisation (CS 25.841(a) [1]).\n- **Alarme associée :** Un signal d'alarme doit avertir l'équipage lorsque l'altitude cabine dépasse 3048 m (10 000 ft) (CS 25.841(b)(6) [1]).",
+    "text": "La pressurisation doit garantir une altitude cabine ne dépassant pas 2438 m (8000 ft) à l'altitude maximale de fonctionnement de l'avion en conditions normales d'exploitation (CS 25.841(a) [1]).\n\n- Il s'agit d'une exigence contraignante (« must ») de la CS 25.841(a) [1].\n- Si la certification pour une exploitation au-dessus de 7620 m (25 000 ft) est demandée, l'avion doit pouvoir maintenir une altitude cabine ne dépassant pas 4572 m (15 000 ft) en cas de défaillance ou de dysfonctionnement raisonnablement probable du système de pressurisation (CS 25.841(a) [1]).\n- L'AMC 25.1309 ou d'autres moyens acceptables de conformité ne sont pas présents dans les extraits fournis, donc aucune indication de moyen acceptable n'est donnée pour ce point.",
     "sources": [
      {
       "chunk": {
@@ -1644,12 +1805,10 @@
       ]
      },
      {
-      "raw": "CS 25.841(b)(6)",
-      "article_id": "CS 25.841(b)(6)",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
+      "raw": "AMC 25.1309",
+      "article_id": "AMC 25.1309",
+      "valid": false,
+      "source_indices": []
      },
      {
       "raw": "[1]",
@@ -1671,7 +1830,7 @@
    "top_k": 6,
    "answer": {
     "question": "Quelle est la procédure de dégivrage au sol d'un A320 ?",
-    "text": "Je ne trouve pas cette information dans la documentation indexée. Les extraits ne couvrent ni le dégivrage au sol ni le A320 ; ils traitent du dégivrage des hélices (CS 25.929 [2]; AMC 25.929(a) [1]) et des phases de décollage en givrage (AMC 25.21(g) Appendix 1 [4]).",
+    "text": "Je ne trouve pas cette information dans la documentation indexée. Les extraits concernent le dégivrage des hélices en vol (CS 25.929, AMC 25.929(a)) et d'autres sujets, mais aucune procédure de dégivrage au sol d'un A320 n'y figure.",
     "sources": [
      {
       "chunk": {
@@ -1875,39 +2034,6 @@
       "valid": true,
       "source_indices": [
        1
-      ]
-     },
-     {
-      "raw": "AMC 25.21(g)",
-      "article_id": "AMC 25.21(g)",
-      "valid": true,
-      "source_indices": [
-       4,
-       6
-      ]
-     },
-     {
-      "raw": "[2]",
-      "article_id": "CS 25.929",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
-      "raw": "[1]",
-      "article_id": "AMC 25.929(a)",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
-      "raw": "[4]",
-      "article_id": "AMC 25.21(g)",
-      "valid": true,
-      "source_indices": [
-       4
       ]
      }
     ],

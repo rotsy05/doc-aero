@@ -38,6 +38,11 @@ class AnthropicClient:
     Modèle Haiku : rapide et peu coûteux, suffisant car la réponse s'appuie sur des
     extraits fournis. Pas de `temperature` : les modèles récents de l'API la refusent
     (400) ; la variabilité est réduite par l'effort `low` et un prompt strict.
+
+    Réflexion (thinking) désactivée : sur Haiku 5.5 elle est active par défaut et ses
+    tokens comptent dans `max_tokens`. Avec 800 tokens, elle consommait l'essentiel du
+    budget et tronquait plus de la moitié des réponses. Reformuler des extraits fournis
+    n'en a pas besoin.
     """
 
     api_key: str
@@ -56,6 +61,17 @@ class AnthropicClient:
             api_key=self.api_key, base_url=self.base_url, timeout=self.timeout, max_retries=1
         )
 
+    def request_params(self, system: str, user: str) -> dict:
+        """Paramètres envoyés à l'API (isolés pour être testés sans appel réseau)."""
+        return {
+            "model": self.model,
+            "max_tokens": self.max_tokens,
+            "system": system,
+            "thinking": {"type": "disabled"},
+            "output_config": {"effort": self.effort},
+            "messages": [{"role": "user", "content": user}],
+        }
+
     def generate(
         self, system: str, user: str, on_token: Callable[[str], None] | None = None
     ) -> Completion:
@@ -63,11 +79,7 @@ class AnthropicClient:
 
         try:
             with self._client.messages.stream(  # type: ignore[attr-defined]
-                model=self.model,
-                max_tokens=self.max_tokens,
-                system=system,
-                output_config={"effort": self.effort},
-                messages=[{"role": "user", "content": user}],
+                **self.request_params(system, user)
             ) as stream:
                 for text in stream.text_stream:
                     if on_token:

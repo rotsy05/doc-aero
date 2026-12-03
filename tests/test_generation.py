@@ -140,3 +140,15 @@ def test_question_is_truncated(pipeline: Pipeline) -> None:
 def test_top_k_is_bounded(pipeline: Pipeline) -> None:
     assert pipeline.clamp_top_k(50) == pipeline.settings.max_top_k
     assert pipeline.clamp_top_k(0) == pipeline.settings.top_k
+
+
+def test_anthropic_request_disables_thinking_and_bounds_cost() -> None:
+    """La réflexion compte dans max_tokens : active, elle tronquait les réponses."""
+    from doc_aero.generation.llm_client import AnthropicClient
+
+    client = AnthropicClient(api_key="sk-ant-test", model="m", max_tokens=800)
+    params = client.request_params("sys", "question")
+    assert params["thinking"] == {"type": "disabled"}
+    assert params["max_tokens"] == 800
+    assert "temperature" not in params
+    assert params["output_config"] == {"effort": "low"}

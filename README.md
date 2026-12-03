@@ -81,18 +81,21 @@ Le jeu *held-out* (16 questions) a été écrit **après** le gel des réglages 
 généralisent. Sur ces jeux, BM25 + glossaire seul fait presque aussi bien que l'hybride : avec e5-small,
 le canal vectoriel apporte surtout des gains de rang (MRR) — voir « Choix du modèle d'embeddings ».
 
-**Génération** (40 questions, modèle Haiku, `scripts/evaluate.py --with-llm`) :
+**Génération** (40 questions, modèle Haiku, prompt v2, `scripts/evaluate.py --with-llm`) :
 
 | Mesure | Résultat |
 |---|---|
 | Citations valides (article cité présent dans les extraits fournis) | 85 % |
-| Réponse qui cite un article attendu (questions couvertes) | 75 % |
+| Réponse qui cite un article attendu (questions couvertes) | 88 % |
 | Refus correct sur les questions hors corpus | 100 % (8/8) |
-| Faux refus sur les questions couvertes | 6 % (2/32) |
-| Réponses couvertes sans aucune citation | 4 |
+| Faux refus sur les questions couvertes | 9 % (3/32) |
+| Réponses couvertes sans aucune citation | 0 |
+| Réponses tronquées par la limite de 800 tokens | 8 % (3/40) |
 
-Les citations invalides sont signalées dans l'interface et journalisées (`logs/queries.jsonl`) : le
-pipeline ne les masque pas, il les rend visibles.
+Les 3 faux refus correspondent aux questions où la recherche ne trouve pas l'article attendu :
+le modèle refuse au lieu d'inventer, comme prévu. La plupart des citations invalides sont des
+articles CS **mentionnés dans le texte d'un AMC** fourni, sans que la CS elle-même figure dans
+les extraits : elles sont signalées dans l'interface et journalisées (`logs/queries.jsonl`).
 
 ## Choix techniques et alternatives écartées
 
