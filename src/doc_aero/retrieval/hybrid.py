@@ -47,12 +47,63 @@ class HybridRetriever:
     bm25_coverage_weight: bool = False
     query_expansion: bool = True  # glossaire FR → EN pour BM25
     max_per_article: int | None = 2  # plafond de chunks par article (hors lookup)
+    # Un AMC retenu entraîne sa CS « mère » (exigence) si elle manque au top-k.
+    parent_cs: bool = True
+    max_parents: int = 2
+    parent_max_rank: int = 3  # seuls les AMC du top-3 font entrer leur CS mère
     by_id: dict[str, Chunk] = field(init=False)
     lookup: ArticleLookup = field(init=False)
+    by_article: dict[str, list[str]] = field(init=False)
 
     def __post_init__(self) -> None:
         self.by_id = {c.chunk_id: c for c in self.chunks}
         self.lookup = ArticleLookup(self.chunks)
+        self.by_article = {}
+        for c in self.chunks:
+            self.by_article.setdefault(c.article_id, []).append(c.chunk_id)
+
+    def _add_parents(
+        self,
+        selected: list[str],
+        fused: dict[str, float],
+        top_k: int,
+        doc_types: Sequence[str] | None,
+    ) -> tuple[list[str], set[str]]:
+        """Place la CS mère de chaque AMC/GM bien classé juste après lui.
+
+        Un AMC est un moyen de conformité à une exigence (sa CS mère, `ref_article`).
+        Sans la CS dans les extraits, le modèle la cite d'après le texte de l'AMC et la
+        citation est signalée comme hors contexte. Seuls les AMC classés dans les
+        `parent_max_rank` premiers déclenchent l'ajout (un AMC hors sujet n'a pas à faire
+        entrer sa CS). Si la CS est déjà plus bas dans la liste, elle remonte ; sinon on
+        insère son meilleur chunk (plus haut score, sinon le premier). On coupe ensuite
+        à `top_k`. Les CS étant courtes, le surcoût est faible.
+        """
+        if doc_types and "CS" not in doc_types:
+            return selected, set()
+        out = list(selected)
+        added: set[str] = set()
+        for amc_id in selected[: self.parent_max_rank]:
+            if len(added) >= self.max_parents:
+                break
+            chunk = self.by_id[amc_id]
+            parent = chunk.ref_article
+            if chunk.doc_type not in ("AMC", "GM") or not parent or parent not in self.by_article:
+                continue
+            pos = out.index(amc_id)
+            already = [c for c in out if self.by_id[c].article_id == parent]
+            if already and out.index(already[0]) < pos:
+                continue  # la CS précède déjà son AMC
+            if already:
+                best = already[0]
+                out.remove(best)
+            else:
+                candidates = self.by_article[parent]
+                best = max(candidates, key=lambda c: (fused.get(c, 0.0), -candidates.index(c)))
+            out.insert(out.index(amc_id) + 1, best)
+            added.add(best)
+        out = out[:top_k]
+        return out, added & set(out)
 
     def retrieve(
         self,
@@ -121,16 +172,25 @@ class HybridRetriever:
             from_lookup = [c for c in ordered if c in lookup_ids][:max_lookup]
             others = [c for c in ordered if c not in lookup_ids]
             ordered = from_lookup + others
+        selected = ordered[:top_k]
+        parents: set[str] = set()
+        if self.parent_cs:
+            selected, parents = self._add_parents(selected, fused, top_k, doc_types)
         results: list[RetrievedChunk] = []
-        for rank, cid in enumerate(ordered[:top_k], start=1):
+        for rank, cid in enumerate(selected, start=1):
             bonus = LOOKUP_BONUS if cid in lookup_ids else 0.0
+            scores = dict(channel_scores.get(cid, {}))
+            ranks = dict(channel_ranks.get(cid, {}))
+            if cid in parents:  # visible en mode transparence
+                scores["parent_cs"] = 1.0
+                ranks["parent_cs"] = rank
             results.append(
                 RetrievedChunk(
                     chunk=self.by_id[cid],
-                    score=round(fused[cid] + bonus, 5),
+                    score=round(fused.get(cid, 0.0) + bonus, 5),
                     rank=rank,
-                    channel_scores=channel_scores.get(cid, {}),
-                    channel_ranks=channel_ranks.get(cid, {}),
+                    channel_scores=scores,
+                    channel_ranks=ranks,
                 )
             )
         return results

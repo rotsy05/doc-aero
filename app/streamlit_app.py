@@ -115,7 +115,7 @@ def render_sources(sources: list[RetrievedChunk], question: str, transparency: b
         chan = ""
         if transparency:
             parts = []
-            for name in ("lookup", "vector", "bm25"):
+            for name in ("lookup", "vector", "bm25", "parent_cs"):
                 if name in r.channel_ranks:
                     parts.append(f"{name} #{r.channel_ranks[name]} ({r.channel_scores[name]:.3f})")
             chan = (

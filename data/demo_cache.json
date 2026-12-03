@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-02T20:25:11+00:00",
+ "built_at": "2026-12-03T10:16:57+00:00",
  "llm_model": "claude-haiku-5-5",
  "embedding_model": "intfloat/multilingual-e5-small",
  "prompt_version": "v2",
@@ -10,7 +10,7 @@
    "top_k": 6,
    "answer": {
     "question": "Quels sont les objectifs de probabilité pour une condition de panne catastrophique ?",
-    "text": "Une condition de panne catastrophique doit être **extrêmement improbable** (extremely improbable) (AMC 25.1309 §8 [1]).\n\nLes moyens de démonstration (AMC 25.1309 §8.c [1]) sont :\n- aucune panne unique ne doit entraîner une condition de panne catastrophique (AMC 25.1309 §8.c(1) [1]) ;\n- chaque condition catastrophique doit être extrêmement improbable (AMC 25.1309 §8.c(2) [1]) ;\n- en présence d'une panne latente unique sur un vol, chaque condition catastrophique résultant de deux pannes, dont l'une au moins est latente pendant plus d'un vol, doit être **remote** (AMC 25.1309 §8.c(3) [1]).\n\nRepères quantitatifs indicatifs (AMC 25.1309 §8.b, Figure 2b [1]) : probabilité moyenne par heure de vol de l'ordre de 10⁻⁹ ou moins pour « extrêmement improbable » (AMC 25.1309 §7.c(1)(iv) [2]). Cette plage est donnée à titre de référence ; le demandeur n'est pas tenu de démontrer ce critère quantitativement pour les conditions mineures seulement (AMC 25.1309 §8.b, note 1 [1]).\n\nRemarque : ces éléments proviennent d'AMC (moyens acceptables de conformité, non contraignants), et non du texte CS 25.1309 lui-même, qui n'figure pas dans les extraits fournis.",
+    "text": "Une condition de panne catastrophique doit être **extrêmement improbable (extremely improbable)**, et les exigences associées sont les suivantes :\n\n- Probabilité moyenne par heure de vol de l'ordre de 10⁻⁹ ou moins (AMC 25.1309 §8 b [1] ; AMC 25.1309 part 5 §7 c(1)(iv) [3])\n- Aucune panne unique ne doit provoquer une condition catastrophique (CS 25.1309(b)(1)(ii) [2] ; AMC 25.1309 §8 c(1) [1])\n- Une condition catastrophique résultant de deux pannes, dont l'une est latente sur plus d'un vol, doit être **remote** (CS 25.1309(b)(5)(ii) [2] ; AMC 25.1309 §8 c(3) [1])\n- Pour une condition catastrophique résultant de deux pannes dont l'une est latente, la somme des probabilités des pannes latentes combinées à chaque panne évidente ne doit pas dépasser 1/1 000 (CS 25.1309(b)(5)(iii) [2])\n\nLes exigences ci-dessus sont des exigences CS (contraignantes). La valeur numérique 10⁻⁹ est donnée comme référence dans l'AMC (AMC 25.1309 §8 b, note 1 [1]).",
     "sources": [
      {
       "chunk": {
@@ -53,6 +53,41 @@
      },
      {
       "chunk": {
+       "chunk_id": "CS25-1309",
+       "article_id": "CS 25.1309",
+       "doc_type": "CS",
+       "title": "Equipment, systems and installations",
+       "ref_article": null,
+       "subpart": "SUBPART F – EQUIPMENT",
+       "section": "GENERAL",
+       "sub_part": null,
+       "amendment": "Amdt 25/24",
+       "amendments": [
+        "Amdt 25/5",
+        "Amdt 25/6",
+        "Amdt 25/19",
+        "Amdt 25/20",
+        "Amdt 25/24"
+       ],
+       "ed_decision": "2020/001/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 831,
+       "page_end": 832,
+       "text": "(See AMC 25.1309)\nThe requirements of this paragraph, except as identified below, are applicable, in addition to specific design requirements of CS-25, to any equipment or system as installed in the aeroplane. Although this paragraph does not apply to the performance and flight characteristic requirements of Subpart B and the structural requirements of Subparts C and D, it does apply to any system on which compliance with any of those requirements is dependent. Jams of flight control surfaces or pilot controls covered by CS 25.671(c)(3) are excepted from the requirements of CS 25.1309(b)(1)(ii). Certain single failures covered by CS 25.735(b) are excepted from the requirements of CS 25.1309(b). The failure conditions covered by CS 25.810 and CS 25.812 are excepted from the requirements of CS 25.1309(b). The requirements of CS 25.1309(b) apply to powerplant installations as specified in CS 25.901(c).\n(a) The aeroplane equipment and systems must be designed and installed so that:\n(1) Those required for type certification or by operating rules, or whose improper functioning would reduce safety, perform as intended under the aeroplane operating and environmental conditions.\n(2) Other equipment and systems are not a source of danger in themselves and do not adversely affect the proper functioning of those covered by sub-paragraph (a)(1) of this paragraph.\n(b) The aeroplane systems and associated components, considered separately and in relation to other systems, must be designed so that -\n(1) Any catastrophic failure condition\n(i) is extremely improbable; and\n(ii) does not result from a single failure; and\n(2) Any hazardous failure condition is extremely remote; and\n(3) Any major failure condition is remote; and\n(4) Any significant latent failure is eliminated as far as practical, or, if not practical to eliminate, the latency of the significant latent failure is minimised; and\n(5) For each catastrophic failure condition that results from two failures, either one of which is latent for more than one flight, it must be shown that:\n(i) it is impractical to provide additional redundancy; and\n(ii) given that a single latent failure has occurred on a given flight, the failure condition is remote; and\n(iii) the sum of the probabilities of the latent failures which are combined with each evident failure does not exceed 1/1 000.\n(c) Information concerning unsafe system operating conditions must be provided to the flight crew to enable them to take appropriate corrective action in a timely manner. Installed systems and equipment for use by the flight crew, including flight deck controls and information, must be designed to minimise flight crew errors which could create additional hazards.\n(d) Electrical wiring interconnection systems must be assessed in accordance with the requirements of CS 25.1709.\n(e) Certification Maintenance Requirements must be established to prevent the development of the failure conditions described in CS 25.1309(b), and must be included in the Airworthiness Limitations Section of the Instructions for Continued Airworthiness required by CS 25.1529."
+      },
+      "score": 0.01136,
+      "rank": 2,
+      "channel_scores": {
+       "bm25": 8.7602,
+       "parent_cs": 1.0
+      },
+      "channel_ranks": {
+       "bm25": 28,
+       "parent_cs": 2
+      }
+     },
+     {
+      "chunk": {
        "chunk_id": "AMC25-1309-part-5",
        "article_id": "AMC 25.1309",
        "doc_type": "AMC",
@@ -80,7 +115,7 @@
        "text": "(2) Considering the above developments, as well as revisions made to the CS 25.1309, this AMC was revised to include new approaches, both qualitative and quantitative, which may be used to assist in determining safety requirements and establishing compliance with these requirements, and to reflect revisions in the rule, considering the whole aeroplane and its systems. It also provides guidance for determining when, or if, particular analyses or development assurance actions should be conducted in the frame of the development and safety assessment processes. Numerical values are assigned to the probabilistic terms included in the requirements for use in those cases where the impact of system failures is examined by quantitative methods of analysis. The analytical tools used in determining numerical values are intended to supplement, but not replace, qualitative methods based on engineering and operational judgement.\n7. FAILURE CONDITION CLASSIFICATIONS AND PROBABILITY TERMS\na. Classifications.\nFailure conditions may be classified according to the severity of their effects as follows:\n(1) No Safety Effect: Failure conditions that would have no effect on safety; for example, failure conditions that would not affect the operational capability of the aeroplane or increase crew workload.\n(2) Minor: Failure conditions which would not significantly reduce aeroplane safety, and which involve crew actions that are well within their capabilities. Minor failure conditions may include, for example, a slight reduction in safety margins or functional capabilities, a slight increase in crew workload, such as routine flight plan changes, or some physical discomfort to passengers or cabin crew.\n(3) Major: Failure conditions which would reduce the capability of the aeroplane or the ability of the crew to cope with adverse operating conditions to the extent that there would be, for example, a significant reduction in safety margins or functional capabilities, a significant increase in crew workload or in conditions impairing crew efficiency, or discomfort to the flight crew, or physical distress to passengers or cabin crew, possibly including injuries.\n(4) Hazardous: Failure conditions, which would reduce the capability of the aeroplane or the ability of the crew to cope with adverse operating, conditions to the extent that there would be:\n(i) A large reduction in safety margins or functional capabilities;\n(ii) Physical distress or excessive workload such that the flight crew cannot be relied upon to perform their tasks accurately or completely; or\n(iii) Serious or fatal injury to a relatively small number of the occupants other than the flight crew.\n(5) Catastrophic: Failure conditions, which would result in multiple fatalities, usually with the loss of the aeroplane.\n(Note: A failure condition which would prevent continued safe flight and landing should be classified catastrophic unless otherwise defined in other specific AMCs. For flight control systems, continued safe flight and landing is defined in AMC 25.671, paragraphs 4 and 7.)\nb. Qualitative Probability Terms.\nWhen using qualitative analyses to determine compliance with CS 25.1309(b), the following descriptions of the probability terms used in CS 25.1309 and this AMC have become commonly accepted as aids to engineering judgement:\n(1) Probable failure conditions are those anticipated to occur one or more times during the entire operational life of each aeroplane.\n(2) Remote failure conditions are those unlikely to occur to each aeroplane during its total life, but which may occur several times when considering the total operational life of a number of aeroplanes of the type.\n(3) Extremely remote failure conditions are those not anticipated to occur to each aeroplane during its total life but which may occur a few times when considering the total operational life of all aeroplanes of the type.\n(4) Extremely improbable failure conditions are those so unlikely that they are not anticipated to occur during the entire operational life of all aeroplanes of one type.\nc. Quantitative Probability Terms.\nWhen using quantitative analyses to help determine compliance with CS 25.1309(b), the following descriptions of the probability terms used in this requirement and this AMC have become commonly accepted as aids to engineering judgement. They are expressed in terms of acceptable ranges for the average probability per flight hour.\n(1) Probability Ranges.\n(i) Probable failure conditions are those having average probability per flight hour greater than of the order of 1 × 10-5.\n(ii) Remote failure conditions are those having an average probability per flight hour of the order of 1 × 10-5 or less, but greater than of the order of 1 × 10-\n7.\n(iii) Extremely remote failure conditions are those having an average probability per flight hour of the order of 1 × 10-7 or less, but greater than of the order of 1 × 10-9.\n(iv) Extremely improbable failure conditions are those having an average probability per flight hour of the order of 1 × 10-9 or less."
       },
       "score": 0.03105,
-      "rank": 2,
+      "rank": 3,
       "channel_scores": {
        "vector": 0.8351,
        "bm25": 11.2001
@@ -112,7 +147,7 @@
        "text": "(i) Control surfaces and pilot controls fixed in one position due to a physical interference are addressed under CS 25.671(c)(3). Causes may include corroded bearings, interference with a foreign or loose object, control system icing, seizure of an actuator, or disconnection that results in a jam by creating interference. Normally encountered positions are defined in paragraph 7.b of this AMC.\n(ii) All other failures or events that result in either a control surface, a pilot control, or a component being fixed in one position are addressed under CS 25.671(c)(1) and 25.671(c)(2) as appropriate. Depending on the system architecture and the location of the failure or the event, some failures or events that cause a jam may not always result in a fixed surface or pilot control; for example, a jammed valve could result in a surface runaway.\no. Landing is the time period from the time when the aeroplane is at 15 m (50 ft) AAL prior to landing, up to the complete stop of the aeroplane on the runway.\np. Probability versus Failure Rate. Failure rate is typically expressed in terms of average probability of occurrence per flight hour. In cases where the failure condition is associated with a certain flight condition that occurs only once per flight, the failure rate is typically expressed as average probability of occurrence per flight (or per take-off, or per landing). Failure rates are usually the ‘root’ numbers used in a fault tree analysis prior to factoring in latency periods, exposure time, or at-risk time. Probability is non-dimensional and expresses the likelihood of encountering or being in a failed state. Probability is obtained by multiplying a failure rate by the appropriate exposure time.\nq. Take-off is the time period from the brake release up to the time when the aeroplane reaches\n10 m (35 ft) AAL.\n5. EVALUATION OF FLIGHT CONTROL SYSTEM OPERATION — CS 25.671(a)\na. General.\nFlight control systems should be designed such that when a movement to one position has been selected, a different position can be selected without waiting for the completion of the initially selected movement, and the system should arrive at the finally selected position without further attention. The movements that follow and the time taken by the system to allow the required sequence of selection should not adversely affect the controllability of the aeroplane.\nb. Abnormal Attitude.\nCompliance should be demonstrated by evaluation of the closed-loop flight control system. This evaluation is intended to ensure that there are no features or unique characteristics (including numerical singularities) which would restrict the pilot’s ability to recover from any attitude.\nOpen-loop flight control systems should also be evaluated, if applicable.\nFor aeroplanes that are equipped with a flight control envelope protection, the attitudes of the aeroplane to be considered should include cases outside the protected envelope.\nc. Parameters to be considered\nThe following relevant flight dynamic parameters should be considered by the applicant (non-exhaustive list):\n— Pitch, Roll or Yaw rate\n— Vertical load factor\n— Airspeed\n— Angle of attack\nd. Operating and Environmental Conditions\nThe parameters in paragraph 5.c. above should be considered within the limit flight envelope, which is the flight envelope that is associated with the aeroplane design limits or the flight control system protection limits.\n6. EVALUATION OF FLIGHT CONTROL SYSTEM ASSEMBLY — CS 25.671(b)\nThe intent of CS 25.671(b) is to minimise the risk by design that the elements of the flight control system are incorrectly assembled, such that this leads to significant safety effects. The intent is not to address configuration control (refer to CS 25.1301(a)(2)).\nThe applicant should take adequate precautions during the design process and provide adequate procedures in the instructions for continued airworthiness to minimise the risk of incorrect assembly (i.e. installation, connection, or adjustment) of elements of the flight control system during production and maintenance. The following steps should be used:\n(1) assess the potential effects of potential incorrect assemblies of flight control systems elements and determine a classification of the severity of the associated failure conditions;\n(2) when a failure condition is classified as catastrophic, hazardous, or major, EASA normally only accepts physical prevention means in the design of the elements to prevent an incorrect assembly. If, exceptionally, the applicant considers that providing such design prevention means is impractical, this should be presented to EASA. If agreed by EASA, the applicant may then use a distinctive and permanent marking of the involved elements.\n(3) failure conditions that are classified either as minor or with no safety effect are not considered to have a significant safety effect.\nExamples of significant safety effects:\n(1) an out-of-phase action;\n(2) reversal in the sense of the control;\n(3) interconnection of the controls between two systems where this is not intended;\n(4) loss of function."
       },
       "score": 0.02748,
-      "rank": 3,
+      "rank": 4,
       "channel_scores": {
        "vector": 0.8206,
        "bm25": 9.7388
@@ -120,6 +155,36 @@
       "channel_ranks": {
        "vector": 9,
        "bm25": 17
+      }
+     },
+     {
+      "chunk": {
+       "chunk_id": "CS25-671",
+       "article_id": "CS 25.671",
+       "doc_type": "CS",
+       "title": "General",
+       "ref_article": null,
+       "subpart": "SUBPART D – DESIGN AND CONSTRUCTION",
+       "section": "CONTROL SYSTEMS",
+       "sub_part": null,
+       "amendment": "Amdt 25/24",
+       "amendments": [
+        "Amdt 25/18",
+        "Amdt 25/24"
+       ],
+       "ed_decision": "2020/001/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 375,
+       "page_end": 376,
+       "text": "(See AMC 25.671)\n(a) Each flight control system must operate with the ease, smoothness, and positiveness appropriate to its function. In addition, the flight control system shall be designed to continue to operate, respond appropriately to commands, and must not hinder aeroplane recovery, when the aeroplane is in any attitude or experiencing any flight dynamics parameter that could occur due to operating or environmental conditions.\n(b) Each element of each flight control system must be designed to minimise the probability of incorrect assembly that could result in the failure or malfunctioning of the system. Distinctive and permanent marking may be used where design means are impractical, taking into consideration the potential consequence of incorrect assembly.\n(c) The aeroplane must be shown by analysis, test, or both, to be capable of continued safe flight and landing after any of the following failures or jams in the flight control system within the normal flight envelope. In addition, it must be shown that the pilot can readily counteract the effects of any probable failure.\n(1) Any single failure, excluding failures of the type defined in CS 25.671(c)(3);\n(2) Any combination of failures not shown to be extremely improbable, excluding failures of the type defined in CS 25.671(c)(3); and\n(3) Any failure or event that results in a jam of a flight control surface or pilot control that is fixed in position due to a physical interference. The jam must be evaluated as follows:\n(i) The jam must be considered at any normally encountered position of the control surface, or pilot controls;\n(ii) The jam must be assumed to occur anywhere within the normal flight envelope and during any flight phase from take-off to landing; and\nIn the presence of a jam considered under this sub-paragraph, any additional failure conditions that could prevent continued safe flight and landing shall have a combined probability of 1/1 000 or less.\n(d) The aeroplane must be designed so that, if all engines fail at any time of the flight:\n(1) it is controllable in flight;\n(2) an approach can be made;\n(3) a flare to a landing, and a flare to a ditching can be achieved; and\n(4) during the ground phase, the aeroplane can be stopped.\n(e) The aeroplane must be designed to indicate to the flight crew whenever the primary control means is near the limit of control authority.\n(f) If the flight control system has multiple modes of operation, appropriate flight crew alerting must be provided whenever the aeroplane enters any mode that significantly changes or degrades the normal handling or operational characteristics of the aeroplane."
+      },
+      "score": 0.0,
+      "rank": 5,
+      "channel_scores": {
+       "parent_cs": 1.0
+      },
+      "channel_ranks": {
+       "parent_cs": 5
       }
      },
      {
@@ -143,7 +208,7 @@
        "text": "4. Damage that may go undetected by scheduled or directed field inspection, and manufacturing defects in composite structures. B.3 EXAMPLES FOR PARAGRAPH 4.1.2.3\nSome examples of practical design, manufacturing, and maintenance processes are listed below. Although these practices themselves are not considered to be independent features for providing fault tolerance, they are measures to minimise the likelihood of failures, or measures necessary to support the assumptions about failure modes or rates in a safety analysis.\n1. A structured design review process (as described in this AMC) to ensure that all the relevant design features are reviewed to identify the critical design areas, critical processes, and associated testing and analysis requirements.\n2. Engineering review of the proposed design to identify the failure modes that may occur because of manufacturing errors or escapes, maintenance errors, repairs or alterations, ageing, wear, corrosion, or likely damage.\n3. Engineering review of manufacturing processes to identify the failure modes that may occur because of manufacturing errors or escapes.\n4. Engineering review of service history records to identify the failure modes that may occur because of production escapes, maintenance errors, repairs or alterations, ageing, wear, corrosion, or likely damage.\n5. Implementation of practical manufacturing and quality control processes to address the issues identified through the required engineering reviews.\n6. For non-fault-tolerant locations, quality control processes that require inspections of critical features by a person other than the person that performed the manufacturing work.\n7. Provisions in the ICA to identify cautions in maintenance documents regarding lightning protection features, as well as life limits or repetitive inspections for non-fault-tolerant features. For any penetration into the fuel tank, or any structural damage within the fuel tank, the SRM should specify the repair methods that maintain the lightning protection features.\n8. Mandatory maintenance actions necessary to ensure compliance is maintained with the lightning protection requirements should be included in the Airworthiness Limitations Section of the ICA as required by Section H25.4 of Appendix H to CS-25.\nB.4 EXAMPLE FOR PARAGRAPH 4.2.5.3\nThe following is an example of an assessment process addressing the potential for non-fault-tolerant fuel tank structural cracking. To assess the risk due to non-fault tolerance for structural cracks, the following should be accomplished:\nB.4.1 Determine whether the structure in this zone is susceptible to fatigue cracking. If it is susceptible to fatigue cracking, determine the minimum size of crack that could be a source for arcing. This crack length should then be compared with the inspection methods used for compliance with CS 25.571 (Damage Tolerance), to determine the ability to detect and/or the probability of detecting a crack of this size.\nB.4.2 If the Airworthiness Limitations required for compliance with CS 25.571 are already sufficient to ensure that the probability is remote (unlikely to occur on each aeroplane — see AMC 25.1309) that a crack will grow to a sufficient size and gap in excess of that necessary to cause sparking during a lightning event, then no lightning-related Airworthiness Limitations are required. The probability of this remote condition occurring, together with the remote probability of a critical lightning strike, make these combinations not foreseeable.\nB.4.3 As part of the damage-tolerance evaluation, an analysis should be performed to determine the duration of time (in flight cycles) it will take for a crack of minimum arcing size to grow to the minimum detectable length. This crack propagation rate should then be used along with the probability of detection for the specified inspection method to determine the exposure time. That exposure time is the number of flight cycles an aeroplane may be exposed to before an ignition source due to a structural failure (crack, failed fastener, etc.) occurs.\nB.4.4 If the Airworthiness Limitations necessary to support compliance with CS 25.571 cannot ensure that the likelihood of a crack in excess of the size that would cause sparking is remote, and the crack would not be readily detectable within a few flights due to fuel leaks, then this condition must be included in the risk assessment of non-fault-tolerant conditions. Further, any practical maintenance inspection should be made to minimise the exposure time. A low probability combined with a short exposure time may be necessary to demonstrate that a catastrophic ignition is extremely improbable, i.e., it is not anticipated to occur during the entire operational life of all the aeroplanes of one type."
       },
       "score": 0.02639,
-      "rank": 4,
+      "rank": 6,
       "channel_scores": {
        "vector": 0.817,
        "bm25": 9.5197
@@ -151,64 +216,6 @@
       "channel_ranks": {
        "vector": 12,
        "bm25": 20
-      }
-     },
-     {
-      "chunk": {
-       "chunk_id": "AMC25-734-4",
-       "article_id": "AMC 25.734",
-       "doc_type": "AMC",
-       "title": "Protection against wheel and tyre failures",
-       "ref_article": "CS 25.734",
-       "subpart": "SUBPART D – DESIGN AND CONSTRUCTION",
-       "section": "LANDING GEAR",
-       "sub_part": "§4",
-       "amendment": "Amdt 25/14",
-       "amendments": [
-        "Amdt 25/14"
-       ],
-       "ed_decision": "2013/033/R",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 422,
-       "page_end": 424,
-       "text": "4. Threat models\nModel 1 — Tyre Debris Threat Model\nApplicability: landing gear extended\n(1) Threats occurring when the tyre is in contact with the ground release tyre debris.\nTwo tyre debris sizes are considered.\nThese debris are assumed to be released from the tread area of the tyre and projected towards the aircraft within the zones of vulnerability identified in Figure 1:\n(i) a ‘large debris’ with dimensions WSG × WSG at DG and a thickness of the full tread plus outermost ply (i.e. the reinforcement or protector ply). The angle of vulnerability θ is 15°.\n(ii) a ‘small debris’ consisting of 1 per cent of the total tyre mass, with an impact load distributed over an area equal to 1.5 per cent of the total tread area. The angle of vulnerability θ is 30°.\nThe debris have a speed equivalent to the minimum tyre speed rating certified for the aircraft (the additional velocity component due to the release of carcass pressure need not be taken into account).\nFigure 1 – Tyre Debris Threats\n(2) Protection of the fuel tank structure and pass-fail criteria on effects of penetration\n(2.1) The large tyre debris size as defined in (i) above is assumed to penetrate and open the fuel tank or fuel system structure located in the zone of vulnerability defined in (i). It is used to define the opening size of the structural damage. A fuel leakage is assumed to occur whenever either the fuel tank structure or any structural element of fuel system components is struck by this large debris. It need not be used as a sizing case for structural design.\nThe fuel leakage should not result in hazardous quantities of fuel entering areas of the aeroplane that could present a hazard such as, but not limited to:\n1. an engine air intake,\n2. an APU air intake, or\n3. a cabin air intake.\nAll practical measures should be taken to avoid fuel coming into contact with an ignition source (which may also result from the tyre failure event, e.g. electrical wire damage).\nThis should be shown by test or analysis, or a combination of both, for each engine forward thrust condition and each approved reverse thrust condition.\nAlternatively, it is acceptable to demonstrate that the large tyre debris as defined in (i) above will not cause damage sufficient to allow a hazardous fuel leak whenever fuel tank deformation or rupture has been induced (including through propagation of pressure waves or cracking sufficient to allow a hazardous fuel leak).\n(2.2) The small tyre debris as defined in (ii) should not create damage sufficient to allow a hazardous fuel leak in the zone of vulnerability defined in (ii).\n(3) Protection of systems and pass-fail criteria\nThe two tyre debris sizes (defined in (i) and (ii) above) are considered. The sizes of debris are to be considered for the separation of systems.\nWhen shielding is required (to protect a component or system), or when an energy analysis is required (for instance, for the validation of the structural parts of systems), the small debris defined in (ii) should be used.\nAn initial tyre failure can also result in failure of, and debris from, the companion tyre. This can occur even when the tyres have been designed to have double dynamic overload capability.\nThe analysis for the segregation of systems installation and routing should take this companion tyre failure into account inside the vulnerability zone defined by θ = 15° (either side of the tyre centre line) and only considering both tyres releasing large debris. Inside zones defined by 15° < θ ≤30°, where only the small debris size is applicable, only debris (defined in (ii)) from a single tyre needs to be considered.\nA ‘companion’ tyre is a tyre on the same axle.\nTo demonstrate compliance with the applicable Certification Specifications, the following approach should be used:\n(a) Identify all hazards associated with the possible impact areas defined by Figure 1, including simultaneous/cascade failure of companion tyres.\n(b) All practicable design precautions should be taken to eliminate all Catastrophic failure situations by means of system separation and/or impact resistant shielding and/or redesign. Impact resistance should be assessed for small debris (type (ii)) impacts only. Consideration should also be given to Hazardous failure situations when showing compliance in accordance with CS 25.1309.\n(c) Any Catastrophic failure situation that remains after accomplishment of step (b) above will be submitted to the Agency for consideration in accordance with step (d) below."
-      },
-      "score": 0.01562,
-      "rank": 5,
-      "channel_scores": {
-       "vector": 0.8274
-      },
-      "channel_ranks": {
-       "vector": 4
-      }
-     },
-     {
-      "chunk": {
-       "chunk_id": "AMC25-954-part-8",
-       "article_id": "AMC 25.954",
-       "doc_type": "AMC",
-       "title": "Fuel system lightning protection",
-       "ref_article": "CS 25.954",
-       "subpart": "SUBPART E – POWERPLANT",
-       "section": "FUEL SYSTEM",
-       "sub_part": "part 8",
-       "amendment": "Amdt 25/26",
-       "amendments": [
-        "Amdt 25/26"
-       ],
-       "ed_decision": "2020/024/R",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 633,
-       "page_end": 634,
-       "text": "3.4.3 The probability of occurrence of a lightning strike attaching to, or conducting currents through, the fuel system during flammable conditions, at a sufficiently severe level represented by the test levels of EUROCAE ED-84A/SAE ARP5412B, is remote by itself. Remote failure conditions are defined in AMC 25.1309 (Qualitative Probability Terms).\n3.4.4 If shown to be effective and reliable, fault-tolerant lightning protection complies with CS 25.954(c) without further analysing the probability of the failures, taking into account the remote probability of the environmental conditions discussed above. The applicant should show that the fault-tolerant lightning protection features are designed and installed to be effective over their life or the life of the aeroplane or with appropriate inspections and maintenance. Lightning protection features and elements that have shown their reliability in service by adequate documented service history data on previous similar designs may be incorporated into the fault-tolerant design.\n4 ASSESS NON-FAULT-TOLERANT PROTECTION FOR LIGHTNING IGNITION SOURCES\n4.1 Overview\n4.1.1 Fuel system configurations and failure conditions that result in non-fault-tolerant ignition sources should be minimised and precluded where practical. If the design is identified to be non-fault-tolerant, the design should be re-evaluated to determine whether practical measures could be implemented to make it fault tolerant. Wherever practical, fault-tolerant design protection features and elements should be implemented and assessed. ‘Practicality’ is defined as a balance of the available means, economic viability, and proportional benefit to safety. A means to provide fault tolerance that is possible with little economic impact is practical even if an event is not anticipated to occur in the life of an aeroplane without it. If the applicant determines that the fault-tolerant prevention of ignition sources is impractical for a specific design feature or failure, the applicant should review this determination of impracticality for concurrence with EASA.\n4.1.2 For design features and elements that have failures where the fault-tolerant prevention of ignition sources is impractical, the applicant should assess these non-fault-tolerant design features and elements to demonstrate that, taken together, the likelihood of a catastrophic fuel vapour ignition resulting from a lightning strike and flammable fuel tank conditions is extremely improbable. To successfully demonstrate this, it will likely be necessary to show that the probability of occurrence of such a fault is extremely remote and limited to a very small number of design features and elements. To support the results of the assessment, maintenance considerations have to be identified in order to maintain the aeroplane in this state during the life of the aeroplane. Analysis and similarity can be used, but similarity should include the similarity of the design, similarity of the current density at the design feature, and similarity of the production and maintenance conditions. Agreement with the authorities on the use of similarity should be achieved before this approach is used. In many instances, a specific manufacturer’s limited experience may not be representative of the overall transport fleet experience.\n4.1.2.1 See Appendix B, paragraph B.1 of this AMC for examples of design elements or features where providing fault-tolerant prevention of lightning ignition sources should be practical.\n4.1.2.2 See Appendix B, paragraph B.2 of this AMC for examples of design features or failures where providing fault-tolerant prevention of lightning ignition sources could be impractical.\n4.1.2.3 See Appendix B, paragraph B.3 of this AMC for examples of design, manufacturing, and maintenance processes that may be useful in establishing compliance.\n4.1.3 Applicants should identify all the potential non-fault-tolerant design and protection features early in their design process. All practical measures to provide intrinsically safe protection and fault-tolerant prevention of ignition sources should be incorporated, which is more easily accomplished early in the design process.\n4.1.4 Applicants should establish the probabilities of the flammable conditions within the fuel system where non-fault-tolerant features are present.\n4.1.5 Once the probabilities of flammable conditions and the probabilities of critical lightning strikes occurring within the fuel system are defined, an evaluation of the potential for the occurrence of a structural discrepancy within the fuel system can be performed. When the probability of lightning attachment to certain regions of the aeroplane is included in the compliance approach, applicants should use data from similar aeroplane configurations to substantiate any assumed strike attachment rate."
-      },
-      "score": 0.01471,
-      "rank": 6,
-      "channel_scores": {
-       "vector": 0.8234
-      },
-      "channel_ranks": {
-       "vector": 8
       }
      }
     ],
@@ -219,14 +226,32 @@
       "valid": true,
       "source_indices": [
        1,
+       3
+      ]
+     },
+     {
+      "raw": "CS 25.1309(b)(1)(ii)",
+      "article_id": "CS 25.1309(b)(1)(ii)",
+      "valid": true,
+      "source_indices": [
        2
       ]
      },
      {
-      "raw": "CS 25.1309",
-      "article_id": "CS 25.1309",
-      "valid": false,
-      "source_indices": []
+      "raw": "CS 25.1309(b)(5)(ii)",
+      "article_id": "CS 25.1309(b)(5)(ii)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
+     },
+     {
+      "raw": "CS 25.1309(b)(5)(iii)",
+      "article_id": "CS 25.1309(b)(5)(iii)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
      },
      {
       "raw": "[1]",
@@ -237,8 +262,16 @@
       ]
      },
      {
-      "raw": "[2]",
+      "raw": "[3]",
       "article_id": "AMC 25.1309",
+      "valid": true,
+      "source_indices": [
+       3
+      ]
+     },
+     {
+      "raw": "[2]",
+      "article_id": "CS 25.1309",
       "valid": true,
       "source_indices": [
        2
@@ -256,7 +289,7 @@
    "top_k": 6,
    "answer": {
     "question": "Quelle couleur doivent avoir les alertes de type Warning, Caution et Advisory ?",
-    "text": "Réponse directe : les alertes visuelles doivent suivre la convention de couleurs suivante : rouge pour les Warning, ambre ou jaune pour les Caution, et toute couleur sauf rouge ou vert pour les Advisory.\n\n- Warning : rouge (CS 25.1322(e)(1)(i) [1] ; AMC 25.1322 [2] §11a(1))\n- Caution : ambre ou jaune (CS 25.1322(e)(1)(ii) [1] ; AMC 25.1322 [2] §11a(2))\n- Advisory : toute couleur sauf rouge ou vert (CS 25.1322(e)(1)(iii) [1] ; AMC 25.1322 [2] §11a(3))\n\nPrécisions :\n- Le vert est exclu pour les Advisory car il indique normalement une condition « normale » (AMC 25.1322 [2] §11a, note).\n- Une couleur distincte devrait être utilisée pour différencier Caution et Advisory ; sinon, d'autres techniques de codage doivent être employées (AMC 25.1322 [2] §11b).\n- Les Master visual alerts doivent suivre la même convention (CS 25.1322(e)(1)) ; pour les alertes autres que Warning ou Caution, une couleur autre que rouge, ambre ou jaune est recommandée (AMC 25.1322 Appendix 1 [3] §1f(2)).\n- Sur les afficheurs monochromes, des techniques de codage visuel (forme, taille, position) doivent être utilisées à la place (CS 25.1322(e)(2) [1] ; AMC 25.1322 [2] §11e).",
+    "text": "Les alertes Warning doivent être rouges, les alertes Caution ambre ou jaunes, et les alertes Advisory de toute couleur sauf le rouge ou le vert.\n\n- Warning : rouge (CS 25.1322(e)(1)(i) [1]) ; la même couleur doit être utilisée pour le Master visual alert Warning (AMC 25.1322 Appendix 1 (c), f(1) [3] ; AMC 25.1322 (c) 11.c [2]).\n- Caution : ambre ou jaune (CS 25.1322(e)(1)(ii) [1]) ; la même couleur doit être utilisée pour le Master visual alert Caution (AMC 25.1322 (c) 11.c [2]).\n- Advisory : toute couleur sauf rouge ou vert (CS 25.1322(e)(1)(iii) [1]). Le vert est exclu car il indique une condition « normale » (AMC 25.1322 (c) 11.a(3), note [2]).\n- Les Caution et Advisory devraient utiliser une couleur distincte ; sinon, d'autres techniques de codage doivent être employées (AMC 25.1322 (c) 11.b [2]).\n\nStatut : la couleur est une exigence (CS 25.1322(e)) ; les points sur la distinction Caution/Advisory et le codage sont des moyens acceptables de conformité (AMC 25.1322), non contraignants.",
     "sources": [
      {
       "chunk": {
@@ -500,16 +533,8 @@
       ]
      },
      {
-      "raw": "CS 25.1322(e)(1)",
-      "article_id": "CS 25.1322(e)(1)",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
-      "raw": "CS 25.1322(e)(2)",
-      "article_id": "CS 25.1322(e)(2)",
+      "raw": "CS 25.1322(e)",
+      "article_id": "CS 25.1322(e)",
       "valid": true,
       "source_indices": [
        1
@@ -524,19 +549,19 @@
       ]
      },
      {
-      "raw": "[2]",
-      "article_id": "AMC 25.1322",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
       "raw": "[3]",
       "article_id": "AMC 25.1322",
       "valid": true,
       "source_indices": [
        3
+      ]
+     },
+     {
+      "raw": "[2]",
+      "article_id": "AMC 25.1322",
+      "valid": true,
+      "source_indices": [
+       2
       ]
      }
     ],
@@ -551,7 +576,7 @@
    "top_k": 6,
    "answer": {
     "question": "En combien de temps l'avion doit-il pouvoir être évacué lors de la démonstration ?",
-    "text": "Pour un avion ayant une capacité de plus de 44 passagers, l'évacuation doit pouvoir se faire en 90 secondes (CS 25.803(c) [2]).\n\n- Le maximum de sièges, équipage requis inclus, doit pouvoir être évacué vers le sol dans ce délai, dans des conditions d'urgence simulées (CS 25.803(c) [2]).\n- La preuve doit se faire par démonstration réelle selon les critères de l'Appendice J (CS 25.803(c) [2]), sauf si l'Agence admet une combinaison d'analyse et d'essais fournissant des données équivalentes (CS 25.803(c) [2]).\n- Lors de la démonstration, le temps se termine lorsque le dernier occupant a quitté l'avion et se trouve au sol ; un occupant sur une rampe ou un escabeau est considéré au sol dans les conditions prévues (Appendice J, S(s) [1]).",
+    "text": "Pour un avion ayant plus de 44 passagers, l'évacuation de la capacité maximale doit pouvoir se faire en 90 secondes (CS 25.803(c) [2]).\n\n- La preuve doit être faite par démonstration réelle selon les critères de l'Appendix J (CS 25.803(c) [2]).\n- Le temps d'évacuation se termine lorsque le dernier occupant a quitté l'avion et se trouve au sol (Appendix J, para. (s) [1]).\n- Une combinaison d'analyse et d'essais peut être acceptée si l'Agency juge qu'elle fournit des données équivalentes (CS 25.803(c) [2]).",
     "sources": [
      {
       "chunk": {
@@ -740,6 +765,14 @@
       ]
      },
      {
+      "raw": "Appendix J",
+      "article_id": "Appendix J",
+      "valid": true,
+      "source_indices": [
+       1
+      ]
+     },
+     {
       "raw": "[2]",
       "article_id": "CS 25.803",
       "valid": true,
@@ -767,7 +800,7 @@
    "top_k": 6,
    "answer": {
     "question": "Que dit la CS 25.1309 sur les pannes latentes ?",
-    "text": "Les pannes latentes sont traitées au paragraphe CS 25.1309(b)(4) et (b)(5), et dans l'AMC 25.1309.\n\n- Toute panne latente significative doit être éliminée autant que possible ; si ce n'est pas pratique, sa latence doit être réduite au minimum (CS 25.1309(b)(4) [1]).\n- Pour une condition de défaillance catastrophique résultant de deux pannes dont l'une au moins est latente pendant plus d'un vol, il faut démontrer : qu'il est impossible en pratique d'ajouter de la redondance ; que, sachant qu'une panne latente est survenue, la condition est « remote » (CS 25.1309(b)(5)(i)-(ii) [1]) ; et que la somme des probabilités des pannes latentes combinées à chaque panne évidente ne dépasse pas 1/1 000 (CS 25.1309(b)(5)(iii) [1]).\n- L'AMC 25.1309 (non contraignant) indique que, pour ces pannes, les tâches de maintenance périodiques destinées à détecter la panne latente peuvent devenir des CMR (Certification Maintenance Requirements) et doivent figurer dans la Section des limitations de navigabilité (CS 25.1309(e) [1] ; AMC 25.1309 §12.c [4]).\n- L'AMC 25-19 §10 (non contraignant) précise que l'évaluation de sécurité doit traiter toutes les pannes latentes significatives et identifier une CCMR (candidate CMR) pour chacune, sauf justification (AMC 25-19 §10.a et f [5]).",
+    "text": "La CS 25.1309 traite des pannes latentes principalement aux points (b)(4), (b)(5) et (e). Les pannes latentes significatives doivent être éliminées dans la mesure du possible ; sinon leur latence doit être réduite au minimum (CS 25.1309(b)(4) [1]).\n\n- **Élimination ou minimisation (b)(4) :** toute panne latente significative est éliminée autant que possible, ou sa latence est minimisée si son élimination n'est pas praticable (CS 25.1309(b)(4) [1]).\n- **Double panne dont l'une est latente (b)(5) :** pour une condition de panne catastrophique résultant de deux pannes, dont l'une est latente plus d'un vol, il faut démontrer (CS 25.1309(b)(5) [1]) :\n  - qu'il est impraticable d'ajouter de la redondance ;\n  - qu'après l'apparition d'une panne latente unique sur un vol, la condition de panne est « remote » (improbable, CS 25.1309(b)(5)(ii) [1]) ;\n  - que la somme des probabilités des pannes latentes combinées à chaque panne évidente ne dépasse pas 1/1 000 (CS 25.1309(b)(5)(iii) [1]).\n- **Maintenance (e) :** des exigences de maintenance de certification (CMR) doivent être établies pour prévenir l'apparition des conditions de panne de (b), et incluses dans la section des limitations de navigabilité (CS 25.1309(e) [1]).\n\nGuidance (AMC, non contraignante) :\n- Les pannes latentes significatives doivent être détectées par une tâche de maintenance programmée (CCMR) lorsque la condition est dangereuse ou catastrophique (AMC 25.1309 §12 [5]; AMC 25-19 §10 [6]).\n- Le contrôle de l'équipage peut être crédité s'il est réalisable (AMC 25-19 §10 b [6]).",
     "sources": [
      {
       "chunk": {
@@ -878,6 +911,35 @@
      },
      {
       "chunk": {
+       "chunk_id": "CS25-1709",
+       "article_id": "CS 25.1709",
+       "doc_type": "CS",
+       "title": "System Safety; EWIS",
+       "ref_article": null,
+       "subpart": "SUBPART H – ELECTRICAL WIRING INTERCONNECTION SYSTEMS",
+       "section": null,
+       "sub_part": null,
+       "amendment": "Amdt 25/5",
+       "amendments": [
+        "Amdt 25/5"
+       ],
+       "ed_decision": "2008/006/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 1193,
+       "page_end": 1193,
+       "text": "(See AMC 25.1709)\nEWIS must be designed and installed so that:\n(a) Each catastrophic failure condition\n(1) is extremely improbable; and\n(2) does not result from a single failure; and\n(b) Each hazardous failure condition is extremely remote."
+      },
+      "score": 0.0,
+      "rank": 4,
+      "channel_scores": {
+       "parent_cs": 1.0
+      },
+      "channel_ranks": {
+       "parent_cs": 4
+      }
+     },
+     {
+      "chunk": {
        "chunk_id": "AMC25-1309-12",
        "article_id": "AMC 25.1309",
        "doc_type": "AMC",
@@ -905,7 +967,7 @@
        "text": "12. OPERATIONAL AND MAINTENANCE CONSIDERATIONS.\nThis AMC addresses only those operational and maintenance considerations that are directly related to compliance with CS 25.1309; other operational and maintenance considerations are not discussed herein. Flight crew and maintenance tasks related to compliance with this requirement should be appropriate and reasonable. However, quantitative assessments of crew errors are not considered feasible. Therefore, reasonable tasks are those for which full credit can be taken because they can realistically be anticipated to be performed correctly when they are required or scheduled. In addition, based on experienced engineering and operational judgement, the discovery of obvious failures during normal operation or maintenance of the aeroplane may be assumed, even though identification of such failures is not the primary purpose of the operational or maintenance actions.\na. Flight Crew Action.\nWhen assessing the ability of the flight crew to cope with a failure condition, the information provided to the crew and the complexity of the required action should be considered. When considering the information provided to the flight crew, refer also to paragraph 9.c (compliance with CS 25.1309(c)). Credit for flight crew actions, and considerations of flight crew errors, should be consistent with relevant service experience and acceptable human factors evaluations. If the evaluation indicates that a potential failure condition can be alleviated or overcome without jeopardising other safety-related flight crew tasks and without requiring exceptional pilot skill or strength, credit may be taken for both qualitative and quantitative assessments. Similarly, credit may be taken for correct flight crew performance of the periodic checks required to demonstrate compliance with CS 25.1309(b) provided overall flight crew workload during the time available to perform them is not excessive and they do not require exceptional pilot skill or strength. Unless flight crew actions are accepted as normal airmanship, they should be described in the approved Aeroplane Flight Manual in compliance with CS 25.1585. The applicant should provide a means to ensure that the AFM will contain the required flight crew actions that have been used as mitigation factors in the hazard classification or that have been taken as assumptions to limit the exposure time of failures.\nb. Maintenance Action.\nCredit may be taken for the correct accomplishment of reasonable maintenance tasks, for both qualitative and quantitative assessments. The maintenance tasks needed to demonstrate compliance with CS 25.1309(b) should be established. In doing this, the following maintenance scenarios can be used:\n(1) For failures known to the flight crew, refer to paragraph 12.d.\n(2) Latent failures will be identified by a scheduled maintenance task. If this approach is taken, and the failure condition is hazardous or catastrophic, then a CCMR maintenance task should be established. Some latent failures can be assumed to be identified based upon return to service test on the LRU following its removal and repair (component mean time between failures (MTBF) should be the basis for the check interval time).\nc. Candidate Certification Maintenance Requirements.\n(1) By detecting the presence of, and thereby limiting the exposure time to significant latent failures that would, in combination with one or more other specific failures or events identified by safety analysis, result in a hazardous or catastrophic failure condition, periodic maintenance or flight crew checks may be used to help show compliance with CS 25.1309(b). Where such checks cannot be accepted as basic servicing or airmanship they become CCMRs. AMC 25.19 details the handling of CCMRs.\n(2) Rational methods, which usually involve quantitative analysis, or relevant service experience should be used to determine check intervals. This analysis contains inherent uncertainties as discussed in paragraph 11e(3). Where periodic checks become CMRs these uncertainties justify the controlled escalation or exceptional short-term extensions to individual CMRs allowed under AMC 25.19.\nd. Flight with Equipment or Functions known to be Inoperative.\nAn applicant may elect to develop a list of equipment and functions that need not be operative for flight, based on stated compensating precautions that should be taken, e.g. operational or time limitations, flight crew procedures, or ground crew checks. The documents used to demonstrate compliance with CS 25.1309, together with any other relevant information, should be considered in the development of this list. Experienced engineering and operational judgement should be applied during the development of this list. When operation is envisaged with equipment that is known to be inoperative, and this equipment affects the probabilities associated with hazardous and/or catastrophic failure conditions, limitations may be needed on the number of flights and/or the allowed operation time with such inoperative equipment. These limitations should be established in accordance with the recommendations contained in CS-MMEL."
       },
       "score": 0.03102,
-      "rank": 4,
+      "rank": 5,
       "channel_scores": {
        "vector": 0.8482,
        "bm25": 9.757
@@ -937,7 +999,7 @@
        "text": "10 IDENTIFICATION OF CANDIDATE CMRs (CCMRs)\na. The SSA should address all significant latent failures.\nb. Credit may be taken for correct flight crew performance of the periodic checks required to demonstrate compliance with CS 25.1309(b). Unless these flight crew actions are accepted as normal airmanship, they should be included in the approved Aeroplane Flight Manual procedures. Similarly, credit may be taken from self-initiated checks (e.g. power-up built-in tests). In both cases, these significant latent failures do not need a CCMR.\nc. Tasks that are candidates for selection as CMRs come from safety analyses (e.g. SSAs), which establish whether there is a need for tasks to be carried out periodically to comply with CS 25.1309, and other requirements (such as CS 25.671, CS 25.783, CS 25.901, and CS 25.933) requiring this type of analysis. The SSA should identify as CCMRs the maintenance tasks intended to detect significant latent failures. Tasks may also be selected from those intended to inspect for impending failures due to wear out.\nd. As the safety analysis may be qualitative or quantitative, some task intervals may be derived in a qualitative manner (e.g. engineering judgment and service experience). As per AMC 25.1309, numerical analysis supplements, but does not replace, qualitative engineering and operational judgment. Therefore, other tasks that are not derived from numerical analysis of significant latent failures, but are based on properly justified engineering judgment, can also be candidates for CMRs. The justification should include the logic leading to identification of CCMRs, and the data and experience base supporting the logic.\ne. In some situations, a Catastrophic or Hazardous Failure Condition might meet the quantitative probability objective, yet it might contain one or more components that, as per the quantitative analysis, do not require a periodic maintenance task to meet that objective (i.e. could be failed latent for the life of the aeroplane). In such cases, the SSA should include a qualitative assessment to determine whether a periodic maintenance task is needed.\nUnless otherwise substantiated, a CCMR should be identified to:\n— reduce exposure to a single failure or event that would cause the failure condition,\n— ensure the availability of backup or emergency systems, and\n— ensure the availability of equipment/systems required to be installed as per CS-25.\nf. For failure conditions involving multiple significant latent failures, the SSA should identify a CCMR for each significant latent failure unless otherwise justified (e.g. one CCMR may cover multiple significant latent failures, or the significant latent failure could exist for the life of the aeroplane without compromising compliance with the safety objectives and paragraph 10.e considerations).\ng. For each identified CCMR, the applicant should indicate:\n— the failure mode to be detected,\n— the failure condition of concern,\n— the intended maintenance task, and\n— the task interval (the allowable value coming from the SSA or other relevant analysis)."
       },
       "score": 0.03012,
-      "rank": 5,
+      "rank": 6,
       "channel_scores": {
        "vector": 0.8473,
        "bm25": 9.4934
@@ -946,40 +1008,17 @@
        "vector": 4,
        "bm25": 9
       }
-     },
-     {
-      "chunk": {
-       "chunk_id": "AMC25-901-c-i",
-       "article_id": "AMC 25.901(c)",
-       "doc_type": "AMC",
-       "title": "Safety Assessment of Powerplant Installations",
-       "ref_article": "CS 25.901",
-       "subpart": "SUBPART E – POWERPLANT",
-       "section": "GENERAL",
-       "sub_part": "(i)",
-       "amendment": "Amdt 25/1",
-       "amendments": [
-        "Amdt 25/1"
-       ],
-       "ed_decision": "2005/006/R",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 588,
-       "page_end": 589,
-       "text": "(i) Current typical turbine engine IFSD rates, and the resulting possibility of multiple independent IFSD’s leading to a critical power loss, are considered inherently acceptable for compliance with CS 25.901(c) without the need for quantitative assessment.\n(ii) Nevertheless, some combinations of failures within aircraft systems common to multiple engines may cause a catastrophic multiple engine thrust loss. These should be assessed to ensure that they meet the extremely improbable criteria. Systems to be considered include:\n— fuel system,\n— air data system,\n— electrical power system,\n— throttle assembly,\n— engine indication systems, etc.\n(iii) The means of compliance described above is only valid for turbine engines, and for engines that can demonstrate equivalent reliability to turbine engines, using the means outlined in Section 6.a. of this AMC. The approach to demonstrating equivalent reliability should be discussed early in the program with the Agency on a case-by-case basis.\nc. Automatic Take-off Thrust Control System. CS-25, Appendix I [“Automatic Take-off Thrust Control System (ATTCS)”], specifies the minimum reliability levels for these automatic systems. In addition to showing compliance with these reliability levels for certain combinations of failures, other failure conditions that can arise as a result of introducing such a system must be shown to comply with CS 25.901(c)/CS 25.1309.\nd. Thrust Management Systems. A System Safety Assessment is essential for any aeroplane system that aids the crew in managing engine thrust (i.e., computing target engine ratings, commanding engine thrust levels, etc.). As a minimum, the criticality and failure hazard classification must be assessed. The system criticality will depend on:\n— the range of thrust management errors it could cause,\n— the likelihood that the crew will detect these errors and take appropriate corrective action, and\n— the severity of the effects of these errors with and without crew intervention.\nThe hazard classification will depend on the most severe effects anticipated from any system. The need for more in-depth analysis will depend upon the systems complexity, novelty, initial failure hazard classification, relationship to other aircraft systems, etc.\n(1) Automated thrust management features, such as autothrottles and target rating displays, traditionally have been certified on the basis that they are only conveniences to reduce crew workload and do not relieve the crew of any responsibility for assuring proper thrust management. In some cases, malfunctions of these systems can be considered to be minor, at most. However, for this to be valid, even when the crew is no longer directly involved in performing a given thrust management function, the crew must be provided with information concerning unsafe system operating conditions to enable them to take appropriate corrective action.\n(2) Consequently, when demonstrating compliance with CS 25.901(c)/CS 25.1309, failures within any automated thrust management feature which, if not detected and properly accommodated by crew action, could create a catastrophe should be either:\n(i) considered a catastrophic failure condition when demonstrating compliance with CS 25.901(c)/CS 25.1309(b); or\n(ii) considered an unsafe system operating condition when demonstrating compliance with the warning requirements of CS 25.1309(c).\ne. Thrust Reverser. Compliance with CS 25.933(a) (“Reversing systems”) provides demonstration of compliance with CS 25.901(c)/CS 25.1309 for the thrust reverser in-flight deployment failure conditions. A standard CS 25.901(c)/CS 25.1309 System Safety Assessment should be performed for any other thrust reverser-related failure conditions."
-      },
-      "score": 0.02791,
-      "rank": 6,
-      "channel_scores": {
-       "vector": 0.8363,
-       "bm25": 9.5691
-      },
-      "channel_ranks": {
-       "vector": 17,
-       "bm25": 7
-      }
      }
     ],
     "citations": [
+     {
+      "raw": "CS 25.1309",
+      "article_id": "CS 25.1309",
+      "valid": true,
+      "source_indices": [
+       1
+      ]
+     },
      {
       "raw": "CS 25.1309(b)(4)",
       "article_id": "CS 25.1309(b)(4)",
@@ -989,17 +1028,16 @@
       ]
      },
      {
-      "raw": "AMC 25.1309",
-      "article_id": "AMC 25.1309",
+      "raw": "CS 25.1309(b)(5)",
+      "article_id": "CS 25.1309(b)(5)",
       "valid": true,
       "source_indices": [
-       2,
-       4
+       1
       ]
      },
      {
-      "raw": "CS 25.1309(b)(5)(i)",
-      "article_id": "CS 25.1309(b)(5)(i)",
+      "raw": "CS 25.1309(b)(5)(ii)",
+      "article_id": "CS 25.1309(b)(5)(ii)",
       "valid": true,
       "source_indices": [
        1
@@ -1022,11 +1060,20 @@
       ]
      },
      {
+      "raw": "AMC 25.1309",
+      "article_id": "AMC 25.1309",
+      "valid": true,
+      "source_indices": [
+       2,
+       5
+      ]
+     },
+     {
       "raw": "AMC 25-19",
       "article_id": "AMC 25-19",
       "valid": true,
       "source_indices": [
-       5
+       6
       ]
      },
      {
@@ -1038,19 +1085,19 @@
       ]
      },
      {
-      "raw": "[4]",
+      "raw": "[5]",
       "article_id": "AMC 25.1309",
       "valid": true,
       "source_indices": [
-       4
+       5
       ]
      },
      {
-      "raw": "[5]",
+      "raw": "[6]",
       "article_id": "AMC 25-19",
       "valid": true,
       "source_indices": [
-       5
+       6
       ]
      }
     ],
@@ -1065,7 +1112,7 @@
    "top_k": 6,
    "answer": {
     "question": "Comment l'avion doit-il être protégé contre les effets de la foudre ?",
-    "text": "L'avion doit être protégé contre les effets catastrophiques de la foudre (CS 25.581(a) [3]).\n\n- Pour les composants métalliques, la conformité peut être démontrée soit par un bon raccordement (bonding) à la structure de l'avion, soit par une conception telle qu'un impact de foudre ne mette pas l'avion en danger (CS 25.581(b)(1) et (b)(2) [3]).\n- Pour les composants non métalliques, la conformité peut être démontrée soit en concevant les composants pour minimiser l'effet d'un impact, soit en incorporant des moyens acceptables de dériver le courant électrique résultant afin de ne pas mettre l'avion en danger (CS 25.581(c)(1) et (c)(2) [3]).\n- Renvoi : la règle CS 25.581 mentionne également CS 25.899 et AMC 25.581 pour le sujet (CS 25.581(a) [3]).\n\nPour le système de carburant, l'AMC 25.954 (guide, non contraignant) indique que la protection tolérante aux pannes (fault-tolerant) est à privilégier et qu'elle est considérée conforme à CS 25.954(c) si elle est démontrée efficace et fiable (AMC 25.954 [2]). Les points non tolérants aux pannes doivent être minimisés et démontrés comme rendant une ignition catastrophique extrêmement improbable (AMC 25.954 [2]).",
+    "text": "L'avion doit être protégé contre les effets catastrophiques de la foudre (CS 25.581(a) [4]). Pour les composants métalliques, cette protection peut être démontrée par un bon raccordement électrique à la cellule, ou par une conception telle qu'un impact ne mettra pas l'avion en danger (CS 25.581(b) [4]). Pour les composants non métalliques, elle peut être démontrée en limitant l'effet d'un impact, ou en intégrant des moyens acceptables de dériver le courant électrique résultant (CS 25.581(c) [4]).\n\nPour le système de carburant en particulier (CS 25.954 [2]) :\n- Le système doit empêcher l'inflammation catastrophique des vapeurs de carburant causée par la foudre, notamment les impacts directs, les arcs de balayage et les transitoires induits ou conduits (CS 25.954(b) [2]).\n- Cette inflammation doit être extrêmement improbable, en tenant compte de l'inflammabilité, des impacts critiques et des défaillances (CS 25.954(c) [2]).\n- Les éléments de conception assurant cette protection doivent être identifiés par des limitations de contrôle de configuration de conception (CDCCL), avec des procédures d'inspection et d'essai et des intervalles associés dans la section des limitations de navigabilité des instructions de maintien de navigabilité (CS 25.954(d) [2]).\n\nDes moyens tolérant les défaillances sont recommandés lorsque c'est possible (AMC 25.954 [3]). Le document AMC ne définit pas de moyens de conformité pour la protection de l'avion en général au-delà de ces points (AMC 25.954 [3]).",
     "sources": [
      {
       "chunk": {
@@ -1100,6 +1147,38 @@
      },
      {
       "chunk": {
+       "chunk_id": "CS25-954",
+       "article_id": "CS 25.954",
+       "doc_type": "CS",
+       "title": "Fuel system lightning protection",
+       "ref_article": null,
+       "subpart": "SUBPART E – POWERPLANT",
+       "section": "FUEL SYSTEM",
+       "sub_part": null,
+       "amendment": "Amdt 25/26",
+       "amendments": [
+        "Amdt 25/18",
+        "Amdt 25/26"
+       ],
+       "ed_decision": "2020/024/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 622,
+       "page_end": 623,
+       "text": "(See AMC 25.954)\n(a) For the purposes of this paragraph—\n(1) A critical lightning strike is a lightning strike that attaches to the aeroplane in a location that, when combined with the failure of any design feature or structure, could create an ignition source.\n(2) A fuel system includes any component within either the fuel tank structure or the fuel tank systems, and any aeroplane structure or system components that penetrate, connect to, or are located within a fuel tank.\n(b) The design and installation of a fuel system must prevent catastrophic fuel vapour ignition due to lightning and its effects, including:\n(1) Direct lightning strikes to areas having a high probability of stroke attachment;\n(2) Swept lightning strokes to areas where swept strokes are highly probable; and\n(3) Lightning-induced or conducted electrical transients.\n(c) To comply with subparagraph (b) of this paragraph, catastrophic fuel vapour ignition must be extremely improbable, taking into account the flammability, critical lightning strikes, and failures within the fuel system.\n(d) To protect design features that prevent catastrophic fuel vapour ignition caused by lightning, the type design must include critical design configuration control limitations (CDCCLs) identifying those features and providing information to protect them. To ensure the continued effectiveness of those design features, the type design must also include inspection and test procedures, intervals between repetitive inspections and tests, and mandatory replacement times for those design features used in demonstrating compliance with subparagraph (b) of this paragraph. The applicant must include the information required by this subparagraph in the Airworthiness Limitations Section of the Instructions for Continued Airworthiness required by CS 25.1529."
+      },
+      "score": 0.01493,
+      "rank": 2,
+      "channel_scores": {
+       "bm25": 7.25,
+       "parent_cs": 1.0
+      },
+      "channel_ranks": {
+       "bm25": 7,
+       "parent_cs": 2
+      }
+     },
+     {
+      "chunk": {
        "chunk_id": "AMC25-954-part-8",
        "article_id": "AMC 25.954",
        "doc_type": "AMC",
@@ -1119,7 +1198,7 @@
        "text": "3.4.3 The probability of occurrence of a lightning strike attaching to, or conducting currents through, the fuel system during flammable conditions, at a sufficiently severe level represented by the test levels of EUROCAE ED-84A/SAE ARP5412B, is remote by itself. Remote failure conditions are defined in AMC 25.1309 (Qualitative Probability Terms).\n3.4.4 If shown to be effective and reliable, fault-tolerant lightning protection complies with CS 25.954(c) without further analysing the probability of the failures, taking into account the remote probability of the environmental conditions discussed above. The applicant should show that the fault-tolerant lightning protection features are designed and installed to be effective over their life or the life of the aeroplane or with appropriate inspections and maintenance. Lightning protection features and elements that have shown their reliability in service by adequate documented service history data on previous similar designs may be incorporated into the fault-tolerant design.\n4 ASSESS NON-FAULT-TOLERANT PROTECTION FOR LIGHTNING IGNITION SOURCES\n4.1 Overview\n4.1.1 Fuel system configurations and failure conditions that result in non-fault-tolerant ignition sources should be minimised and precluded where practical. If the design is identified to be non-fault-tolerant, the design should be re-evaluated to determine whether practical measures could be implemented to make it fault tolerant. Wherever practical, fault-tolerant design protection features and elements should be implemented and assessed. ‘Practicality’ is defined as a balance of the available means, economic viability, and proportional benefit to safety. A means to provide fault tolerance that is possible with little economic impact is practical even if an event is not anticipated to occur in the life of an aeroplane without it. If the applicant determines that the fault-tolerant prevention of ignition sources is impractical for a specific design feature or failure, the applicant should review this determination of impracticality for concurrence with EASA.\n4.1.2 For design features and elements that have failures where the fault-tolerant prevention of ignition sources is impractical, the applicant should assess these non-fault-tolerant design features and elements to demonstrate that, taken together, the likelihood of a catastrophic fuel vapour ignition resulting from a lightning strike and flammable fuel tank conditions is extremely improbable. To successfully demonstrate this, it will likely be necessary to show that the probability of occurrence of such a fault is extremely remote and limited to a very small number of design features and elements. To support the results of the assessment, maintenance considerations have to be identified in order to maintain the aeroplane in this state during the life of the aeroplane. Analysis and similarity can be used, but similarity should include the similarity of the design, similarity of the current density at the design feature, and similarity of the production and maintenance conditions. Agreement with the authorities on the use of similarity should be achieved before this approach is used. In many instances, a specific manufacturer’s limited experience may not be representative of the overall transport fleet experience.\n4.1.2.1 See Appendix B, paragraph B.1 of this AMC for examples of design elements or features where providing fault-tolerant prevention of lightning ignition sources should be practical.\n4.1.2.2 See Appendix B, paragraph B.2 of this AMC for examples of design features or failures where providing fault-tolerant prevention of lightning ignition sources could be impractical.\n4.1.2.3 See Appendix B, paragraph B.3 of this AMC for examples of design, manufacturing, and maintenance processes that may be useful in establishing compliance.\n4.1.3 Applicants should identify all the potential non-fault-tolerant design and protection features early in their design process. All practical measures to provide intrinsically safe protection and fault-tolerant prevention of ignition sources should be incorporated, which is more easily accomplished early in the design process.\n4.1.4 Applicants should establish the probabilities of the flammable conditions within the fuel system where non-fault-tolerant features are present.\n4.1.5 Once the probabilities of flammable conditions and the probabilities of critical lightning strikes occurring within the fuel system are defined, an evaluation of the potential for the occurrence of a structural discrepancy within the fuel system can be performed. When the probability of lightning attachment to certain regions of the aeroplane is included in the compliance approach, applicants should use data from similar aeroplane configurations to substantiate any assumed strike attachment rate."
       },
       "score": 0.02669,
-      "rank": 2,
+      "rank": 3,
       "channel_scores": {
        "vector": 0.8355,
        "bm25": 6.8997
@@ -1150,7 +1229,7 @@
        "text": "(See AMC 25.581)\n(a)The aeroplane must be protected against catastrophic effects from lightning. (See CS 25.899 and AMC 25.581.)\n(b) For metallic components, compliance with sub-paragraph (a) of this paragraph may be shown by –\n(1) Bonding the components properly to the airframe; or\n(2) Designing the components so that a strike will not endanger the aeroplane.\n(c) For non-metallic components, compliance with sub-paragraph (a) of this paragraph may be shown by –\n(1) Designing the components to minimise the effect of a strike; or\n(2) Incorporating acceptable means of diverting the resulting electrical current so as not to endanger the aeroplane."
       },
       "score": 0.02599,
-      "rank": 3,
+      "rank": 4,
       "channel_scores": {
        "vector": 0.8363,
        "bm25": 6.3038
@@ -1179,7 +1258,7 @@
        "text": "(a) General. Each aeroplane must meet the trim requirements of this paragraph after being trimmed, and without further pressure upon, or movement of, either the primary controls or their corresponding trim controls by the pilot or the automatic pilot.\n(b) Lateral and directional trim. The aeroplane must maintain lateral and directional trim with the most adverse lateral displacement of the centre of gravity within the relevant operating limitations, during normally expected conditions of operation (including operation at any speed from 1·3 VSR1, to VMO/MMO).\n(c) Longitudinal trim. The aeroplane must maintain longitudinal trim during –\n(1) A climb with maximum continuous power at a speed not more than 1·3 VSR1, with the landing gear retracted, and the wing-flaps (i) retracted and (ii) in the take-off position;\n(2) Either a glide with power off at a speed not more than 1·3 VSR1, or an approach within the normal range of approach speeds appropriate to the weight and configuration with power settings corresponding to a 3° glidepath, whichever is the most severe, with the landing gear extended, the wing-flaps retracted and extended, and with the most unfavourable combination of centre of gravity position and weight approved for landing; and\n(3) Level flight at any speed from 1·3 VSR1, to VMO/MMO, with the landing gear and wing-flaps retracted, and from 1·3 VSR1 to VLE with the landing gear extended.\n(d) Longitudinal, directional, and lateral trim. The aeroplane must maintain longitudinal, directional, and lateral trim (and for lateral trim, the angle of bank may not exceed 5°) at 1·3 VSR1, during the climbing flight with –\n(1) The critical engine inoperative;\n(2) The remaining engines at maximum continuous power; and\n(3) The landing gear and wing-flaps retracted.\n(e) Aeroplanes with four or more engines. Each aeroplane with four or more engines must also maintain trim in rectilinear flight with the most unfavourable centre of gravity and at the climb speed, configuration, and power required by CS 25.123(a) for the purpose of establishing the en-route flight path with two engines inoperative."
       },
       "score": 0.01613,
-      "rank": 4,
+      "rank": 5,
       "channel_scores": {
        "vector": 0.8476
       },
@@ -1209,42 +1288,12 @@
        "text": "1. Analysis.\nThe applicant should perform an analysis that:\n(1) substantiates ice protection coverage in relation to chord length and span.\n(2) substantiates the ice protection system power density.\n(3) consider the effect of intercycle ice accretions and potential for propeller efficiency degradation for all flight phases.\n(4) assess the different propeller Ice Protection System failure modes which are not extremely improbable and leading to the:\n(i) highest propeller performance level degradation, and\n(ii) highest propeller vibration levels taking also into account possible ice shedding.\n(5) assess the impact of ice released by the propeller on the vibration levels, the adjacent components (if any) and the aircraft structure, both for normal operation and in the different propeller de-icing system failure modes. Similarity to prior designs with successful service histories in icing may be used to show compliance. A demonstration of similarity requires an evaluation of both system and installation differences. The applicant should show specific similarities in the areas of physical, functional, thermodynamic, pneumatic, and aerodynamic characteristics as well as in environmental exposure. The analysis should show that propeller installation, operation, and effect on the aeroplane’s performance and handling are equivalent to that of the same or similar propeller in the previously approved configuration. Differences should be evaluated for their effect on IPS functionality and on safe flight in icing. If there is uncertainty about the effects of the differences, the applicant should conduct additional tests and/or analysis as necessary and appropriate to resolve the open issues.\nFor showing compliance with the CS-25 certification specifications relative to SLD icing conditions represented by Appendix O, the applicant may use a comparative analysis. AMC 25.1420(f) provides guidance for comparative analysis.\n2. Compliance Tests.\n2.1 Surface temperature measurements should be made and monitored in dry air flight testing. These measurements are useful for correlating analytically predicted dry air temperatures with actual temperatures, and as a general indicator that the system is functioning and that each de-icer is heating. It is suggested that system current, brush block voltage (i.e., between each input brush and the ground brush) and system duty cycles be monitored to ensure that adequate power is applied to the de-icers.\n2.2 System operation should be checked throughout the full rotation speed range. and propeller cyclic pitch range expected during flight in icing. Additionally, if the propeller Ice Protection System is regulated based on different outside parameters such as temperature, then system operation should also be checked against those parameters. All significant vibrations should be investigated.\n2.3 The analysis assessing the effect of intercycle ice accretions and potential for propeller efficiency degradation should be adequately validated by tests.\n2.4 The Ice Protection System failure modes determined in 1.4 above should be adequately validated by tests.\n2.5 The applicant should consider the maximum temperatures a composite propeller blade may be subjected to when de-icers are energized. It may be useful to monitor de-icer bond-side temperatures. When performing this evaluation, the most critical conditions should be investigated (e.g., aeroplane on the ground; propellers not rotating) on a hot day with the system inadvertently energized.\n2.6 Shedding procedures and post failure procedures mentioned in the AFM should be demonstrated by test.\n3. Runback Ice.\nWater not evaporated by thermal ice protection systems and unfrozen water in near-freezing conditions (or in conditions when the freezing fraction is less than one) may run aft and form runback ice. This runback ice can then accumulate additional mass from direct impingement. Computer codes may be unable to estimate the characteristics of the runback water or resultant ice shapes (rivulets or thin layers), but some codes may be able to estimate the mass of the runback ice. Thus runback ice should be determined experimentally, or the mass determined by computer codes with assumptions about runback extent and thickness similar to those used successfully with prior models. The runback ice should be determined both for normal operation and for propeller Ice Protection System failure modes when not operating in the predefined cycles.\nThe applicant should consider potential hazards resulting from the loss of propeller performance, the increased vibration level and the runback ice shedding."
       },
       "score": 0.01587,
-      "rank": 5,
+      "rank": 6,
       "channel_scores": {
        "vector": 0.8467
       },
       "channel_ranks": {
        "vector": 3
-      }
-     },
-     {
-      "chunk": {
-       "chunk_id": "CS25-671",
-       "article_id": "CS 25.671",
-       "doc_type": "CS",
-       "title": "General",
-       "ref_article": null,
-       "subpart": "SUBPART D – DESIGN AND CONSTRUCTION",
-       "section": "CONTROL SYSTEMS",
-       "sub_part": null,
-       "amendment": "Amdt 25/24",
-       "amendments": [
-        "Amdt 25/18",
-        "Amdt 25/24"
-       ],
-       "ed_decision": "2020/001/R",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 375,
-       "page_end": 376,
-       "text": "(See AMC 25.671)\n(a) Each flight control system must operate with the ease, smoothness, and positiveness appropriate to its function. In addition, the flight control system shall be designed to continue to operate, respond appropriately to commands, and must not hinder aeroplane recovery, when the aeroplane is in any attitude or experiencing any flight dynamics parameter that could occur due to operating or environmental conditions.\n(b) Each element of each flight control system must be designed to minimise the probability of incorrect assembly that could result in the failure or malfunctioning of the system. Distinctive and permanent marking may be used where design means are impractical, taking into consideration the potential consequence of incorrect assembly.\n(c) The aeroplane must be shown by analysis, test, or both, to be capable of continued safe flight and landing after any of the following failures or jams in the flight control system within the normal flight envelope. In addition, it must be shown that the pilot can readily counteract the effects of any probable failure.\n(1) Any single failure, excluding failures of the type defined in CS 25.671(c)(3);\n(2) Any combination of failures not shown to be extremely improbable, excluding failures of the type defined in CS 25.671(c)(3); and\n(3) Any failure or event that results in a jam of a flight control surface or pilot control that is fixed in position due to a physical interference. The jam must be evaluated as follows:\n(i) The jam must be considered at any normally encountered position of the control surface, or pilot controls;\n(ii) The jam must be assumed to occur anywhere within the normal flight envelope and during any flight phase from take-off to landing; and\nIn the presence of a jam considered under this sub-paragraph, any additional failure conditions that could prevent continued safe flight and landing shall have a combined probability of 1/1 000 or less.\n(d) The aeroplane must be designed so that, if all engines fail at any time of the flight:\n(1) it is controllable in flight;\n(2) an approach can be made;\n(3) a flare to a landing, and a flare to a ditching can be achieved; and\n(4) during the ground phase, the aeroplane can be stopped.\n(e) The aeroplane must be designed to indicate to the flight crew whenever the primary control means is near the limit of control authority.\n(f) If the flight control system has multiple modes of operation, appropriate flight crew alerting must be provided whenever the aeroplane enters any mode that significantly changes or degrades the normal handling or operational characteristics of the aeroplane."
-      },
-      "score": 0.01562,
-      "rank": 6,
-      "channel_scores": {
-       "vector": 0.8453
-      },
-      "channel_ranks": {
-       "vector": 4
       }
      }
     ],
@@ -1254,44 +1303,56 @@
       "article_id": "CS 25.581(a)",
       "valid": true,
       "source_indices": [
-       3
+       4
       ]
      },
      {
-      "raw": "CS 25.581(b)(1)",
-      "article_id": "CS 25.581(b)(1)",
+      "raw": "CS 25.581(b)",
+      "article_id": "CS 25.581(b)",
       "valid": true,
       "source_indices": [
-       3
+       4
       ]
      },
      {
-      "raw": "CS 25.581(c)(1)",
-      "article_id": "CS 25.581(c)(1)",
+      "raw": "CS 25.581(c)",
+      "article_id": "CS 25.581(c)",
       "valid": true,
       "source_indices": [
-       3
+       4
       ]
      },
      {
-      "raw": "CS 25.581",
-      "article_id": "CS 25.581",
+      "raw": "CS 25.954",
+      "article_id": "CS 25.954",
       "valid": true,
       "source_indices": [
-       3
+       2
       ]
      },
      {
-      "raw": "CS 25.899",
-      "article_id": "CS 25.899",
-      "valid": false,
-      "source_indices": []
+      "raw": "CS 25.954(b)",
+      "article_id": "CS 25.954(b)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
      },
      {
-      "raw": "AMC 25.581",
-      "article_id": "AMC 25.581",
-      "valid": false,
-      "source_indices": []
+      "raw": "CS 25.954(c)",
+      "article_id": "CS 25.954(c)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
+     },
+     {
+      "raw": "CS 25.954(d)",
+      "article_id": "CS 25.954(d)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
      },
      {
       "raw": "AMC 25.954",
@@ -1299,29 +1360,31 @@
       "valid": true,
       "source_indices": [
        1,
-       2
-      ]
-     },
-     {
-      "raw": "CS 25.954(c)",
-      "article_id": "CS 25.954(c)",
-      "valid": false,
-      "source_indices": []
-     },
-     {
-      "raw": "[3]",
-      "article_id": "CS 25.581",
-      "valid": true,
-      "source_indices": [
        3
       ]
      },
      {
+      "raw": "[4]",
+      "article_id": "CS 25.581",
+      "valid": true,
+      "source_indices": [
+       4
+      ]
+     },
+     {
       "raw": "[2]",
-      "article_id": "AMC 25.954",
+      "article_id": "CS 25.954",
       "valid": true,
       "source_indices": [
        2
+      ]
+     },
+     {
+      "raw": "[3]",
+      "article_id": "AMC 25.954",
+      "valid": true,
+      "source_indices": [
+       3
       ]
      }
     ],
@@ -1336,7 +1399,7 @@
    "top_k": 6,
    "answer": {
     "question": "What are the bird strike requirements for the windshield?",
-    "text": "The windshield panes directly in front of the pilots, and their supporting structures, must withstand bird impact without penetration, using the bird impact conditions of CS 25.631 (CS 25.775(b) [3]). The question is in English, so the answer is in English.\n\n- **Bird impact conditions (CS 25.631 [1]):** The aeroplane must be designed to continue safe flight and landing after impact with a 4 lb bird, at a velocity relative to the bird equal to VC at sea level or 0.85 VC at 2438 m (8000 ft), whichever is more critical.\n- **Analysis-only compliance (CS 25.631 [1]):** Analysis alone is acceptable only if based on tests of sufficiently representative structures of similar design.\n- **Fragmentation hazard (CS 25.775(c) [3]):** Unless analysis or tests show the probability of a critical windshield fragmentation condition is low, the aeroplane must have a means to minimise the danger to pilots from flying fragments. This applies to cockpit panes that appear in the front view, are inclined 15° or more to the longitudinal axis, and have a part where fragmentation would be a hazard.\n- **Design guidance (AMC 25.631 [4]):** Essential items such as control system components and electrical equipment should, as far as practicable, not be installed immediately behind areas liable to be struck by birds. This is guidance, not a binding requirement.\n- **Bird and insect visibility (AMC 25.773(b)(4) [2]):** Guidance states that means of compliance for birds and insects should be proposed by the applicant, and that the Agency is not aware of any in-service occurrence of total loss of windshield visibility from bird or insect encounters.",
+    "text": "The windshield bird strike requirement is set by CS 25.775(b), which requires that windshield panes directly in front of the pilots, and their supporting structures, withstand bird impact without penetration, using the conditions in CS 25.631 (CS 25.775(b) [4]).\n\n- Bird impact condition (CS 25.631 [1]): a 4 lb bird, at the aeroplane velocity VC at sea level or 0·85 VC at 2438 m (8000 ft), whichever is more critical. Analysis alone is acceptable only if based on tests of sufficiently representative structures of similar design.\n- Flying fragments (CS 25.775(c) [4]): unless analysis or tests show the probability of a critical windshield fragmentation condition is low, the aeroplane must minimise danger to pilots from flying fragments due to bird impact, for each cockpit pane that appears in the front view, is inclined 15° or more to the longitudinal axis, and has a part where fragmentation is hazardous.\n- Loss of vision (CS 25.775(e) [4]): with loss of vision through any one front panel, one or more panels must remain usable for continued safe flight and landing.\n- Installation guidance (AMC 25.631 [5]): essential items such as control components and electrical equipment should, as far as practicable, not be installed immediately behind areas liable to be struck by birds.\n- Bird and insect encounters with pilot view (AMC 25.773(b)(4) [2]): the applicant should propose means of compliance; the Agency is not aware of any in-service total loss of windshield visibility from bird or insect encounters. This AMC is guidance, not binding.",
     "sources": [
      {
       "chunk": {
@@ -1403,6 +1466,42 @@
      },
      {
       "chunk": {
+       "chunk_id": "CS25-773",
+       "article_id": "CS 25.773",
+       "doc_type": "CS",
+       "title": "Pilot compartment view",
+       "ref_article": null,
+       "subpart": "SUBPART D – DESIGN AND CONSTRUCTION",
+       "section": "PERSONNEL AND CARGO ACCOMMODATIONS",
+       "sub_part": null,
+       "amendment": "Amdt 25/18",
+       "amendments": [
+        "Amdt 25/3",
+        "Amdt 25/4",
+        "Amdt 25/16",
+        "Amdt 25/18"
+       ],
+       "ed_decision": "2016/010/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 448,
+       "page_end": 450,
+       "text": "(See AMC 25.773)\n(a) Non-precipitation conditions. For non-precipitation conditions, the following apply:\n(1) Each pilot compartment must be arranged to give the pilots a sufficiently extensive, clear, and undistorted view, to enable them to safely perform any manoeuvres within the operating limitations of the aeroplane, including taxiing, take-off, approach and landing.\n(2) Each pilot compartment must be free of glare and reflection that could interfere with the normal duties of the minimum flight crew (established under CS 25.1523). This must be shown in day and night flight tests under non-precipitation conditions.\n(b) Precipitation conditions. For precipitation conditions, the following apply:\n(1) The aeroplane must have a means to maintain a clear portion of the windshield during precipitation conditions, sufficient for both pilots to have a sufficiently extensive view along the flight path in normal flight attitudes of the aeroplane. This means must be designed to function, without continuous attention on the part of the crew, in –\n(i) Heavy rain at speeds up to 1·5 VSR1, with lift and drag devices retracted; and\n(ii) The icing conditions specified in Appendix C and the following icing conditions specified in Appendix O, if certification for flight in icing conditions is sought (See AMC 25.773(b)(1)(ii)):\n(A) For aeroplanes certificated in accordance with CS 25.1420(a)(1), the icing conditions that the aeroplane is certified to safely exit following detection.\n(B) For aeroplanes certificated in accordance with CS 25.1420(a)(2), the icing conditions that the aeroplane is certified to safely operate in and the icing conditions that the aeroplane is certified to safely exit following detection.\n(C) For aeroplanes certificated in accordance with CS 25.1420(a)(3), all icing conditions.\n(2) No single failure of the systems used to provide the view required by sub-paragraph (b)(1) of this paragraph must cause the loss of that view by both pilots in the specified precipitation conditions.\n(3) The first pilot must have a window that:\n(i) is openable under the conditions prescribed in sub-paragraph (b)(1) of this paragraph when the cabin is not pressurised;\n(ii) provides the view specified in (b)(1); and\n(ii) gives sufficient protection from the elements against impairment of the pilot’s vision\n(4) The openable window specified in sub-paragraph (b)(3) of this paragraph need not be provided if it is shown that an area of the transparent surface will remain clear sufficient for at least one pilot to land the aeroplane safely in the event of -\n(i) Any system failure or combination of failures, which is not, Extremely Improbable in accordance with CS 25.1309, under the precipitation conditions specified in sub-paragraph (b)(1) of this paragraph.\n(ii) An encounter with severe hail, birds, or insects. (See AMC 25.773(b)(4))\n(c) Internal windshield and window fogging. The aeroplane must have a means to prevent fogging to the internal portions of the windshield and window panels over an area which would provide the visibility specified in sub-paragraph (a) of this paragraph under all internal and external ambient conditions, including precipitation conditions, in which the aeroplane is intended to be operated. (See AMC 25.773(c))\n(d) Fixed markers or other guides must be installed at each pilot station to enable the pilots to position themselves in their seats for an optimum combination of outside visibility and instrument scan. If lighted markers or guides are used they must comply with the requirements specified in CS 25.1381."
+      },
+      "score": 0.02703,
+      "rank": 3,
+      "channel_scores": {
+       "vector": 0.8317,
+       "bm25": 7.1599,
+       "parent_cs": 1.0
+      },
+      "channel_ranks": {
+       "vector": 14,
+       "bm25": 14,
+       "parent_cs": 3
+      }
+     },
+     {
+      "chunk": {
        "chunk_id": "CS25-775",
        "article_id": "CS 25.775",
        "doc_type": "CS",
@@ -1422,7 +1521,7 @@
        "text": "(See AMC 25.775)\n(a) Internal panes must be made of non-splintering material.\n(b) Windshield panes directly in front of the pilots in the normal conduct of their duties, and the supporting structures for these panes, must withstand, without penetration, the bird impact conditions specified in CS 25.631.\n(c) Unless it can be shown by analysis or tests that the probability of occurrence of a critical windshield fragmentation condition is of a low order, the aeroplane must have a means to minimise the danger to the pilots from flying windshield fragments due to bird impact. This must be shown for each transparent pane in the cockpit that –\n(1) Appears in the front view of the aeroplane;\n(2) Is inclined 15° or more to the longitudinal axis of the aeroplane; and\n(3) Has any part of the pane located where its fragmentation will constitute a hazard to the pilots.\n(d) The design of windshields and windows in pressurised aeroplanes must be based on factors peculiar to high altitude operation, including the effects of continuous and cyclic pressurisation loadings, the inherent characteristics of the material used, and the effects of temperatures and temperature differentials. The windshield and window panels must be capable of withstanding the maximum cabin pressure differential loads combined with critical aerodynamic pressure and temperature effects after any single failure in the installation or associated systems. It may be assumed that, after a single failure that is obvious to the flight crew (established under CS 25.1523), the cabin pressure differential is reduced from the maximum, in accordance with appropriate operating limitations, to allow continued safe flight of the aeroplane with a cabin pressure altitude of not more than 4572m (15 000 ft) (see AMC 25.775(d)).\n(e) The windshield panels in front of the pilots must be arranged so that, assuming the loss of vision through any one panel, one or more panels remain available for use by a pilot seated at a pilot station to permit continued safe flight and landing."
       },
       "score": 0.03089,
-      "rank": 3,
+      "rank": 4,
       "channel_scores": {
        "vector": 0.8342,
        "bm25": 15.3919
@@ -1451,7 +1550,7 @@
        "text": "Consideration should be given in the early stages of the design to the installation of items in essential services, such as control system components, and items which, if damaged, could cause a hazard, such as electrical equipment. As far as practicable, such items should not be installed immediately behind areas liable to be struck by birds."
       },
       "score": 0.03055,
-      "rank": 4,
+      "rank": 5,
       "channel_scores": {
        "vector": 0.8364,
        "bm25": 13.1255
@@ -1482,7 +1581,7 @@
        "text": "7. TESTS AND ANALYSIS. The windshield and window panels must be capable of withstanding the maximum cabin pressure differential loads combined with critical aerodynamic pressure and temperature effects for intact and single failure conditions in the installation of associated systems. When substantiation is shown by test evidence, the test apparatus should closely simulate the structural behaviour (e.g., deformation under pressure loads) of the aircraft mounting structure up to the ultimate load conditions. Analysis may be used if previous testing can validate it. The effects of the following material characteristics should be evaluated and accounted for in the design and test results: notch sensitivity, fatigue, crazing, aging effects, corrosion (degradation by fluids), temperature, UV degradation, material stability, creep, and the function and working life of the interlayer. An acceptable route for the strength substantiation of a windshield or window panel is set out below.\na. Ultimate Static Strength.\n(1) Conduct a detailed structural analysis using an appropriate structural analysis method to identify the highest stressed areas of the windshield or window panel. Subsequently confirm the structural analysis by subjecting a representatively mounted and instrumented windshield or window panel to ultimate load conditions. The panel should be subjected to the most adverse combinations of pressure loading, including the maximum internal pressure, external aerodynamic pressure, temperature effects, and where appropriate, flight loads.\n(2) Establish allowable strength values including allowance for material production variability, material characteristics, long term degradation, and environmental effects for each structural ply from relevant coupon or sub-component test evidence. Check the critical design case to ensure that the allowables are not exceeded by the design ultimate stresses.\n(3) In lieu of 7.a.(2) above, perform a test above ultimate pressure load to account for material production variability, material characteristics, long term degradation, and environmental effects. In lieu of a rational analysis substantiating the degree of increased loading above ultimate, a factor of 2.0 may be used (ultimate is defined as 1.5 times the pressure load defined in CS 25.365(d)). A separate test fixture may be needed to preclude loading the airframe above ultimate capability.\nb. Fatigue. Conventional windshield and window panel materials exhibit good intrinsic fatigue resistance properties, but the variability in fatigue life is greater than that in aircraft quality metals. Thus a conventional cyclic fatigue test, but of extended duration, may be used to cover this variability. Testing at an elevated stress level for one aircraft lifetime could also give the necessary assurance of reliability. These approaches require consideration of the endurance of the metal parts of the mounting structure. Another approach that may be used in lieu of testing is to maintain the maximum working stresses in the windshield and window panel below values at which fatigue will occur. The maximum working stress level over the complete panel assembly should be shown by supporting evidence not to exceed values consistent with the avoidance of fatigue and stress crazing, considering deterioration resulting from weathering, minor damage and scratching in service, and use of cleaner fluids, etc. Fatigue resistance of the mounting structure should be covered separately as part of the fuselage fatigue substantiation.\nc. Fail-Safe. Fail-safe strength capability of the windshield and window panels should be demonstrated after any single failure in the installation or associated systems. The demonstration should account for material characteristics and variability in service material degradation, critical temperature effects, maximum cabin differential pressure, and critical external aerodynamic pressure. The requirements of CS 25.571 for the windshield or window panels may be met by showing compliance with the fail-safe criteria in this AMC. Other single failures (besides the windshield and window panels) in the installation or associated systems should also be considered. An acceptable approach for demonstrating compliance is defined by the following method:\n(1) Conduct an analysis to establish the critical main pressure bearing ply.\n(2) To account for the dynamic effects of a ply failure, test the representatively mounted windshield and window panel by suddenly failing the critical ply under the maximum cabin differential pressure (maximum relief valve setting) combined with the critical external aerodynamic pressure with critical temperature effects included.\n(a) For windshield and window panel failures obvious to the flightcrew, the test pressure may be reduced after initial critical pane failure to account for crew action defined in the flight manual procedures. The failed windshield or window panel should withstand this reduced pressure for the period of time that would be required to complete the flight."
       },
       "score": 0.03037,
-      "rank": 5,
+      "rank": 6,
       "channel_scores": {
        "vector": 0.8476,
        "bm25": 9.1654
@@ -1491,40 +1590,17 @@
        "vector": 3,
        "bm25": 9
       }
-     },
-     {
-      "chunk": {
-       "chunk_id": "AMC25-775-d-b-2",
-       "article_id": "AMC 25.775(d)",
-       "doc_type": "AMC",
-       "title": "Windshields and windows",
-       "ref_article": "CS 25.775",
-       "subpart": "SUBPART D – DESIGN AND CONSTRUCTION",
-       "section": "PERSONNEL AND CARGO ACCOMMODATIONS",
-       "sub_part": "(b)",
-       "amendment": "Amdt 25/27",
-       "amendments": [
-        "Amdt 25/27"
-       ],
-       "ed_decision": "2021/015/R",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 460,
-       "page_end": 461,
-       "text": "(b) For windshield and window panel failures, which would not be obvious to a flightcrew, the test pressure should be held for a time sufficient to account for the remaining period of flight. During the period of time when the test pressure is held, the effects of creep (if creep could occur) should be considered.\n(3) Check the fail-safe stresses in all intact structural plies determined in 7c(2) to ensure that they do not exceed the material allowables developed to account for material production variability, material characteristics, long term degradation, and environmental effects.\n(4) In lieu of 7c(3) above, to account for material production variability, material characteristics, long term degradation, and environmental effects, additional fail-safe testing of the windshield and window panel to loads above the fail-safe loads following the procedures defined in 7c(2) above should be conducted. In lieu of a rational analysis substantiating the degree of increased loading, a factor may be used, as shown in the table below. The factored loads should be applied after the failure of the critical ply. A separate test fixture may be needed to preclude loading the airframe above ultimate capability. The panel tested in 7c(2) may be used for this test.\n(5) Load Factors (applied after the failure of the critical ply):\nMaterial Factor Glass 2.0 Stretched Acrylic 2.0 Cast Acrylic 4.0 Polycarbonate 4.0\n(6) Other single failures in the installation or the associated systems as they affect the transparency should also be addressed. Such failures include broken fasteners, cracked mounting components, and malfunctions in windshield heat systems.\n8. OTHER FAILURE CONDITIONS THAT MAY HAVE STRUCTURAL EFFECTS\nAMC 25.1309, point 10(c) ‘Considerations When Assessing Failure Condition Effects’, states that the applicant should evaluate the severity of failure conditions, considering the effects that potential or consequential effects on structural integrity may have on the aeroplane.\nTherefore, the applicant should carefully consider the potential effects on the windshield structural integrity when assessing any failure condition in windshield-related systems (e.g. windshield heating systems).\nUnless otherwise shown, the applicant should classify as at least hazardous a system failure condition that leads to a structural failure that could result in partial or complete loss of a windshield.\nIn addition, it is reminded that CS 25.365(e)(3) requires the applicant to consider the maximum compartment opening, caused by aeroplane or equipment failures (e.g. windshield failures), that is not shown to be extremely improbable.\nService experience has shown that failure or deterioration of windshield installation components (e.g. a degraded seal), combined with environmental conditions (e.g. water accumulation or moisture ingress) or with manufacturing/installation issues, may lead to failure of other components of windshield-related systems (e.g. degradation of, or damage to, the insulation of a heating-system wire). The combination of such failures may lead to a malfunction or failure of the related system, which may cause a structural failure that could result in the partial or complete loss of the windshield or the loss of transparency of the windshield.\nTherefore, the applicant should pay attention to common causes of failures when installing windshields and related systems or components, and to the contribution of such common causes to cascading failures. The applicant should identify through common cause analysis appropriate design, manufacturing, installation, and maintenance precautions to mitigate the risk of any failure condition adversely affecting systems or components, which may directly or indirectly lead to a structural failure that could result in the partial or complete loss of the windshield or the loss of transparency of the windshield (refer to AMC 25.1309, Appendix 1)."
-      },
-      "score": 0.02899,
-      "rank": 6,
-      "channel_scores": {
-       "vector": 0.8347,
-       "bm25": 8.9695
-      },
-      "channel_ranks": {
-       "vector": 8,
-       "bm25": 10
-      }
      }
     ],
     "citations": [
+     {
+      "raw": "CS 25.775(b)",
+      "article_id": "CS 25.775(b)",
+      "valid": true,
+      "source_indices": [
+       4
+      ]
+     },
      {
       "raw": "CS 25.631",
       "article_id": "CS 25.631",
@@ -1534,19 +1610,19 @@
       ]
      },
      {
-      "raw": "CS 25.775(b)",
-      "article_id": "CS 25.775(b)",
-      "valid": true,
-      "source_indices": [
-       3
-      ]
-     },
-     {
       "raw": "CS 25.775(c)",
       "article_id": "CS 25.775(c)",
       "valid": true,
       "source_indices": [
-       3
+       4
+      ]
+     },
+     {
+      "raw": "CS 25.775(e)",
+      "article_id": "CS 25.775(e)",
+      "valid": true,
+      "source_indices": [
+       4
       ]
      },
      {
@@ -1554,7 +1630,7 @@
       "article_id": "AMC 25.631",
       "valid": true,
       "source_indices": [
-       4
+       5
       ]
      },
      {
@@ -1566,11 +1642,11 @@
       ]
      },
      {
-      "raw": "[3]",
+      "raw": "[4]",
       "article_id": "CS 25.775",
       "valid": true,
       "source_indices": [
-       3
+       4
       ]
      },
      {
@@ -1582,11 +1658,11 @@
       ]
      },
      {
-      "raw": "[4]",
+      "raw": "[5]",
       "article_id": "AMC 25.631",
       "valid": true,
       "source_indices": [
-       4
+       5
       ]
      },
      {
@@ -1609,7 +1685,7 @@
    "top_k": 6,
    "answer": {
     "question": "Quelle altitude cabine maximale la pressurisation doit-elle garantir ?",
-    "text": "La pressurisation doit garantir une altitude cabine ne dépassant pas 2438 m (8000 ft) à l'altitude maximale de fonctionnement de l'avion en conditions normales d'exploitation (CS 25.841(a) [1]).\n\n- Il s'agit d'une exigence contraignante (« must ») de la CS 25.841(a) [1].\n- Si la certification pour une exploitation au-dessus de 7620 m (25 000 ft) est demandée, l'avion doit pouvoir maintenir une altitude cabine ne dépassant pas 4572 m (15 000 ft) en cas de défaillance ou de dysfonctionnement raisonnablement probable du système de pressurisation (CS 25.841(a) [1]).\n- L'AMC 25.1309 ou d'autres moyens acceptables de conformité ne sont pas présents dans les extraits fournis, donc aucune indication de moyen acceptable n'est donnée pour ce point.",
+    "text": "La pressurisation doit garantir une altitude cabine maximale de 2438 m (8000 ft) à l'altitude opérationnelle maximale de l'avion en conditions d'exploitation normales (CS 25.841(a) [1]).\n\n- Il s'agit d'une exigence (CS, « doit ») [1].\n- Si la certification pour une exploitation au-delà de 7620 m (25 000 ft) est demandée, l'avion doit pouvoir maintenir une altitude cabine d'au plus 4572 m (15 000 ft) en cas de défaillance ou de dysfonctionnement raisonnablement probable du système de pressurisation (CS 25.841(a) [1]).",
     "sources": [
      {
       "chunk": {
@@ -1678,6 +1754,38 @@
      },
      {
       "chunk": {
+       "chunk_id": "CS25-783-part-1",
+       "article_id": "CS 25.783",
+       "doc_type": "CS",
+       "title": "Fuselage Doors",
+       "ref_article": null,
+       "subpart": "SUBPART D – DESIGN AND CONSTRUCTION",
+       "section": "PERSONNEL AND CARGO ACCOMMODATIONS",
+       "sub_part": "part 1",
+       "amendment": "Amdt 25/18",
+       "amendments": [
+        "Amdt 25/4",
+        "Amdt 25/18"
+       ],
+       "ed_decision": "2016/010/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 464,
+       "page_end": 466,
+       "text": "(See AMC 25.783)\n(a) General. This paragraph applies to fuselage doors, which includes all doors, hatches, openable windows, access panels, covers, etc., on the exterior of the fuselage that do not require the use of tools to open or close. This also applies to each door or hatch through a pressure bulkhead, including any bulkhead that is specifically designed to function as a secondary bulkhead under the prescribed failure conditions of CS-25. These doors must meet the requirements of this paragraph, taking into account both pressurised and unpressurised flight, and must be designed as follows:\n(1) Each door must have means to safeguard against opening in flight as a result of mechanical failure, or failure of any single structural element.\n(2) Each door that could be a hazard if it unlatches must be designed so that unlatching during pressurised and unpressurised flight from the fully closed, latched, and locked condition is extremely improbable. This must be shown by safety analysis.\n(3) Each element of each door operating system must be designed or, where impracticable, distinctively and permanently marked, to minimise the probability of incorrect assembly and adjustment that could result in a malfunction.\n(4) All sources of power that could initiate unlocking or unlatching of any door must be automatically isolated from the latching and locking systems prior to flight and it must not be possible to restore power to the door during flight.\n(5) Each removable bolt, screw, nut, pin, or other removable fastener must meet the locking requirements of CS 25.607.\n(6) Certain doors, as specified by CS 25.807(h), must also meet the applicable requirements of CS 25.809 through CS 25.812 for emergency exits.\n(b) Opening by persons. There must be a means to safeguard each door against opening during flight due to inadvertent action by persons. In addition, for each door that could be a hazard, design precautions must be taken to minimise the possibility for a person to open the door intentionally during flight. If these precautions include the use of auxiliary devices, those devices and their controlling systems must be designed so that:\n(1) no single failure will prevent more than one exit from being opened, and\n(2) failures that would prevent opening of any exit after landing must not be more probable than remote.\n(c) Pressurisation prevention means. There must be a provision to prevent pressurisation of the aeroplane to an unsafe level if any door subject to pressurisation is not fully closed, latched, and locked.\n(1) The provision must be designed to function after any single failure, or after any combination of failures not shown to be extremely improbable.\n(2) Doors that meet the conditions described in sub-paragraph (h) of this paragraph are not required to have a dedicated pressurisation prevention means if, from every possible position of the door, it will remain open to the extent that it prevents pressurisation or safely close and latch as pressurisation takes place. This must also be shown with any single failure and malfunction except that:\n(i) with failures or malfunctions in the latching mechanism, it need not latch after closing, and\n(ii) with jamming as a result of mechanical failure or blocking debris, the door need not close and latch if it can be shown that the pressurisation loads on the jammed door or mechanism would not result in an unsafe condition.\n(d) Latching and locking. The latching and locking mechanisms must be designed as follows:\n(1) There must be a provision to latch each door.\n(2) The latches and their operating mechanism must be designed so that, under all aeroplane flight and ground loading conditions, with the door latched, there is no force or torque tending to unlatch the latches. In addition, the latching system must include a means to secure the latches in the latched position. This means must be independent of the locking system.\n(3) Each door subject to pressurisation, and for which the initial opening movement is not inward, must:\n(i) have an individual lock for each latch;\n(ii) have the lock located as close as practicable to the latch; and\n(iii) be designed so that, during pressurised flight, no single failure in the locking system would prevent the locks from restraining the latches necessary to secure the door.\n(4) Each door for which the initial opening movement is inward, and unlatching of the door could result in a hazard, must have a locking means to prevent the latches from becoming disengaged. The locking means must ensure sufficient latching to prevent opening of the door even with a single failure of the latching mechanism.\n(5) It must not be possible to position the lock in the locked position if the latch and the latching mechanism are not in the latched position.\n(6) It must not be possible to unlatch the latches with the locks in the locked position. Locks must be designed to withstand the limit loads resulting from:\n(i) the maximum operator effort when the latches are operated manually;\n(ii) the powered latch actuators, if installed; and\n(iii) the relative motion between the latch and the structural counterpart.\n(7) Each door for which unlatching would not result in a hazard is not required to have a locking mechanism meeting the requirements of sub-paragraphs (d)(3) through (d)(6) of this paragraph.\n(8) A door that could result in a hazard if not closed, must have means to prevent the latches from being moved to the latched position unless it can be shown that a door that is not closed would be clearly evident before flight."
+      },
+      "score": 0.01429,
+      "rank": 3,
+      "channel_scores": {
+       "bm25": 16.8217,
+       "parent_cs": 1.0
+      },
+      "channel_ranks": {
+       "bm25": 10,
+       "parent_cs": 3
+      }
+     },
+     {
+      "chunk": {
        "chunk_id": "AMCNo2-to-CS-25-101-c-part-2",
        "article_id": "AMC No. 2 to CS 25.101(c)",
        "doc_type": "AMC",
@@ -1695,7 +1803,7 @@
        "text": "i. The data show that the behaviour of thrust and limiting parameters versus ambient temperature can be predicted accurately; and\nii. Analysis based upon the test data shows that the propulsion system will operate at rated thrust without exceeding propulsion system limits.\n1.2.2 Extrapolation of propulsion system performance data to 915 m (3,000 feet) above the highest airport altitude tested (up to the maximum takeoff airport altitude to be approved) is acceptable, provided the supporting data, including flight test and propulsion system operations data (e.g., engine and propeller control, limits exceedence, and surge protection devices scheduling), substantiates the proposed extrapolation procedures. Considerations for extrapolation depend upon an applicant's determination, understanding, and substantiation of the critical operating modes of the propulsion system. This understanding includes a determination and quantification of the effects that propulsion system installation and variations in ambient conditions have on these modes.\n2 Expansion of Takeoff and Landing Data for a Range of Airport Elevations.\n2.1 These guidelines are applicable to expanding aeroplane Flight Manual takeoff and landing data above and below the altitude at which the aeroplane takeoff and landing performance tests are conducted.\n2.2 With installed propulsion system performance characteristics that have been adequately defined and verified, aeroplane takeoff and landing performance data obtained at one field elevation may be extrapolated to higher and lower altitudes within the limits of the operating envelope without applying additional performance conservatisms. It should be noted, however, that extrapolation of the propulsion system data used in the determination and validation of propulsion system performance characteristics is typically limited to 915 m (3,000 feet) above the highest altitude at which propulsion system parameters were evaluated for the pertinent power/thrust setting. (See paragraph 1 of this AMC for more information on an acceptable means of establishing and verifying installed propulsion system performance characteristics.)\n2.3 Note that certification testing for operation at airports that are above 2438 m (8,000 feet) should also include functional tests of the cabin pressurisation system. Consideration should be given to any other systems whose operation may be sensitive to, or dependent upon airport altitude, such as: engine and APU starting, passenger oxygen, autopilot, autoland, autothrottle system thrust set/operation.\""
       },
       "score": 0.03062,
-      "rank": 3,
+      "rank": 4,
       "channel_scores": {
        "vector": 0.8431,
        "bm25": 17.3158
@@ -1703,6 +1811,36 @@
       "channel_ranks": {
        "vector": 2,
        "bm25": 9
+      }
+     },
+     {
+      "chunk": {
+       "chunk_id": "CS25-101",
+       "article_id": "CS 25.101",
+       "doc_type": "CS",
+       "title": "General",
+       "ref_article": null,
+       "subpart": "SUBPART B – FLIGHT",
+       "section": "PERFORMANCE",
+       "sub_part": null,
+       "amendment": "Amdt 25/18",
+       "amendments": [
+        "Amdt 25/2",
+        "Amdt 25/18"
+       ],
+       "ed_decision": "2016/010/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 108,
+       "page_end": 108,
+       "text": "(See AMC 25.101)\n(a) Unless otherwise prescribed, aeroplanes must meet the applicable performance requirements of this Subpart for ambient atmospheric conditions and still air.\n(b) The performance, as affected by engine power or thrust, must be based on the following relative humidities:\n(1) 80%, at and below standard temperatures; and\n(2) 34%, at and above standard temperatures plus 28°C (50°F).\nBetween these two temperatures, the relative humidity must vary linearly.\n(c) The performance must correspond to the propulsive thrust available under the particular ambient atmospheric conditions, the particular flight condition, and the relative humidity specified in sub-paragraph (b) of this paragraph. The available propulsive thrust must correspond to engine power or thrust, not exceeding the approved power or thrust, less –\n(1) Installation losses; and\n(2) The power or equivalent thrust absorbed by the accessories and services appropriate to the particular ambient atmospheric conditions and the particular flight condition. (See AMCs No 1 and No 2 to CS 25.101(c).)\n(d) Unless otherwise prescribed, the applicant must select the take-off, en-route, approach, and landing configuration for the aeroplane.\n(e) The aeroplane configurations may vary with weight, altitude, and temperature, to the extent they are compatible with the operating procedures required by sub-paragraph (f) of this paragraph.\n(f) Unless otherwise prescribed, in determining the accelerate-stop distances, take-off flight paths, take-off distances, and landing distances, changes in the aeroplane’s configuration, speed, power, and thrust, must be made in accordance with procedures established by the applicant for operation in service.\n(g) Procedures for the execution of balked landings and missed approaches associated with the conditions prescribed in CS 25.119 and 25.121(d) must be established. (See AMC 25.101(g))\n(h) The procedures established under sub-paragraphs (f) and (g) of this paragraph must –\n(1) Be able to be consistently executed in service by crews of average skill,\n(2) Use methods or devices that are safe and reliable, and\n(3) Include allowance for any time delays in the execution of the procedures, that may reasonably be expected in service. (See AMC 25.101(h)(3).)\n(i) The accelerate-stop and landing distances prescribed in CS 25.109 and 25.125, respectively, must be determined with all the aeroplane wheel brake assemblies at the fully worn limit of their allowable wear range. (See AMC 25.101(i).)"
+      },
+      "score": 0.0,
+      "rank": 5,
+      "channel_scores": {
+       "parent_cs": 1.0
+      },
+      "channel_ranks": {
+       "parent_cs": 5
       }
      },
      {
@@ -1726,7 +1864,7 @@
        "text": "(a) Each instrument with static air case connections must be vented to the outside atmosphere through an appropriate piping system.\n(b) Each static port must be designed and located so that:\n(1) the static pressure system performance is least affected by airflow variation, or by moisture or other foreign matter, and\n(2) the correlation between air pressure in the static pressure system and true ambient atmospheric static pressure is not changed when the aeroplane is exposed to icing conditions. The static pressure system shall comply with CS 25.1324.\n(c) The design and installation of the static pressure system must be such that –\n(1) Positive drainage of moisture is provided; chafing of the tubing and excessive distortion or restriction at bends in the tubing is avoided; and the materials used are durable, suitable for the purpose intended, and protected against corrosion; and\n(2) It is airtight except for the port into the atmosphere. A proof test must be conducted to demonstrate the integrity of the static pressure system in the following manner:\n(i) Unpressurised aeroplanes. Evacuate the static pressure system to a pressure differential of approximately 33.86 HPa, (1 inch of mercury) or to a reading on the altimeter, 305 m (1 000 ft) above the aeroplane elevation at the time of the test. Without additional pumping for a period of 1 minute, the loss of indicated altitude must not exceed 30 m (100 ft) on the altimeter.\n(ii) Pressurised aeroplanes. Evacuate the static pressure system until pressure differential equivalent to the maximum cabin pressure differential for which the aeroplane is type certificated is achieved. Without additional pumping for a period of 1 minute, the loss of indicated altitude must not exceed 2% of the equivalent altitude of the maximum cabin differential pressure or 30 m (100 ft), whichever is greater.\n(d) Each pressure altimeter must be approved and must be calibrated to indicate pressure altitude in a standard atmosphere, with a minimum practicable calibration error when the corresponding static pressures are applied.\n(e) Each system must be designed and installed so that the error in indicated pressure altitude, at sea-level, with a standard atmosphere, excluding instrument calibration error, does not result in an error of more than ±9 m (±30 ft) per 185 km/hr (100 knots) speed for the appropriate configuration in the speed range between 1·23 VSR0 with wing-flaps extended and 1·7 VSR1 with wing-flaps retracted. However, the error need not be less than ±9 m (±30 ft).\n(f) If an altimeter system is fitted with a device that provides corrections to the altimeter indication, the device must be designed and installed in such manner that it can be bypassed when it malfunctions, unless an alternate altimeter system is provided. Each correction device must be fitted with a means for indicating the occurrence of reasonably probable malfunctions, including power failure, to the flight crew. The indicating means must be effective for any cockpit lighting condition likely to occur.\n(g) Except as provided in sub-paragraph (h) of this paragraph, if the static pressure system incorporates both a primary and an alternate static pressure source, the means for selecting one or the other source must be designed so that –\n(1) When either source is selected, the other is blocked off; and\n(2) Both sources cannot be blocked off simultaneously.\n(h) For un-pressurised aeroplanes, sub-paragraph (g)(1) of this paragraph does not apply if it can be demonstrated that the static pressure system calibration, when either static pressure source is selected, is not changed by the other static pressure source being open or blocked."
       },
       "score": 0.03031,
-      "rank": 4,
+      "rank": 6,
       "channel_scores": {
        "vector": 0.8331,
        "bm25": 19.0918
@@ -1734,64 +1872,6 @@
       "channel_ranks": {
        "vector": 5,
        "bm25": 7
-      }
-     },
-     {
-      "chunk": {
-       "chunk_id": "CS25-1443",
-       "article_id": "CS 25.1443",
-       "doc_type": "CS",
-       "title": "Minimum mass flow of supplemental oxygen",
-       "ref_article": null,
-       "subpart": "SUBPART F – EQUIPMENT",
-       "section": "MISCELLANEOUS EQUIPMENT",
-       "sub_part": null,
-       "amendment": null,
-       "amendments": [],
-       "ed_decision": "2003/2/RM",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 1079,
-       "page_end": 1080,
-       "text": "(a) If continuous flow equipment is installed for use by flight-crew members, the minimum mass flow of supplemental oxygen required for each crew member may not be less than the flow required to maintain, during inspiration, a mean tracheal oxygen partial pressure of 149 mmHg when breathing 15 litres per minute, BTPS, and with a maximum tidal volume of 700 cm3 with a constant time interval between respirations.\n(b) If demand equipment is installed for use by flight-crew members, the minimum mass flow of supplemental oxygen required for each crew member may not be less than the flow required to maintain, during inspiration, a mean tracheal oxygen partial pressure of 122 mmHg, up to and including a cabin pressure altitude of 10668 m (35 000 ft), and 95% oxygen between cabin pressure altitudes of 10668 m (35 000) and 12192 m (40 000 ft), when breathing 20 litres per minute BTPS. In addition, there must be means to allow the crew to use undiluted oxygen at their discretion.\n(c) For passengers and cabin crew members, the minimum mass flow of supplemental oxygen required for each person at various cabin pressure altitudes may not be less than the flow required to maintain, during inspiration and while using the oxygen equipment (including masks) provided, the following mean tracheal oxygen partial pressures:\n(1) At cabin pressure altitudes above 3048 m (10 000 ft) up to and including 5639 m (18,500 ft), a mean tracheal oxygen partial pressure of 100 mmHg when breathing 15 litres per minute, BTPS, and with a tidal volume of 700 cm3 with a constant time interval between respirations.\n(2) At cabin pressure altitudes above 5639 m (18 500 ft) up to and including 12192 m (40,000 ft), a mean tracheal oxygen partial pressure of 83·8 mmHg when breathing 30 litres per minute, BTPS, and with a tidal volume of 1100 cm3 with a constant time interval between respirations.\n(d) If first-aid oxygen equipment is installed, the minimum mass flow of oxygen to each user may not be less than 4 litres per minute, STPD. However, there may be a means to decrease this flow to not less than 2 litres per minute, STPD, at any cabin altitude. The quantity of oxygen required is based upon an average flow rate of 3 litres per minute per person for whom first-aid oxygen is required.\n(e) If portable oxygen equipment is installed for use by crew members, the minimum mass flow of supplemental oxygen is the same as specified in sub-paragraph (a) or (b) of this paragraph, whichever is applicable."
-      },
-      "score": 0.02879,
-      "rank": 5,
-      "channel_scores": {
-       "vector": 0.8247,
-       "bm25": 18.4361
-      },
-      "channel_ranks": {
-       "vector": 11,
-       "bm25": 8
-      }
-     },
-     {
-      "chunk": {
-       "chunk_id": "CS25-843",
-       "article_id": "CS 25.843",
-       "doc_type": "CS",
-       "title": "Tests for pressurised cabins",
-       "ref_article": null,
-       "subpart": "SUBPART D – DESIGN AND CONSTRUCTION",
-       "section": "PRESSURISATION",
-       "sub_part": null,
-       "amendment": null,
-       "amendments": [],
-       "ed_decision": "2003/2/RM",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 540,
-       "page_end": 540,
-       "text": "(a) Strength test. The complete pressurised cabin, including doors, windows, and valves, must be tested as a pressure vessel for the pressure differential specified in CS 25.365(d).\n(b) Functional tests. The following functional tests must be performed:\n(1) Tests of the functioning and capacity of the positive and negative pressure differential valves, and of the emergency release valve, to simulate the effects of closed regulator valves.\n(2) Tests of the pressurisation system to show proper functioning under each possible condition of pressure, temperature, and moisture, up to the maximum altitude for which certification is requested.\n(3) Flight tests, to show the performance of the pressure supply, pressure and flow regulators, indicators, and warning signals, in steady and stepped climbs and descents at rates corresponding to the maximum attainable within the operating limitations of the aeroplane, up to the maximum altitude for which certification is requested.\n(4) Tests of each door and emergency exit, to show that they operate properly after being subjected to the flight tests prescribed in sub-paragraph (b)(3) of this paragraph."
-      },
-      "score": 0.02837,
-      "rank": 6,
-      "channel_scores": {
-       "vector": 0.8204,
-       "bm25": 28.5847
-      },
-      "channel_ranks": {
-       "vector": 20,
-       "bm25": 3
       }
      }
     ],
@@ -1803,12 +1883,6 @@
       "source_indices": [
        1
       ]
-     },
-     {
-      "raw": "AMC 25.1309",
-      "article_id": "AMC 25.1309",
-      "valid": false,
-      "source_indices": []
      },
      {
       "raw": "[1]",
@@ -1830,7 +1904,7 @@
    "top_k": 6,
    "answer": {
     "question": "Quelle est la procédure de dégivrage au sol d'un A320 ?",
-    "text": "Je ne trouve pas cette information dans la documentation indexée. Les extraits concernent le dégivrage des hélices en vol (CS 25.929, AMC 25.929(a)) et d'autres sujets, mais aucune procédure de dégivrage au sol d'un A320 n'y figure.",
+    "text": "Je ne trouve pas cette information dans la documentation indexée. Les extraits concernent le dégivrage des hélices en vol (CS 25.929) et des aspects liés à la givrage en vol (AMC 25.21(g) Appendix 1), mais ne décrivent aucune procédure de dégivrage au sol pour un A320.",
     "sources": [
      {
       "chunk": {
@@ -1888,10 +1962,12 @@
       "score": 0.01639,
       "rank": 2,
       "channel_scores": {
-       "bm25": 7.9922
+       "bm25": 7.9922,
+       "parent_cs": 1.0
       },
       "channel_ranks": {
-       "bm25": 1
+       "bm25": 1,
+       "parent_cs": 2
       }
      },
      {
@@ -1925,6 +2001,36 @@
      },
      {
       "chunk": {
+       "chunk_id": "CS25-954",
+       "article_id": "CS 25.954",
+       "doc_type": "CS",
+       "title": "Fuel system lightning protection",
+       "ref_article": null,
+       "subpart": "SUBPART E – POWERPLANT",
+       "section": "FUEL SYSTEM",
+       "sub_part": null,
+       "amendment": "Amdt 25/26",
+       "amendments": [
+        "Amdt 25/18",
+        "Amdt 25/26"
+       ],
+       "ed_decision": "2020/024/R",
+       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
+       "page_start": 622,
+       "page_end": 623,
+       "text": "(See AMC 25.954)\n(a) For the purposes of this paragraph—\n(1) A critical lightning strike is a lightning strike that attaches to the aeroplane in a location that, when combined with the failure of any design feature or structure, could create an ignition source.\n(2) A fuel system includes any component within either the fuel tank structure or the fuel tank systems, and any aeroplane structure or system components that penetrate, connect to, or are located within a fuel tank.\n(b) The design and installation of a fuel system must prevent catastrophic fuel vapour ignition due to lightning and its effects, including:\n(1) Direct lightning strikes to areas having a high probability of stroke attachment;\n(2) Swept lightning strokes to areas where swept strokes are highly probable; and\n(3) Lightning-induced or conducted electrical transients.\n(c) To comply with subparagraph (b) of this paragraph, catastrophic fuel vapour ignition must be extremely improbable, taking into account the flammability, critical lightning strikes, and failures within the fuel system.\n(d) To protect design features that prevent catastrophic fuel vapour ignition caused by lightning, the type design must include critical design configuration control limitations (CDCCLs) identifying those features and providing information to protect them. To ensure the continued effectiveness of those design features, the type design must also include inspection and test procedures, intervals between repetitive inspections and tests, and mandatory replacement times for those design features used in demonstrating compliance with subparagraph (b) of this paragraph. The applicant must include the information required by this subparagraph in the Airworthiness Limitations Section of the Instructions for Continued Airworthiness required by CS 25.1529."
+      },
+      "score": 0.0,
+      "rank": 4,
+      "channel_scores": {
+       "parent_cs": 1.0
+      },
+      "channel_ranks": {
+       "parent_cs": 4
+      }
+     },
+     {
+      "chunk": {
        "chunk_id": "AMC25-21-g-Appendix-1-part-19",
        "article_id": "AMC 25.21(g)",
        "doc_type": "AMC",
@@ -1949,7 +2055,7 @@
        "text": "A1.2.1.3 For holding ice, the applicant should determine the effect of a 45-minute hold in continuous maximum icing conditions. The analysis should assume that the aeroplane remains in a rectangular “race track” pattern, with all turns being made within the icing cloud. Therefore, no horizontal extent correction should be used for this analysis. For some previous aeroplane certification programs, the maximum pinnacle height was limited to 75 mm (3 inches). This method of compliance may continue to be accepted for follow-on products if service experience has been satisfactory, and the designs are similar enough to conclude that the previous experience is applicable. The applicant should substantiate the critical mean effective drop diameter, liquid water content, and temperature that result in the formation of an ice accretion that is critical to the aeroplane’s performance and handling qualities. The shape and texture of the ice are important and should be agreed with the Agency. A1.2.1.4 For protected parts, the ice protection systems are normally assumed to be operative. However, the applicant should consider the effect of ice accretion on the protected surfaces that result from:\na. The rest time of a de-icing cycle. Performance may be established on the basis of a representative intercycle ice accretion for normal operation of the de-icing system (consideration should also be given to the effects of any residual ice accretion that is not shed.) The average drag increment determined over the de-icing cycle may be used for performance calculations.\nb. Runback ice which occurs on or downstream of the protected surface.\nc. Ice accretion prior to activation and normal operation of the ice protection system (see paragraph A1.2.3, below).\nA1.2.2 Take-off phase.\nA1.2.2.1 For both unprotected and protected parts, the ice accretion identified in Appendix C and Appendix O to CS-25 for the take-off phase may be determined by calculation, assuming the following:\n— aerofoils, control surfaces and, if applicable, propellers are free from frost, snow, or ice at the start of the take-off;\n— the ice accretion starts at the end of the take-off distance\n— the critical ratio of thrust/power-to-weight;\n— failure of the critical engine occurs at VEF; and\n— flight crew activation of the ice protection system in accordance with an AFM procedure, except that after commencement of the take-off roll no flight crew action to activate the ice protection system should be assumed to occur until the aeroplane is 122 m (400 ft) above the take-off surface.\nA1.2.2.2 The ice accretions identified in Appendix C and Appendix O to CS-25 for the take-off phase are:\n— \"Take-off ice\": The most critical ice accretion between the end of the take-off distance and 122 m (400 ft) above the takeoff surface, assuming accretion starts at the end of the take-off distance in the icing environment.\n— \"Final Take-off ice\": The most critical ice accretion between 122 m (400 ft) ) and the height at which the transition to the en route configuration and speed is completed, or 457 m (1500 ft) above the take-off surface, whichever is higher, assuming accretion starts at the end of the take-off distance in the icing environment.\nA1.2.3 Ice accretion prior to activation and normal system operation.\nA1.2.3.1 When considering ice accretion before the ice protection system has been activated and is performing its intended function, the means of activating the ice protection system and the system response time should be taken into account. System response time is defined as the time interval between activation of the system and its effective operation (for example, for a thermal ice protection system used for de-icing, the time to heat the surface and perform its de-icing function). If activation of the ice protection system depends on flight crew recognition of icing conditions or response to a cockpit annunciation, appropriate delays in identifying the icing conditions and activating the ice protection system should be taken into account. For the icing conditions of Appendix C, the aeroplane should be assumed to be in continuous maximum icing conditions during the time between entering the icing conditions and effective operation of the ice protection system.\nA1.2.3.2 For an aeroplane certified in accordance with CS 25.1420 (a)(2) or (a)(3), the requirements of CS 25.1419 (e), (f), (g), and (h) must be met for the icing conditions defined in Appendix O in which the aeroplane is certified to operate.\nCS 25.1419(e) requires one of the following three methods for detecting icing and activating the airframe ice protection system:\n(a) A primary ice detection system that automatically activates or that alerts the flight crew to activate the airframe ice protection system; or\n(b) A definition of visual cues for recognition of the first sign of ice accretion on a specified surface combined with an advisory ice detection system that alerts the flight crew to activate the airframe ice protection system; or"
       },
       "score": 0.01613,
-      "rank": 4,
+      "rank": 5,
       "channel_scores": {
        "bm25": 6.9145
       },
@@ -1976,46 +2082,12 @@
        "text": "(a) General. Each aeroplane must meet the trim requirements of this paragraph after being trimmed, and without further pressure upon, or movement of, either the primary controls or their corresponding trim controls by the pilot or the automatic pilot.\n(b) Lateral and directional trim. The aeroplane must maintain lateral and directional trim with the most adverse lateral displacement of the centre of gravity within the relevant operating limitations, during normally expected conditions of operation (including operation at any speed from 1·3 VSR1, to VMO/MMO).\n(c) Longitudinal trim. The aeroplane must maintain longitudinal trim during –\n(1) A climb with maximum continuous power at a speed not more than 1·3 VSR1, with the landing gear retracted, and the wing-flaps (i) retracted and (ii) in the take-off position;\n(2) Either a glide with power off at a speed not more than 1·3 VSR1, or an approach within the normal range of approach speeds appropriate to the weight and configuration with power settings corresponding to a 3° glidepath, whichever is the most severe, with the landing gear extended, the wing-flaps retracted and extended, and with the most unfavourable combination of centre of gravity position and weight approved for landing; and\n(3) Level flight at any speed from 1·3 VSR1, to VMO/MMO, with the landing gear and wing-flaps retracted, and from 1·3 VSR1 to VLE with the landing gear extended.\n(d) Longitudinal, directional, and lateral trim. The aeroplane must maintain longitudinal, directional, and lateral trim (and for lateral trim, the angle of bank may not exceed 5°) at 1·3 VSR1, during the climbing flight with –\n(1) The critical engine inoperative;\n(2) The remaining engines at maximum continuous power; and\n(3) The landing gear and wing-flaps retracted.\n(e) Aeroplanes with four or more engines. Each aeroplane with four or more engines must also maintain trim in rectilinear flight with the most unfavourable centre of gravity and at the climb speed, configuration, and power required by CS 25.123(a) for the purpose of establishing the en-route flight path with two engines inoperative."
       },
       "score": 0.01587,
-      "rank": 5,
+      "rank": 6,
       "channel_scores": {
        "vector": 0.8271
       },
       "channel_ranks": {
        "vector": 3
-      }
-     },
-     {
-      "chunk": {
-       "chunk_id": "AMC25-21-g-Appendix-3-part-26",
-       "article_id": "AMC 25.21(g)",
-       "doc_type": "AMC",
-       "title": "Performance and handling characteristics in icing conditions",
-       "ref_article": "CS 25.21",
-       "subpart": "SUBPART B – FLIGHT",
-       "section": "GENERAL",
-       "sub_part": "Appendix 3 part 26",
-       "amendment": "Amdt 25/21",
-       "amendments": [
-        "Amdt 25/3",
-        "Amdt 25/6",
-        "Amdt 25/13",
-        "Amdt 25/16",
-        "Amdt 25/18",
-        "Amdt 25/21"
-       ],
-       "ed_decision": "2018/005/R",
-       "source_doc": "EAR for Large Aeroplanes (CS-25) (Amendment 27)",
-       "page_start": 99,
-       "page_end": 99,
-       "text": "A3.5.2 Tail Ice Protection/Detection. A primary ice detection system may automatically activate a tailplane de-icing or anti-icing system on aeroplanes that do not have visible cues for system operation.\nA3.5.2.1 An ice protection system on the unshielded aerodynamic balances of aeroplanes with unpowered reversible controls can reduce the risk of ice-induced aerodynamic hinge moment reversal."
-      },
-      "score": 0.01587,
-      "rank": 6,
-      "channel_scores": {
-       "bm25": 6.4985
-      },
-      "channel_ranks": {
-       "bm25": 3
       }
      }
     ],
@@ -2029,11 +2101,11 @@
       ]
      },
      {
-      "raw": "AMC 25.929(a)",
-      "article_id": "AMC 25.929(a)",
+      "raw": "AMC 25.21(g)",
+      "article_id": "AMC 25.21(g)",
       "valid": true,
       "source_indices": [
-       1
+       5
       ]
      }
     ],

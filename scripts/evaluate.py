@@ -39,7 +39,8 @@ from doc_aero.models import Chunk, RetrievedChunk
 from doc_aero.retrieval.hybrid import HybridRetriever, build_retriever, load_chunks
 
 KS = (1, 3, 6)
-FINAL = "hybride + glossaire + max 2 chunks/article (config. retenue)"
+FINAL = "hybride + glossaire + max 2/article + CS mère (config. retenue)"
+WITHOUT_PARENT = "hybride + glossaire + max 2 chunks/article, sans CS mère"
 
 
 @dataclass
@@ -356,6 +357,7 @@ def main() -> int:
             True,
             True,
         ),
+        (WITHOUT_PARENT, ("lookup", "vector", "bm25"), False, True, True),
         (FINAL, ("lookup", "vector", "bm25"), False, True, True),
     ]
     model_free_done = False
@@ -374,6 +376,7 @@ def main() -> int:
             retriever.bm25_coverage_weight = weight
             retriever.query_expansion = expansion
             retriever.max_per_article = None if "sans plafond" in label else 2
+            retriever.parent_cs = label == FINAL
             for key, qset in (("retrieval", questions), ("holdout", holdout)):
                 if not qset:
                     continue
@@ -388,6 +391,7 @@ def main() -> int:
                 )
         model_free_done = True
         retriever.bm25_coverage_weight, retriever.query_expansion = False, True
+        retriever.max_per_article, retriever.parent_cs = 2, True
         if args.with_llm:
             summary, rows = run_generation(model, questions, args.top_k)
             payload["generation"].append({"model": model, "summary": summary, "rows": rows})

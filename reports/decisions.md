@@ -214,3 +214,23 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
   85 % → 85 % ; faux refus 2/32 → 3/32 (questions où la recherche échoue) ; refus correct hors
   corpus 100 % → 100 %. Les premiers chiffres avaient été mesurés sur des réponses tronquées.
 - Test unitaire : les paramètres envoyés à l'API désactivent la réflexion et gardent 800 tokens.
+
+### D26 — La CS mère accompagne chaque AMC retenu
+- **Constat** (signalé sur la démo) : « objectifs de probabilité pour une panne catastrophique »
+  ramenait deux chunks d'AMC 25.1309 mais pas CS 25.1309 (26e). L'AMC citant « CS 25.1309 »,
+  le modèle la citait aussi : citation correcte sur le fond, mais absente des extraits, donc
+  signalée. Et la réponse ne pouvait pas distinguer exigence (CS) et moyen de conformité (AMC).
+- **Décision** : pour chacun des 3 premiers extraits qui est un AMC/GM, sa CS mère
+  (`ref_article`) est placée juste après lui (déplacée si elle est déjà plus bas, sinon
+  insérée), au plus 2 par question ; on coupe ensuite à `top_k`. Visible en mode transparence
+  (canal `parent_cs`). Désactivable (`parent_cs=False`) ; ignorée si le filtre exclut les CS.
+- **Avant / après** :
+  - recherche, jeu principal : Hit@6 0,875 → 0,844, MRR 0,698 → 0,685 (q32 : l'article
+    attendu était 6e, il sort du top-6) ;
+  - recherche, held-out : Hit@6 0,750 → 0,812, MRR 0,570 → 0,622, Recall@6 0,656 → 0,750 ;
+  - génération (40 questions) : citations valides **85 % → 93 %**, faux refus 3/32 → 3/32,
+    réponses citant un article attendu 88 % → 84 %, refus correct 100 % → 100 % ;
+  - les 8 réponses d'exemple n'ont plus aucun avertissement de citation.
+- Le nombre de questions trouvées est identique sur l'ensemble (40/48) ; le gain porte sur la
+  justesse des citations, ce que le projet place en premier (« une réponse non sourcée est un
+  bug »).

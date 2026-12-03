@@ -16,7 +16,7 @@ def print_sources(results: list[RetrievedChunk], width: int = 100) -> None:
         sub = f" {c.sub_part}" if c.sub_part else ""
         channels = ", ".join(
             f"{name}#{r.channel_ranks[name]}={r.channel_scores[name]:.3f}"
-            for name in ("lookup", "vector", "bm25")
+            for name in ("lookup", "vector", "bm25", "parent_cs")
             if name in r.channel_ranks
         )
         print(f"[{r.rank}] {c.article_id}{sub} — {c.title} (p. {c.page_start}-{c.page_end})")

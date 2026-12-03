@@ -39,7 +39,7 @@ flowchart LR
     Q --> GL["Glossaire FR vers EN"]
     GL --> BM
     Q --> CH
-    LK --> RRF["Fusion RRF k=60<br/>max 2 chunks par article"]
+    LK --> RRF["Fusion RRF k=60<br/>max 2 chunks par article<br/>+ CS mère des AMC"]
     CH --> RRF
     BM --> RRF
     RRF --> LLM["LLM Haiku<br/>extraits numérotés"]
@@ -75,27 +75,30 @@ corpus. Pour chaque question, un test automatique vérifie que l'article attendu
 | BM25 + lookup | 0,656 | 0,466 | 0,312 | 0,281 |
 | Vectoriel seul | 0,594 | 0,534 | 0,500 | 0,375 |
 | Hybride, RRF simple | 0,719 | 0,568 | 0,562 | 0,440 |
-| **Hybride + glossaire FR→EN + max 2 chunks/article (retenue)** | **0,875** | **0,698** | **0,750** | **0,570** |
+| Hybride + glossaire FR→EN + max 2 chunks/article | 0,875 | 0,698 | 0,750 | 0,570 |
+| **… + CS mère de chaque AMC retenu (retenue)** | **0,844** | **0,685** | **0,812** | **0,622** |
 
 Le jeu *held-out* (16 questions) a été écrit **après** le gel des réglages : il mesure si les gains
 généralisent. Sur ces jeux, BM25 + glossaire seul fait presque aussi bien que l'hybride : avec e5-small,
 le canal vectoriel apporte surtout des gains de rang (MRR) — voir « Choix du modèle d'embeddings ».
 
-**Génération** (40 questions, modèle Haiku, prompt v2, `scripts/evaluate.py --with-llm`) :
+**Génération** (40 questions, modèle Haiku, prompt v2, recherche avec CS mère, `scripts/evaluate.py --with-llm`) :
 
 | Mesure | Résultat |
 |---|---|
-| Citations valides (article cité présent dans les extraits fournis) | 85 % |
-| Réponse qui cite un article attendu (questions couvertes) | 88 % |
+| Citations valides (article cité présent dans les extraits fournis) | 93 % |
+| Réponse qui cite un article attendu (questions couvertes) | 84 % |
 | Refus correct sur les questions hors corpus | 100 % (8/8) |
 | Faux refus sur les questions couvertes | 9 % (3/32) |
 | Réponses couvertes sans aucune citation | 0 |
-| Réponses tronquées par la limite de 800 tokens | 8 % (3/40) |
+| Réponses tronquées par la limite de 800 tokens | 5 % (2/40) |
 
 Les 3 faux refus correspondent aux questions où la recherche ne trouve pas l'article attendu :
-le modèle refuse au lieu d'inventer, comme prévu. La plupart des citations invalides sont des
-articles CS **mentionnés dans le texte d'un AMC** fourni, sans que la CS elle-même figure dans
-les extraits : elles sont signalées dans l'interface et journalisées (`logs/queries.jsonl`).
+le modèle refuse au lieu d'inventer, comme prévu. Quand un AMC est retenu, sa **CS mère**
+(l'exigence qu'il permet de démontrer) est ajoutée juste après lui : le modèle peut alors citer
+l'exigence elle-même au lieu de la citer d'après le texte de l'AMC (citations valides 85 % → 93 %).
+Les citations invalides restantes sont signalées dans l'interface et journalisées
+(`logs/queries.jsonl`).
 
 ## Choix techniques et alternatives écartées
 

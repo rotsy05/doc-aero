@@ -110,7 +110,10 @@ def test_hybrid_lookup_has_priority(retriever: HybridRetriever) -> None:
 
 def test_hybrid_lookup_share_leaves_room_for_other_channels(retriever: HybridRetriever) -> None:
     results = retriever.retrieve("25.1309 amber caution", top_k=3, lookup_share=0.34)
-    from_lookup = [r for r in results if "lookup" in r.channel_ranks]
+    # la CS mère ajoutée après un AMC ne compte pas dans la part du lookup
+    from_lookup = [
+        r for r in results if "lookup" in r.channel_ranks and "parent_cs" not in r.channel_ranks
+    ]
     assert len(from_lookup) == 1
     assert len(results) == 3
 
@@ -150,3 +153,27 @@ def test_bm25_coverage(corpus: list[Chunk]) -> None:
 def test_hybrid_bm25_query_is_expanded(retriever: HybridRetriever) -> None:
     results = retriever.retrieve("Quelle est la couleur ambre ?", top_k=2, channels=("bm25",))
     assert results[0].chunk.chunk_id == "CS25-1322"
+
+
+def test_parent_cs_is_added_right_after_its_amc(retriever: HybridRetriever) -> None:
+    results = retriever.retrieve("functional hazard assessment fault tree", top_k=3)
+    ids = [r.chunk.chunk_id for r in results]
+    assert len(ids) == 3
+    i = ids.index("AMC25-1309-p2")
+    assert ids[i + 1] == "CS25-1309"
+    assert "parent_cs" in results[i + 1].channel_ranks
+
+
+def test_parent_cs_respects_filter_and_flag(retriever: HybridRetriever) -> None:
+    query = "functional hazard assessment fault tree"
+    only_amc = retriever.retrieve(query, top_k=3, doc_types=["AMC"])
+    assert all(r.chunk.doc_type == "AMC" for r in only_amc)
+    retriever.parent_cs = False
+    plain = retriever.retrieve(query, top_k=3)
+    assert all("parent_cs" not in r.channel_ranks for r in plain)
+
+
+def test_parent_cs_not_duplicated_when_already_present(retriever: HybridRetriever) -> None:
+    results = retriever.retrieve("25.1309 failure condition", top_k=4)
+    ids = [r.chunk.chunk_id for r in results]
+    assert ids.count("CS25-1309") == 1
