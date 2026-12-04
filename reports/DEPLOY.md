@@ -49,11 +49,11 @@ git add data/demo_cache.json && git commit -m "feat(demo): precomputed example a
 Sans ce fichier, la démo affiche quand même les questions d'exemple, mais chacune consomme
 un appel API au lieu d'être servie instantanément.
 
-## 4. Capture d'écran pour le README
+## 4. Captures d'écran du README (fait)
 
-Lancer `uv run streamlit run app/streamlit_app.py`, poser une question d'exemple avec le
-mode transparence activé, puis enregistrer une capture (ou un GIF court) dans
-`docs/screenshot.png` - le README y fait référence.
+`docs/demo-answer.png`, `docs/demo-transparency.png` et `docs/demo-refusal.png` ont été prises
+sur la démo en ligne avec Playwright, uniquement sur des questions d'exemple (réponses en cache,
+aucun appel API). À refaire si l'interface change.
 
 ## 5. Dépôt GitHub
 
