@@ -7,6 +7,7 @@ DocAero retrouve les articles pertinents et rédige une réponse où chaque affi
 Pas de source, pas de réponse : si la documentation indexée ne contient pas l'information, l'assistant le dit.
 
 **Démo : https://doc-aero.streamlit.app** - aucune installation, questions d'exemple instantanées.
+Si l'app est en veille, cliquez sur le bouton de réveil (environ 1 minute).
 
 ![Interface de DocAero](docs/screenshot.png)
 

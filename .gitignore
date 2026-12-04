@@ -28,3 +28,4 @@ data/index/*
 logs/
 models/
 
+keepalive-failure.png

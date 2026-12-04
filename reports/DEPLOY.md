@@ -101,8 +101,15 @@ gratuitement (~2,7 Go de RAM ; l'app en utilise ~1 Go au pic, mesuré en local).
 5. Tester la démo publique : une question d'exemple (instantanée, servie par le cache),
    une question libre, onze questions d'affilée (la 11e doit être refusée proprement),
    une clé invalide dans « Votre clé API » (message d'erreur, pas de stack trace).
-6. Après une période d'inactivité, l'app se met en veille : la réveiller avant une démo
-   (le réveil reprend l'étape 4, quelques minutes).
+6. Après une période d'inactivité, l'app se met en veille. Le workflow
+   `.github/workflows/keepalive.yml` l'ouvre toutes les 8 h dans un navigateur sans interface
+   (`scripts/keepalive.py`, Playwright) et clique sur le bouton de réveil si besoin.
+   - Premier lancement : onglet *Actions* du dépôt → *Keep demo awake* → *Run workflow*.
+   - GitHub désactive les workflows planifiés après 60 jours sans activité sur le dépôt :
+     le réactiver depuis l'onglet *Actions* si besoin.
+   - En cas d'échec, une capture d'écran est jointe au run (artefact `keepalive-failure`).
+   - Vérifier que les conditions d'utilisation de Streamlit Community Cloud autorisent
+     toujours ce type de visite automatique.
 
 ## 7. (Optionnel) Reprendre la comparaison avec bge-m3
 

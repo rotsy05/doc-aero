@@ -234,3 +234,18 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
 - Le nombre de questions trouvées est identique sur l'ensemble (40/48) ; le gain porte sur la
   justesse des citations, ce que le projet place en premier (« une réponse non sourcée est un
   bug »).
+
+### D27 - Garder la démo éveillée avec une GitHub Action
+- **Constat** : l'offre gratuite de Streamlit Community Cloud met l'app en veille après une
+  période sans visite ; le visiteur doit alors cliquer sur un bouton et attendre ~1 min.
+  Aucun réglage ne l'empêche.
+- **Décision** : workflow planifié (toutes les 8 h) qui ouvre la démo dans Chromium sans
+  interface (Playwright), clique sur « Yes, get this app back up » si la page de veille
+  s'affiche, et attend le titre de l'app. Une simple requête HTTP ne suffit pas : Streamlit
+  ne compte que les vraies sessions de navigateur. Aucune question n'est posée, donc aucun
+  appel au LLM ni coût API.
+- Playwright n'est installé que dans le workflow (pas une dépendance du projet).
+- Testé en local contre la démo en ligne (app chargée en ~10 s) ; le chemin « app en veille »
+  n'a pas pu être testé, l'app étant éveillée.
+- Alternatives écartées : hébergement payant (Render, Railway, VPS), disproportionné pour une
+  démo de portfolio.
