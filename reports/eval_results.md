@@ -38,7 +38,9 @@ Questions écrites après le gel du glossaire et des réglages : mesure de la g�
 
 | Modèle d'embeddings | Précision des citations | Réponses sans citation | Cite un article attendu | Refus correct (hors corpus) | Faux refus (couvertes) |
 |---|---|---|---|---|---|
-| intfloat/multilingual-e5-small | 0.935 | 0 | 0.844 | 1.000 | 0.094 |
+| intfloat/multilingual-e5-small | 0.986 | 0 | 0.844 | 1.000 | 0.094 |
+
+Précision des citations recalculée sans nouvel appel API, sur les mêmes 40 réponses, avec le vérificateur v2 (citation = article + renvoi `[n]`, l'article doit correspondre à l'extrait n). Avec le vérificateur v1, qui comptait toute mention d'article comme une citation : 0.935.
 
 ## Détail par question (hybride)
 

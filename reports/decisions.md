@@ -249,3 +249,21 @@ sur les 32 questions couvertes, e5-small). Détail : `reports/eval_results.md`.
   n'a pas pu être testé, l'app étant éveillée.
 - Alternatives écartées : hébergement payant (Render, Railway, VPS), disproportionné pour une
   démo de portfolio.
+
+### D28 - Vérificateur de citations v2 : « article + [n] »
+- **Constat** (signalé sur la démo) : « L'AMC 25.1309 ou d'autres moyens acceptables ne sont
+  pas présents dans les extraits fournis » déclenchait l'avertissement « citation absente
+  des extraits : AMC 25.1309 ». Le vérificateur v1 traitait toute mention d'identifiant comme
+  une citation, y compris pour dire qu'un article manque ou pour reprendre un renvoi présent
+  dans le texte d'un extrait (« as described in Appendix R »).
+- **Décision** : une citation est un identifiant accolé à un renvoi `[n]` (au plus 40
+  caractères d'écart, dans le même segment) - la forme imposée par le prompt. Elle est valide
+  si **l'extrait n°n** porte cet article (v1 : n'importe quel extrait). Un `[n]` seul doit
+  désigner un extrait existant ; `[1][3]` rattache les deux renvois au même article.
+- **Mesure, sans appel API** (mêmes 40 réponses, rejouées depuis `logs/queries.jsonl`) :
+  citations invalides 9 → 2 ; précision 93 % → 99 % (138/140). Les 7 avertissements disparus
+  ont été relus un par un : tous des mentions ou des renvois croisés, aucune vraie citation
+  masquée. Les 2 restants sont de vraies erreurs d'attribution (ex. `CS 25.1420 [1]`).
+- Le cache des réponses d'exemple a été re-vérifié de la même façon (aucun avertissement).
+- **Limite** : une affirmation qui citerait un article sans `[n]` n'est plus vérifiée ; le
+  prompt impose `[n]` et l'évaluation compte les réponses sans aucune citation (0/32).

@@ -1,8 +1,14 @@
-"""Post-vérification des citations : chaque article cité doit figurer dans les extraits fournis.
+"""Post-vérification des citations.
 
-On compare l'article « de base » : `CS 25.1309(b)(1)` est valide si un extrait de
-`CS 25.1309` a été fourni ; `AMC 25.1309` si un extrait d'AMC rattaché à
-`CS 25.1309` a été fourni. Les renvois `[n]` doivent désigner un extrait existant.
+Le prompt impose la forme « (CS 25.1309(b) [2]) » : identifiant d'article suivi du numéro
+de l'extrait. Une **citation** est donc un identifiant d'article accolé à un renvoi `[n]`
+(au plus quelques mots d'écart, ex. « AMC 25.1309 §8 b [1] »). Elle est valide si
+l'extrait n°n porte bien cet article (on compare l'article « de base » : `CS 25.1309(b)(1)`
+correspond à un extrait de `CS 25.1309`).
+
+Un identifiant cité **sans** renvoi `[n]` n'est pas une citation : c'est une simple mention,
+par exemple « l'AMC 25.1309 ne figure pas dans les extraits ». Le vérifier produisait de
+faux avertissements. Un renvoi `[n]` seul doit désigner un extrait existant.
 """
 
 from __future__ import annotations
@@ -57,30 +63,56 @@ def _chunk_keys(r: RetrievedChunk) -> set[tuple[str, str]]:
     return keys
 
 
+MAX_GAP = 40  # caractères tolérés entre l'identifiant et son renvoi « [n] »
+_SEGMENT_BREAK = re.compile(r"[;\n]|\[\d{1,2}\]")
+
+
 def check_citations(answer: str, sources: list[RetrievedChunk]) -> list[Citation]:
-    """Extrait les citations de la réponse et les valide contre les extraits fournis."""
+    """Extrait les citations « article [n] » et les valide contre l'extrait n°n."""
     citations: list[Citation] = []
-    seen: set[str] = set()
+    seen: set[tuple[str, int]] = set()
     source_keys = [_chunk_keys(r) for r in sources]
-    for m in CITATION_RE.finditer(answer):
-        raw = re.sub(r"\s+", " ", m.group("id")).strip()
-        if raw in seen:
+    previous_end = 0
+    previous_article: str | None = None
+    for ref in REF_NUMBER_RE.finditer(answer):
+        n = int(ref.group(1))
+        window = answer[previous_end : ref.start()]
+        # « [1][3] » ou « [1], [3] » : le second renvoi se rattache au même article
+        if previous_article and re.fullmatch(r"[\s,et]*", window):
+            article = previous_article
+        else:
+            # segment courant : depuis le dernier « ; », retour à la ligne ou renvoi
+            breaks = list(_SEGMENT_BREAK.finditer(window))
+            segment_start = breaks[-1].end() if breaks else 0
+            segment = window[segment_start:]
+            matches = list(CITATION_RE.finditer(segment))
+            last = matches[-1] if matches else None
+            attached = last is not None and len(segment) - last.end() <= MAX_GAP
+            article = re.sub(r"\s+", " ", last.group("id")).strip() if attached else None
+        previous_end, previous_article = ref.end(), article
+
+        in_range = 1 <= n <= len(sources)
+        key = (article or f"[{n}]", n)
+        if key in seen:
             continue
-        seen.add(raw)
-        key = article_key(raw)
-        matches = [i + 1 for i, keys in enumerate(source_keys) if key in keys]
-        citations.append(
-            Citation(raw=raw, article_id=raw, valid=bool(matches), source_indices=matches)
-        )
-    for m in REF_NUMBER_RE.finditer(answer):
-        n = int(m.group(1))
-        raw = f"[{n}]"
-        if raw in seen:
+        seen.add(key)
+        if article is None:  # renvoi seul
+            citations.append(
+                Citation(
+                    raw=f"[{n}]",
+                    article_id=sources[n - 1].chunk.article_id if in_range else "?",
+                    valid=in_range,
+                    source_indices=[n] if in_range else [],
+                )
+            )
             continue
-        seen.add(raw)
-        valid = 1 <= n <= len(sources)
-        article = sources[n - 1].chunk.article_id if valid else "?"
+        valid = in_range and article_key(article) in source_keys[n - 1]
         citations.append(
-            Citation(raw=raw, article_id=article, valid=valid, source_indices=[n] if valid else [])
+            Citation(
+                raw=f"{article} [{n}]",
+                article_id=article,
+                valid=valid,
+                source_indices=[n] if in_range else [],
+            )
         )
     return citations

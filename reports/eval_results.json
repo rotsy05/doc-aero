@@ -8476,12 +8476,13 @@
     {
       "model": "intfloat/multilingual-e5-small",
       "summary": {
-        "citation_precision": 0.9347826086956522,
+        "citation_precision": 0.9857142857142858,
         "answers_without_citation": 0,
         "correct_refusal_rate": 1.0,
         "false_refusal_rate": 0.09375,
         "cites_expected_article": 0.84375,
-        "degraded": 0
+        "degraded": 0,
+        "citation_precision_v1_checker": 0.9347826086956522
       },
       "rows": [
         {

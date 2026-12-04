@@ -221,40 +221,7 @@
     ],
     "citations": [
      {
-      "raw": "AMC 25.1309",
-      "article_id": "AMC 25.1309",
-      "valid": true,
-      "source_indices": [
-       1,
-       3
-      ]
-     },
-     {
-      "raw": "CS 25.1309(b)(1)(ii)",
-      "article_id": "CS 25.1309(b)(1)(ii)",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
-      "raw": "CS 25.1309(b)(5)(ii)",
-      "article_id": "CS 25.1309(b)(5)(ii)",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
-      "raw": "CS 25.1309(b)(5)(iii)",
-      "article_id": "CS 25.1309(b)(5)(iii)",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
-      "raw": "[1]",
+      "raw": "AMC 25.1309 [1]",
       "article_id": "AMC 25.1309",
       "valid": true,
       "source_indices": [
@@ -262,7 +229,7 @@
       ]
      },
      {
-      "raw": "[3]",
+      "raw": "AMC 25.1309 [3]",
       "article_id": "AMC 25.1309",
       "valid": true,
       "source_indices": [
@@ -270,8 +237,24 @@
       ]
      },
      {
-      "raw": "[2]",
-      "article_id": "CS 25.1309",
+      "raw": "CS 25.1309(b)(1)(ii) [2]",
+      "article_id": "CS 25.1309(b)(1)(ii)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
+     },
+     {
+      "raw": "CS 25.1309(b)(5)(ii) [2]",
+      "article_id": "CS 25.1309(b)(5)(ii)",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
+     },
+     {
+      "raw": "CS 25.1309(b)(5)(iii) [2]",
+      "article_id": "CS 25.1309(b)(5)(iii)",
       "valid": true,
       "source_indices": [
        2
@@ -500,7 +483,7 @@
     ],
     "citations": [
      {
-      "raw": "CS 25.1322(e)(1)(i)",
+      "raw": "CS 25.1322(e)(1)(i) [1]",
       "article_id": "CS 25.1322(e)(1)(i)",
       "valid": true,
       "source_indices": [
@@ -508,16 +491,23 @@
       ]
      },
      {
-      "raw": "AMC 25.1322",
+      "raw": "AMC 25.1322 [3]",
       "article_id": "AMC 25.1322",
       "valid": true,
       "source_indices": [
-       2,
        3
       ]
      },
      {
-      "raw": "CS 25.1322(e)(1)(ii)",
+      "raw": "AMC 25.1322 [2]",
+      "article_id": "AMC 25.1322",
+      "valid": true,
+      "source_indices": [
+       2
+      ]
+     },
+     {
+      "raw": "CS 25.1322(e)(1)(ii) [1]",
       "article_id": "CS 25.1322(e)(1)(ii)",
       "valid": true,
       "source_indices": [
@@ -525,43 +515,11 @@
       ]
      },
      {
-      "raw": "CS 25.1322(e)(1)(iii)",
+      "raw": "CS 25.1322(e)(1)(iii) [1]",
       "article_id": "CS 25.1322(e)(1)(iii)",
       "valid": true,
       "source_indices": [
        1
-      ]
-     },
-     {
-      "raw": "CS 25.1322(e)",
-      "article_id": "CS 25.1322(e)",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
-      "raw": "[1]",
-      "article_id": "CS 25.1322",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
-      "raw": "[3]",
-      "article_id": "AMC 25.1322",
-      "valid": true,
-      "source_indices": [
-       3
-      ]
-     },
-     {
-      "raw": "[2]",
-      "article_id": "AMC 25.1322",
-      "valid": true,
-      "source_indices": [
-       2
       ]
      }
     ],
@@ -757,7 +715,7 @@
     ],
     "citations": [
      {
-      "raw": "CS 25.803(c)",
+      "raw": "CS 25.803(c) [2]",
       "article_id": "CS 25.803(c)",
       "valid": true,
       "source_indices": [
@@ -765,23 +723,7 @@
       ]
      },
      {
-      "raw": "Appendix J",
-      "article_id": "Appendix J",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
-      "raw": "[2]",
-      "article_id": "CS 25.803",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
-      "raw": "[1]",
+      "raw": "Appendix J [1]",
       "article_id": "Appendix J",
       "valid": true,
       "source_indices": [
@@ -1012,15 +954,7 @@
     ],
     "citations": [
      {
-      "raw": "CS 25.1309",
-      "article_id": "CS 25.1309",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
-      "raw": "CS 25.1309(b)(4)",
+      "raw": "CS 25.1309(b)(4) [1]",
       "article_id": "CS 25.1309(b)(4)",
       "valid": true,
       "source_indices": [
@@ -1028,7 +962,7 @@
       ]
      },
      {
-      "raw": "CS 25.1309(b)(5)",
+      "raw": "CS 25.1309(b)(5) [1]",
       "article_id": "CS 25.1309(b)(5)",
       "valid": true,
       "source_indices": [
@@ -1036,7 +970,7 @@
       ]
      },
      {
-      "raw": "CS 25.1309(b)(5)(ii)",
+      "raw": "CS 25.1309(b)(5)(ii) [1]",
       "article_id": "CS 25.1309(b)(5)(ii)",
       "valid": true,
       "source_indices": [
@@ -1044,7 +978,7 @@
       ]
      },
      {
-      "raw": "CS 25.1309(b)(5)(iii)",
+      "raw": "CS 25.1309(b)(5)(iii) [1]",
       "article_id": "CS 25.1309(b)(5)(iii)",
       "valid": true,
       "source_indices": [
@@ -1052,7 +986,7 @@
       ]
      },
      {
-      "raw": "CS 25.1309(e)",
+      "raw": "CS 25.1309(e) [1]",
       "article_id": "CS 25.1309(e)",
       "valid": true,
       "source_indices": [
@@ -1060,32 +994,7 @@
       ]
      },
      {
-      "raw": "AMC 25.1309",
-      "article_id": "AMC 25.1309",
-      "valid": true,
-      "source_indices": [
-       2,
-       5
-      ]
-     },
-     {
-      "raw": "AMC 25-19",
-      "article_id": "AMC 25-19",
-      "valid": true,
-      "source_indices": [
-       6
-      ]
-     },
-     {
-      "raw": "[1]",
-      "article_id": "CS 25.1309",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
-      "raw": "[5]",
+      "raw": "AMC 25.1309 [5]",
       "article_id": "AMC 25.1309",
       "valid": true,
       "source_indices": [
@@ -1093,7 +1002,7 @@
       ]
      },
      {
-      "raw": "[6]",
+      "raw": "AMC 25-19 [6]",
       "article_id": "AMC 25-19",
       "valid": true,
       "source_indices": [
@@ -1299,7 +1208,7 @@
     ],
     "citations": [
      {
-      "raw": "CS 25.581(a)",
+      "raw": "CS 25.581(a) [4]",
       "article_id": "CS 25.581(a)",
       "valid": true,
       "source_indices": [
@@ -1307,7 +1216,7 @@
       ]
      },
      {
-      "raw": "CS 25.581(b)",
+      "raw": "CS 25.581(b) [4]",
       "article_id": "CS 25.581(b)",
       "valid": true,
       "source_indices": [
@@ -1315,7 +1224,7 @@
       ]
      },
      {
-      "raw": "CS 25.581(c)",
+      "raw": "CS 25.581(c) [4]",
       "article_id": "CS 25.581(c)",
       "valid": true,
       "source_indices": [
@@ -1323,7 +1232,7 @@
       ]
      },
      {
-      "raw": "CS 25.954",
+      "raw": "CS 25.954 [2]",
       "article_id": "CS 25.954",
       "valid": true,
       "source_indices": [
@@ -1331,7 +1240,7 @@
       ]
      },
      {
-      "raw": "CS 25.954(b)",
+      "raw": "CS 25.954(b) [2]",
       "article_id": "CS 25.954(b)",
       "valid": true,
       "source_indices": [
@@ -1339,7 +1248,7 @@
       ]
      },
      {
-      "raw": "CS 25.954(c)",
+      "raw": "CS 25.954(c) [2]",
       "article_id": "CS 25.954(c)",
       "valid": true,
       "source_indices": [
@@ -1347,7 +1256,7 @@
       ]
      },
      {
-      "raw": "CS 25.954(d)",
+      "raw": "CS 25.954(d) [2]",
       "article_id": "CS 25.954(d)",
       "valid": true,
       "source_indices": [
@@ -1355,32 +1264,7 @@
       ]
      },
      {
-      "raw": "AMC 25.954",
-      "article_id": "AMC 25.954",
-      "valid": true,
-      "source_indices": [
-       1,
-       3
-      ]
-     },
-     {
-      "raw": "[4]",
-      "article_id": "CS 25.581",
-      "valid": true,
-      "source_indices": [
-       4
-      ]
-     },
-     {
-      "raw": "[2]",
-      "article_id": "CS 25.954",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
-      "raw": "[3]",
+      "raw": "AMC 25.954 [3]",
       "article_id": "AMC 25.954",
       "valid": true,
       "source_indices": [
@@ -1594,7 +1478,7 @@
     ],
     "citations": [
      {
-      "raw": "CS 25.775(b)",
+      "raw": "CS 25.775(b) [4]",
       "article_id": "CS 25.775(b)",
       "valid": true,
       "source_indices": [
@@ -1602,7 +1486,7 @@
       ]
      },
      {
-      "raw": "CS 25.631",
+      "raw": "CS 25.631 [1]",
       "article_id": "CS 25.631",
       "valid": true,
       "source_indices": [
@@ -1610,7 +1494,7 @@
       ]
      },
      {
-      "raw": "CS 25.775(c)",
+      "raw": "CS 25.775(c) [4]",
       "article_id": "CS 25.775(c)",
       "valid": true,
       "source_indices": [
@@ -1618,7 +1502,7 @@
       ]
      },
      {
-      "raw": "CS 25.775(e)",
+      "raw": "CS 25.775(e) [4]",
       "article_id": "CS 25.775(e)",
       "valid": true,
       "source_indices": [
@@ -1626,7 +1510,7 @@
       ]
      },
      {
-      "raw": "AMC 25.631",
+      "raw": "AMC 25.631 [5]",
       "article_id": "AMC 25.631",
       "valid": true,
       "source_indices": [
@@ -1634,39 +1518,7 @@
       ]
      },
      {
-      "raw": "AMC 25.773(b)(4)",
-      "article_id": "AMC 25.773(b)(4)",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
-      "raw": "[4]",
-      "article_id": "CS 25.775",
-      "valid": true,
-      "source_indices": [
-       4
-      ]
-     },
-     {
-      "raw": "[1]",
-      "article_id": "CS 25.631",
-      "valid": true,
-      "source_indices": [
-       1
-      ]
-     },
-     {
-      "raw": "[5]",
-      "article_id": "AMC 25.631",
-      "valid": true,
-      "source_indices": [
-       5
-      ]
-     },
-     {
-      "raw": "[2]",
+      "raw": "AMC 25.773(b)(4) [2]",
       "article_id": "AMC 25.773(b)(4)",
       "valid": true,
       "source_indices": [
@@ -1877,7 +1729,7 @@
     ],
     "citations": [
      {
-      "raw": "CS 25.841(a)",
+      "raw": "CS 25.841(a) [1]",
       "article_id": "CS 25.841(a)",
       "valid": true,
       "source_indices": [
@@ -2091,24 +1943,7 @@
       }
      }
     ],
-    "citations": [
-     {
-      "raw": "CS 25.929",
-      "article_id": "CS 25.929",
-      "valid": true,
-      "source_indices": [
-       2
-      ]
-     },
-     {
-      "raw": "AMC 25.21(g)",
-      "article_id": "AMC 25.21(g)",
-      "valid": true,
-      "source_indices": [
-       5
-      ]
-     }
-    ],
+    "citations": [],
     "refused": true,
     "degraded": false,
     "from_cache": false,

@@ -87,7 +87,7 @@ le canal vectoriel apporte surtout des gains de rang (MRR) - voir « Choix du mo
 
 | Mesure | Résultat |
 |---|---|
-| Citations valides (article cité présent dans les extraits fournis) | 93 % |
+| Citations valides (article cité = article de l'extrait [n] désigné) | 99 % (138/140) |
 | Réponse qui cite un article attendu (questions couvertes) | 84 % |
 | Refus correct sur les questions hors corpus | 100 % (8/8) |
 | Faux refus sur les questions couvertes | 9 % (3/32) |
@@ -98,6 +98,9 @@ Les 3 faux refus correspondent aux questions où la recherche ne trouve pas l'ar
 le modèle refuse au lieu d'inventer, comme prévu. Quand un AMC est retenu, sa **CS mère**
 (l'exigence qu'il permet de démontrer) est ajoutée juste après lui : le modèle peut alors citer
 l'exigence elle-même au lieu de la citer d'après le texte de l'AMC (citations valides 85 % → 93 %).
+Est compté comme citation un article suivi de son renvoi `[n]`, et il doit correspondre à
+l'extrait n : une simple mention (« l'AMC 25.1309 ne figure pas dans les extraits ») n'est pas
+vérifiée, une attribution au mauvais extrait l'est (99 % avec ce vérificateur plus strict).
 Les citations invalides restantes sont signalées dans l'interface et journalisées
 (`logs/queries.jsonl`).
 

@@ -46,27 +46,50 @@ def test_article_key(raw: str, key: tuple[str, str]) -> None:
 def test_valid_citations(sources: list[RetrievedChunk]) -> None:
     text = (
         "Une condition catastrophique doit être extrêmement improbable (CS 25.1309(b)(1) [1]). "
-        "L'AMC donne un ordre de grandeur de 1E-9 (AMC 25.1309 [2]) ; voir aussi AMC 25-11 [3]."
+        "L'AMC donne un ordre de grandeur de 1E-9 (AMC 25.1309 §8 b [2]) ; voir aussi "
+        "AMC 25-11 [3]."
     )
     cites = check_citations(text, sources)
     assert all(c.valid for c in cites)
-    by_raw = {c.raw: c for c in cites}
-    assert by_raw["CS 25.1309(b)(1)"].source_indices == [1]
-    assert by_raw["AMC 25.1309"].source_indices == [2]
-    assert by_raw["[3]"].article_id == "AMC 25-11"
+    assert [(c.article_id, c.source_indices) for c in cites] == [
+        ("CS 25.1309(b)(1)", [1]),
+        ("AMC 25.1309", [2]),
+        ("AMC 25-11", [3]),
+    ]
 
 
-def test_citation_outside_context_is_flagged(sources: list[RetrievedChunk]) -> None:
-    text = "Les voyants rouges sont réservés aux alertes (CS 25.1322(e) [1]). Voir [7]."
-    cites = {c.raw: c for c in check_citations(text, sources)}
-    assert cites["CS 25.1322(e)"].valid is False
-    assert cites["[7]"].valid is False
+def test_mention_without_reference_is_not_a_citation(sources: list[RetrievedChunk]) -> None:
+    """Cas signalé sur la démo : le modèle dit qu'un article est absent des extraits."""
+    text = (
+        "L'AMC 25.1309 ou d'autres moyens acceptables de conformité ne sont pas présents "
+        "dans les extraits fournis (CS 25.1322 non plus)."
+    )
+    assert check_citations(text, sources) == []
+
+
+def test_citation_must_match_its_excerpt(sources: list[RetrievedChunk]) -> None:
+    cites = {c.raw: c for c in check_citations("(CS 25.1309 [2]) et (CS 25.1322(e) [1])", sources)}
+    assert cites["CS 25.1309 [2]"].valid is False  # l'extrait 2 est AMC 25.1309
+    assert cites["CS 25.1322(e) [1]"].valid is False  # absent des extraits
+
+
+def test_bare_and_out_of_range_references(sources: list[RetrievedChunk]) -> None:
+    cites = {c.raw: c for c in check_citations("Voir les extraits. [1] Puis [7].", sources)}
     assert cites["[1]"].valid is True
+    assert cites["[7]"].valid is False
+
+
+def test_consecutive_references_share_the_article(sources: list[RetrievedChunk]) -> None:
+    cites = check_citations("(AMC 25.1309 [2][3])", sources)
+    assert [(c.raw, c.valid) for c in cites] == [
+        ("AMC 25.1309 [2]", True),
+        ("AMC 25.1309 [3]", False),  # l'extrait 3 est AMC 25-11
+    ]
 
 
 def test_similar_numbers_are_not_confused(sources: list[RetrievedChunk]) -> None:
-    cites = {c.raw: c for c in check_citations("(CS 25.130) et (CS 25.13090)", sources)}
-    assert cites["CS 25.130"].valid is False
+    cites = {c.raw: c for c in check_citations("(CS 25.130 [1]) et (CS 25.13090 [1])", sources)}
+    assert cites["CS 25.130 [1]"].valid is False
 
 
 def test_prompt_contains_numbered_excerpts_and_rules(sources: list[RetrievedChunk]) -> None:
@@ -102,13 +125,13 @@ def test_pipeline_ask_with_mock_llm_streams_and_checks(pipeline: Pipeline) -> No
     answer = pipeline.ask("Que dit la CS 25.1309 ?", top_k=3, on_token=tokens.append)
     assert "".join(tokens) == answer.text
     assert answer.sources[0].chunk.article_id == "CS 25.1309"
-    assert [c.raw for c in answer.invalid_citations] == ["CS 25.999"]
+    assert [c.raw for c in answer.invalid_citations] == ["CS 25.999 [2]"]
     assert not answer.degraded
     system, user = pipeline.llm.calls[0]
     assert system == SYSTEM_PROMPT
     assert "[1] CS 25.1309" in user
     log = pipeline.settings.logs_path.read_text()
-    assert '"invalid_citations": ["CS 25.999"]' in log
+    assert '"invalid_citations": ["CS 25.999 [2]"]' in log
 
 
 def test_pipeline_degraded_mode_when_llm_fails(pipeline: Pipeline) -> None:
